@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "fetchedAt": "2026-11-27T06:28:03.656Z",
+  "fetchedAt": "2026-11-30T02:58:17.756Z",
   "series": {
     "IORB": {
       "source": "fred-api",
@@ -10,11 +10,11 @@
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-11-27",
+        "date": "2026-11-30",
         "value": 3.9
       },
-      "lastUpdated": "2026-11-25 15:31:35-06",
-      "observationEnd": "2026-11-27",
+      "lastUpdated": "2026-11-27 15:30:55-06",
+      "observationEnd": "2026-11-30",
       "nextRelease": null,
       "points": [
         {
@@ -274,7 +274,7 @@
           "value": 3.9
         },
         {
-          "date": "2026-11-27",
+          "date": "2026-11-30",
           "value": 3.9
         }
       ]
@@ -287,11 +287,11 @@
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-11-25",
-        "value": 0.3
+        "date": "2026-11-27",
+        "value": 0.35
       },
-      "lastUpdated": "2026-11-25 13:02:33-06",
-      "observationEnd": "2026-11-25",
+      "lastUpdated": "2026-11-27 13:02:35-06",
+      "observationEnd": "2026-11-27",
       "nextRelease": null,
       "points": [
         {
@@ -863,8 +863,8 @@
           "value": 4.375
         },
         {
-          "date": "2026-11-25",
-          "value": 0.3
+          "date": "2026-11-27",
+          "value": 0.35
         }
       ]
     },
@@ -876,11 +876,11 @@
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-11-18",
-        "value": 6741452
+        "date": "2026-11-25",
+        "value": 6732044
       },
-      "lastUpdated": "2026-11-19 15:32:33-06",
-      "observationEnd": "2026-11-18",
+      "lastUpdated": "2026-11-27 15:31:45-06",
+      "observationEnd": "2026-11-25",
       "nextRelease": null,
       "points": [
         {
@@ -1452,8 +1452,8 @@
           "value": 6745635
         },
         {
-          "date": "2026-11-18",
-          "value": 6741452
+          "date": "2026-11-25",
+          "value": 6732044
         }
       ]
     },
@@ -1465,11 +1465,11 @@
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-11-24",
-        "value": 3.72
+        "date": "2026-11-26",
+        "value": 3.77
       },
-      "lastUpdated": "2026-11-25 09:13:53-06",
-      "observationEnd": "2026-11-24",
+      "lastUpdated": "2026-11-27 11:46:50-06",
+      "observationEnd": "2026-11-26",
       "nextRelease": null,
       "points": [
         {
@@ -1617,8 +1617,8 @@
           "value": 3.44
         },
         {
-          "date": "2026-11-24",
-          "value": 3.72
+          "date": "2026-11-26",
+          "value": 3.77
         }
       ]
     },
@@ -1630,11 +1630,11 @@
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-11-24",
+        "date": "2026-11-26",
         "value": 3.88
       },
-      "lastUpdated": "2026-11-25 15:16:36-06",
-      "observationEnd": "2026-11-24",
+      "lastUpdated": "2026-11-27 15:16:33-06",
+      "observationEnd": "2026-11-26",
       "nextRelease": null,
       "points": [
         {
@@ -2206,7 +2206,7 @@
           "value": 3.88
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-26",
           "value": 3.88
         }
       ]
@@ -2219,11 +2219,11 @@
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-11-25",
-        "value": 3.92601
+        "date": "2026-11-27",
+        "value": 3.92666
       },
-      "lastUpdated": "2026-11-25 07:02:33-06",
-      "observationEnd": "2026-11-25",
+      "lastUpdated": "2026-11-27 07:02:28-06",
+      "observationEnd": "2026-11-27",
       "nextRelease": null,
       "points": [
         {
@@ -2635,8 +2635,8 @@
           "value": 3.89857
         },
         {
-          "date": "2026-11-25",
-          "value": 3.92601
+          "date": "2026-11-27",
+          "value": 3.92666
         }
       ]
     },
@@ -2648,11 +2648,11 @@
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-11-25",
-        "value": 3.85639
+        "date": "2026-11-27",
+        "value": 3.86324
       },
-      "lastUpdated": "2026-11-25 07:02:32-06",
-      "observationEnd": "2026-11-25",
+      "lastUpdated": "2026-11-27 07:02:34-06",
+      "observationEnd": "2026-11-27",
       "nextRelease": null,
       "points": [
         {
@@ -3056,8 +3056,8 @@
           "value": 3.77532
         },
         {
-          "date": "2026-11-25",
-          "value": 3.85639
+          "date": "2026-11-27",
+          "value": 3.86324
         }
       ]
     },
@@ -4239,11 +4239,11 @@
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-11-25",
-        "value": 0.51
+        "date": "2026-11-27",
+        "value": 0.59
       },
-      "lastUpdated": "2026-11-25 16:04:34-06",
-      "observationEnd": "2026-11-25",
+      "lastUpdated": "2026-11-27 16:04:33-06",
+      "observationEnd": "2026-11-27",
       "nextRelease": null,
       "points": [
         {
@@ -6399,8 +6399,8 @@
           "value": 0.78
         },
         {
-          "date": "2026-11-25",
-          "value": 0.51
+          "date": "2026-11-27",
+          "value": 0.59
         }
       ]
     },
@@ -10362,11 +10362,11 @@
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-11-11",
-        "value": 20133.1843
+        "date": "2026-11-18",
+        "value": 20147.3554
       },
-      "lastUpdated": "2026-11-20 15:19:33-06",
-      "observationEnd": "2026-11-11",
+      "lastUpdated": "2026-11-27 15:18:28-06",
+      "observationEnd": "2026-11-18",
       "nextRelease": null,
       "points": [
         {
@@ -10923,23 +10923,23 @@
         },
         {
           "date": "2026-07-29",
-          "value": 19779.1086
+          "value": 19779.1098
         },
         {
           "date": "2026-08-26",
-          "value": 19853.4355
+          "value": 19856.6542
         },
         {
           "date": "2026-09-30",
-          "value": 19907.8564
+          "value": 19912.751
         },
         {
           "date": "2026-10-28",
-          "value": 20022.4133
+          "value": 20022.2709
         },
         {
-          "date": "2026-11-11",
-          "value": 20133.1843
+          "date": "2026-11-18",
+          "value": 20147.3554
         }
       ]
     },
@@ -10952,9 +10952,9 @@
       "staleAsOf": null,
       "last": {
         "date": "2026-10-01",
-        "value": 2997.0691
+        "value": 2995.7629
       },
-      "lastUpdated": "2026-11-20 15:21:49-06",
+      "lastUpdated": "2026-11-27 15:23:30-06",
       "observationEnd": "2026-10-01",
       "nextRelease": null,
       "points": [
@@ -11508,23 +11508,23 @@
         },
         {
           "date": "2026-06-01",
-          "value": 2897.5387
+          "value": 2897.5294
         },
         {
           "date": "2026-07-01",
-          "value": 2887.8966
+          "value": 2887.8385
         },
         {
           "date": "2026-08-01",
-          "value": 2936.8613
+          "value": 2936.3455
         },
         {
           "date": "2026-09-01",
-          "value": 2968.7073
+          "value": 2967.644
         },
         {
           "date": "2026-10-01",
-          "value": 2997.0691
+          "value": 2995.7629
         }
       ]
     },
@@ -11536,11 +11536,11 @@
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-11-11",
-        "value": 14264.2085
+        "date": "2026-11-18",
+        "value": 14267.2709
       },
-      "lastUpdated": "2026-11-20 15:19:31-06",
-      "observationEnd": "2026-11-11",
+      "lastUpdated": "2026-11-27 15:21:06-06",
+      "observationEnd": "2026-11-18",
       "nextRelease": null,
       "points": [
         {
@@ -12097,23 +12097,23 @@
         },
         {
           "date": "2026-07-29",
-          "value": 13933.198
+          "value": 13933.2002
         },
         {
           "date": "2026-08-26",
-          "value": 14050.1802
+          "value": 14053.6262
         },
         {
           "date": "2026-09-30",
-          "value": 14145.8054
+          "value": 14150.2548
         },
         {
           "date": "2026-10-28",
-          "value": 14218.1277
+          "value": 14218.2121
         },
         {
-          "date": "2026-11-11",
-          "value": 14264.2085
+          "date": "2026-11-18",
+          "value": 14267.2709
         }
       ]
     },
@@ -12125,11 +12125,11 @@
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-11-11",
-        "value": 19825.171
+        "date": "2026-11-18",
+        "value": 19918.5492
       },
-      "lastUpdated": "2026-11-20 15:20:41-06",
-      "observationEnd": "2026-11-11",
+      "lastUpdated": "2026-11-27 15:25:41-06",
+      "observationEnd": "2026-11-18",
       "nextRelease": null,
       "points": [
         {
@@ -12690,19 +12690,19 @@
         },
         {
           "date": "2026-08-26",
-          "value": 19562.2003
+          "value": 19561.8837
         },
         {
           "date": "2026-09-30",
-          "value": 19694.4222
+          "value": 19694.4541
         },
         {
           "date": "2026-10-28",
-          "value": 19805.1582
+          "value": 19804.9199
         },
         {
-          "date": "2026-11-11",
-          "value": 19825.171
+          "date": "2026-11-18",
+          "value": 19918.5492
         }
       ]
     },
@@ -20251,11 +20251,11 @@
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-11-24",
-        "value": 3.94
+        "date": "2026-11-25",
+        "value": 3.95
       },
-      "lastUpdated": "2026-11-25 07:02:30-06",
-      "observationEnd": "2026-11-24",
+      "lastUpdated": "2026-11-27 07:02:29-06",
+      "observationEnd": "2026-11-25",
       "nextRelease": null,
       "points": [
         {
@@ -20671,8 +20671,8 @@
           "value": 3.95
         },
         {
-          "date": "2026-11-24",
-          "value": 3.94
+          "date": "2026-11-25",
+          "value": 3.95
         }
       ]
     },
@@ -20684,11 +20684,11 @@
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-11-24",
-        "value": 2.25
+        "date": "2026-11-26",
+        "value": 2.28
       },
-      "lastUpdated": "2026-11-25 09:13:57-06",
-      "observationEnd": "2026-11-24",
+      "lastUpdated": "2026-11-27 11:47:01-06",
+      "observationEnd": "2026-11-26",
       "nextRelease": null,
       "points": [
         {
@@ -20836,8 +20836,8 @@
           "value": 2.09
         },
         {
-          "date": "2026-11-24",
-          "value": 2.25
+          "date": "2026-11-26",
+          "value": 2.28
         }
       ]
     },
@@ -20849,11 +20849,11 @@
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-11-24",
-        "value": 4.05
+        "date": "2026-11-26",
+        "value": 4.13
       },
-      "lastUpdated": "2026-11-25 09:13:50-06",
-      "observationEnd": "2026-11-24",
+      "lastUpdated": "2026-11-27 11:46:54-06",
+      "observationEnd": "2026-11-26",
       "nextRelease": null,
       "points": [
         {
@@ -21001,8 +21001,8 @@
           "value": 3.6
         },
         {
-          "date": "2026-11-24",
-          "value": 4.05
+          "date": "2026-11-26",
+          "value": 4.13
         }
       ]
     },
@@ -21014,11 +21014,11 @@
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-11-24",
-        "value": 14.05
+        "date": "2026-11-26",
+        "value": 14.17
       },
-      "lastUpdated": "2026-11-25 09:13:47-06",
-      "observationEnd": "2026-11-24",
+      "lastUpdated": "2026-11-27 11:47:08-06",
+      "observationEnd": "2026-11-26",
       "nextRelease": null,
       "points": [
         {
@@ -21166,8 +21166,8 @@
           "value": 13.27
         },
         {
-          "date": "2026-11-24",
-          "value": 14.05
+          "date": "2026-11-26",
+          "value": 14.17
         }
       ]
     },
@@ -21179,11 +21179,11 @@
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-11-24",
-        "value": 0.98
+        "date": "2026-11-26",
+        "value": 0.99
       },
-      "lastUpdated": "2026-11-25 09:13:33-06",
-      "observationEnd": "2026-11-24",
+      "lastUpdated": "2026-11-27 11:46:32-06",
+      "observationEnd": "2026-11-26",
       "nextRelease": null,
       "points": [
         {
@@ -21331,8 +21331,8 @@
           "value": 0.94
         },
         {
-          "date": "2026-11-24",
-          "value": 0.98
+          "date": "2026-11-26",
+          "value": 0.99
         }
       ]
     },
@@ -55946,7 +55946,7 @@
       ]
     },
     "IY3344": {
-      "source": "fred-api",
+      "source": "fredgraph.csv",
       "error": null,
       "usedCache": false,
       "stale": false,
@@ -55956,7 +55956,7 @@
         "date": "2026-10-01",
         "value": 86
       },
-      "lastUpdated": "2026-11-17 07:42:04-06",
+      "lastUpdated": null,
       "observationEnd": "2026-10-01",
       "nextRelease": null,
       "points": [
@@ -56963,7 +56963,7 @@
       ]
     },
     "PCU334111334111": {
-      "source": "fred-api",
+      "source": "fredgraph.csv",
       "error": null,
       "usedCache": false,
       "stale": false,
@@ -56973,7 +56973,7 @@
         "date": "2026-10-01",
         "value": 103.266
       },
-      "lastUpdated": "2026-11-13 09:19:16-06",
+      "lastUpdated": null,
       "observationEnd": "2026-10-01",
       "nextRelease": null,
       "points": [
@@ -58704,7 +58704,7 @@
       ]
     },
     "PQREV5415TUSY": {
-      "source": "fred-api",
+      "source": "fredgraph.csv",
       "error": null,
       "usedCache": false,
       "stale": false,
@@ -58714,7 +58714,7 @@
         "date": "2026-04-01",
         "value": 0.5
       },
-      "lastUpdated": "2026-09-09 09:10:58-05",
+      "lastUpdated": null,
       "observationEnd": "2026-04-01",
       "nextRelease": null,
       "points": [
@@ -59077,18 +59077,18 @@
       ]
     },
     "CBBTCUSD": {
-      "source": "fred-api",
+      "source": "fredgraph.csv",
       "error": null,
       "usedCache": false,
       "stale": false,
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-11-26",
-        "value": 60665.63
+        "date": "2026-11-29",
+        "value": 60034.78
       },
-      "lastUpdated": "2026-11-26 19:05:33-06",
-      "observationEnd": "2026-11-26",
+      "lastUpdated": null,
+      "observationEnd": "2026-11-29",
       "nextRelease": null,
       "points": [
         {
@@ -59660,24 +59660,24 @@
           "value": 77403.92
         },
         {
-          "date": "2026-11-26",
-          "value": 60665.63
+          "date": "2026-11-29",
+          "value": 60034.78
         }
       ]
     },
     "CBETHUSD": {
-      "source": "fred-api",
+      "source": "fredgraph.csv",
       "error": null,
       "usedCache": false,
       "stale": false,
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-11-26",
-        "value": 1700.57
+        "date": "2026-11-29",
+        "value": 1658.22
       },
-      "lastUpdated": "2026-11-26 19:05:33-06",
-      "observationEnd": "2026-11-26",
+      "lastUpdated": null,
+      "observationEnd": "2026-11-29",
       "nextRelease": null,
       "points": [
         {
@@ -60185,13 +60185,13 @@
           "value": 2252.88
         },
         {
-          "date": "2026-11-26",
-          "value": 1700.57
+          "date": "2026-11-29",
+          "value": 1658.22
         }
       ]
     },
     "MCOILBRENTEU": {
-      "source": "fred-api",
+      "source": "fredgraph.csv",
       "error": null,
       "usedCache": false,
       "stale": false,
@@ -60201,7 +60201,7 @@
         "date": "2026-10-01",
         "value": 123.93
       },
-      "lastUpdated": "2026-11-04 12:18:33-06",
+      "lastUpdated": null,
       "observationEnd": "2026-10-01",
       "nextRelease": null,
       "points": [
@@ -61976,7 +61976,7 @@
       ]
     },
     "POILBREUSDM": {
-      "source": "fred-api",
+      "source": "fredgraph.csv",
       "error": null,
       "usedCache": false,
       "stale": false,
@@ -61986,7 +61986,7 @@
         "date": "2026-09-01",
         "value": 102.0180952380952
       },
-      "lastUpdated": "2026-10-22 14:26:43-05",
+      "lastUpdated": null,
       "observationEnd": "2026-09-01",
       "nextRelease": null,
       "points": [
@@ -62764,7 +62764,7 @@
         },
         {
           "date": "2008-02-01",
-          "value": 94.72238095238095
+          "value": 94.72238095238096
         },
         {
           "date": "2008-03-01",
@@ -62904,7 +62904,7 @@
         },
         {
           "date": "2011-01-01",
-          "value": 96.95238095238095
+          "value": 96.95238095238096
         },
         {
           "date": "2011-02-01",
@@ -63080,7 +63080,7 @@
         },
         {
           "date": "2014-09-01",
-          "value": 97.85272727272726
+          "value": 97.85272727272728
         },
         {
           "date": "2014-10-01",
@@ -63460,7 +63460,7 @@
         },
         {
           "date": "2022-08-01",
-          "value": 97.64304347826086
+          "value": 97.64304347826088
         },
         {
           "date": "2022-09-01",
@@ -63512,7 +63512,7 @@
         },
         {
           "date": "2023-09-01",
-          "value": 92.67333333333333
+          "value": 92.67333333333332
         },
         {
           "date": "2023-10-01",
@@ -63661,7 +63661,7 @@
       ]
     },
     "DTWEXBGS": {
-      "source": "fred-api",
+      "source": "fredgraph.csv",
       "error": null,
       "usedCache": false,
       "stale": false,
@@ -63671,7 +63671,7 @@
         "date": "2026-11-20",
         "value": 123.5978
       },
-      "lastUpdated": "2026-11-23 15:16:37-06",
+      "lastUpdated": null,
       "observationEnd": "2026-11-20",
       "nextRelease": null,
       "points": [
@@ -64682,7 +64682,7 @@
       ]
     },
     "CPIAUCSL": {
-      "source": "fred-api",
+      "source": "fredgraph.csv",
       "error": null,
       "usedCache": false,
       "stale": false,
@@ -64692,7 +64692,7 @@
         "date": "2026-10-01",
         "value": 337.476
       },
-      "lastUpdated": "2026-11-10 08:12:46-06",
+      "lastUpdated": null,
       "observationEnd": "2026-10-01",
       "nextRelease": null,
       "points": [
@@ -66463,7 +66463,7 @@
       ]
     },
     "FEDFUNDS": {
-      "source": "fred-api",
+      "source": "fredgraph.csv",
       "error": null,
       "usedCache": false,
       "stale": false,
@@ -66473,7 +66473,7 @@
         "date": "2026-10-01",
         "value": 3.88
       },
-      "lastUpdated": "2026-11-02 15:16:50-06",
+      "lastUpdated": null,
       "observationEnd": "2026-10-01",
       "nextRelease": null,
       "points": [
@@ -68248,7 +68248,7 @@
       ]
     },
     "DEXJPUS": {
-      "source": "fred-api",
+      "source": "fredgraph.csv",
       "error": null,
       "usedCache": false,
       "stale": false,
@@ -68258,7 +68258,7 @@
         "date": "2026-11-20",
         "value": 158.76
       },
-      "lastUpdated": "2026-11-23 15:16:32-06",
+      "lastUpdated": null,
       "observationEnd": "2026-11-20",
       "nextRelease": null,
       "points": [
@@ -70037,18 +70037,18 @@
       ]
     },
     "SP500": {
-      "source": "fred-api",
+      "source": "fredgraph.csv",
       "error": null,
       "usedCache": false,
       "stale": false,
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-11-24",
-        "value": 7201.09
+        "date": "2026-11-25",
+        "value": 7182.78
       },
-      "lastUpdated": "2026-11-25 09:26:03-06",
-      "observationEnd": "2026-11-24",
+      "lastUpdated": null,
+      "observationEnd": "2026-11-25",
       "nextRelease": null,
       "points": [
         {
@@ -70532,24 +70532,24 @@
           "value": 7580.07
         },
         {
-          "date": "2026-11-24",
-          "value": 7201.09
+          "date": "2026-11-25",
+          "value": 7182.78
         }
       ]
     },
     "BAMLHYH0A0HYM2TRIV": {
-      "source": "fred-api",
+      "source": "fredgraph.csv",
       "error": null,
       "usedCache": false,
       "stale": false,
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-11-24",
-        "value": 1861.81
+        "date": "2026-11-26",
+        "value": 1861.26
       },
-      "lastUpdated": "2026-11-25 09:14:07-06",
-      "observationEnd": "2026-11-24",
+      "lastUpdated": null,
+      "observationEnd": "2026-11-26",
       "nextRelease": null,
       "points": [
         {
@@ -70697,24 +70697,24 @@
           "value": 1873.28
         },
         {
-          "date": "2026-11-24",
-          "value": 1861.81
+          "date": "2026-11-26",
+          "value": 1861.26
         }
       ]
     },
     "BAMLCC0A0CMTRIV": {
-      "source": "fred-api",
+      "source": "fredgraph.csv",
       "error": null,
       "usedCache": false,
       "stale": false,
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-11-24",
-        "value": 3555.82
+        "date": "2026-11-26",
+        "value": 3567.08
       },
-      "lastUpdated": "2026-11-25 09:14:00-06",
-      "observationEnd": "2026-11-24",
+      "lastUpdated": null,
+      "observationEnd": "2026-11-26",
       "nextRelease": null,
       "points": [
         {
@@ -70862,8 +70862,8 @@
           "value": 3558.12
         },
         {
-          "date": "2026-11-24",
-          "value": 3555.82
+          "date": "2026-11-26",
+          "value": 3567.08
         }
       ]
     }
@@ -70872,8 +70872,8 @@
     "source": "Treasury DTS operating_cash_balance open_today_bal · Treasury General Account (TGA) Opening Balance",
     "error": null,
     "last": {
-      "date": "2026-11-24",
-      "value": 898796
+      "date": "2026-11-25",
+      "value": 958390
     },
     "points": [
       {
@@ -71097,16 +71097,16 @@
         "value": 1040236
       },
       {
-        "date": "2026-11-24",
-        "value": 898796
+        "date": "2026-11-25",
+        "value": 958390
       }
     ]
   },
   "sofrNy": {
     "source": "https://markets.newyorkfed.org/api/rates/secured/sofr/last/120.json",
     "last": {
-      "date": "2026-11-24",
-      "value": 3.94
+      "date": "2026-11-25",
+      "value": 3.95
     },
     "points": [
       {
@@ -71130,8 +71130,8 @@
         "value": 3.95
       },
       {
-        "date": "2026-11-24",
-        "value": 3.94
+        "date": "2026-11-25",
+        "value": 3.95
       }
     ]
   },
@@ -71355,8 +71355,8 @@
         "value": 5797.496
       },
       {
-        "date": "2026-11-18",
-        "value": 5696.841
+        "date": "2026-11-25",
+        "value": 5769.2789999999995
       }
     ]
   },
@@ -71616,8 +71616,8 @@
         "value": 5.000000000000027
       },
       {
-        "date": "2026-11-24",
-        "value": 4.0000000000000036
+        "date": "2026-11-25",
+        "value": 5.000000000000027
       }
     ]
   },
@@ -71629,11 +71629,11 @@
     "staleNote": null,
     "staleAsOf": null,
     "last": {
-      "date": "2026-11-25",
+      "date": "2026-11-26",
       "value": 1.227
     },
-    "lastUpdated": "2026-11-27",
-    "observationEnd": "2026-11-25",
+    "lastUpdated": "2026-11-30",
+    "observationEnd": "2026-11-26",
     "nextRelease": null,
     "points": [
       {
@@ -72157,7 +72157,7 @@
         "value": 1.227
       },
       {
-        "date": "2026-11-25",
+        "date": "2026-11-26",
         "value": 1.227
       }
     ]
