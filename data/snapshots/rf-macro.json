@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "fetchedAt": "2026-11-30T02:58:43.067Z",
+  "fetchedAt": "2026-11-30T12:23:57.285Z",
   "source": "https://monitor-rf-0.pplx.app/assets/index-C6ib584h.js",
   "sourceNote": "локальная копия бандла landing-bundle.js",
   "note": "История рядов — распарс бандла лендинга monitor-rf-0 (#/macro, scripts/rf-macro-fetch.mjs); свежие месяцы дописывает будничный рефреш живым фетчем первоисточников подписи (scripts/rf-macro-live.mjs): Росстат КЭП/jil_dom-oper, АСОП morport, autostat (Lada/HCV), ЦБ monetary_agg и SOAP KeyRate; Минэк/РЖД/Сбер IR — попытка с честной ошибкой при TLS/WAF-блоке, ряд не подменяется и не пустеет.",
@@ -315,10 +315,10 @@
         }
       ],
       "error": null,
-      "lastAttempt": "2026-11-30T02:58:43.067Z",
+      "lastAttempt": "2026-11-30T12:23:57.285Z",
       "live": {
         "source": "https://mfd.ru/news/view/?id=2784825 (цитата обзора Минэка «О текущей ситуации…»; economy.gov.ru недоступен с CI)",
-        "fetchedAt": "2026-11-30T02:58:43.067Z",
+        "fetchedAt": "2026-11-30T12:23:57.285Z",
         "appended": 0,
         "revised": 0,
         "note": "Минэкономразвития, месячная оценка ВВП"
@@ -329,7 +329,7 @@
       "title": "АвтоВАЗ — продажи Lada",
       "meta": "г/г %, спад −24% за 2025, разгон апр–июн'26: +6.0% → +7.3% → +14.3%",
       "latest": {
-        "value": "−0.9%",
+        "value": "−10.7%",
         "label": "окт'26 г/г"
       },
       "unit": "%",
@@ -480,17 +480,17 @@
         {
           "date": "2026-10-01",
           "label": "окт'26",
-          "value": -0.9
+          "value": -10.7
         }
       ],
       "error": null,
-      "lastAttempt": "2026-11-30T02:58:43.067Z",
+      "lastAttempt": "2026-11-30T12:23:57.285Z",
       "live": {
-        "source": "https://www.autostat.ru/news/ · https://www.autostat.ru/press-releases/",
-        "fetchedAt": "2026-11-30T02:58:43.067Z",
+        "source": "https://xn--80aal0a.xn--80asehdb/tags/%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%BE%D0%B1%D0%B8%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D1%81%D1%82%D0%B0%D1%82%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B0/ (таблица ТОП-10 АВТОСТАТ / ППК)",
+        "fetchedAt": "2026-11-30T12:23:57.285Z",
         "appended": 1,
         "revised": 0,
-        "note": "autostat.ru: «Продажи автомобилей LADA в <месяце>» / press-releases «Продажи новых легковых автомобилей в России»"
+        "note": "Таблица ТОП-10 АВТОСТАТ / ППК (месячный г/г марки LADA)"
       }
     },
     "kamaz": {
@@ -648,7 +648,7 @@
         }
       ],
       "error": null,
-      "lastAttempt": "2026-11-30T02:58:43.067Z",
+      "lastAttempt": "2026-11-30T12:23:57.285Z",
       "live": {
         "source": "https://www.autostat.ru/news/ · https://www.autostat.ru/press-releases/",
         "fetchedAt": "2026-11-30T02:58:43.067Z",
@@ -821,8 +821,8 @@
           "value": 1
         }
       ],
-      "error": "https://www.rzd.ru/ru/9402: curl: (28) Connection timed out after 6001 milliseconds; Command failed: curl -sSL -k --connect-timeout 15 --max-time 6 -A Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 -o /tmp/.rf-live-1342699-p4ug4gozav -w %{http_code} https://www.rzd.ru/ru/9402\ncurl: (28) Connection timed out after 6001 milliseconds\n; https://company.rzd.ru/ru/9397: curl: (28) Connection timed out after 6002 milliseconds; Command failed: curl -sSL -k --connect-timeout 15 --max-time 6 -A Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 -o /tmp/.rf-live-1342699-6te7hjqa573 -w %{http_code} https://company.rzd.ru/ru/9397\ncurl: (28) Connection timed out after 6002 milliseconds\n; https://press.rzd.ru/: curl: (28) Connection timed out after 6001 milliseconds; Command failed: curl -sSL -k --connect-timeout 15 --max-time 6 -A Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 -o /tmp/.rf-live-1342699-4inrw4t58rm -w %{http_code} https://press.rzd.ru/\ncurl: (28) Connection timed out after 6001 milliseconds\n",
-      "lastAttempt": "2026-11-30T02:58:43.067Z"
+      "error": "https://www.rzd.ru/ru/9402: curl: таймаут соединения (код 28); www.rzd.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://company.rzd.ru/ru/9397: curl: таймаут соединения (код 28); company.rzd.ru: сетевой таймаут или блокировка TLS; https://press.rzd.ru/: curl: таймаут соединения (код 28); press.rzd.ru: сетевой таймаут или блокир…",
+      "lastAttempt": "2026-11-30T12:23:57.285Z"
     },
     "ports": {
       "key": "ports",
@@ -954,7 +954,7 @@
         }
       ],
       "error": "нет новостей «Грузооборот морских портов…» (страницы без ссылок)",
-      "lastAttempt": "2026-11-30T02:58:43.067Z",
+      "lastAttempt": "2026-11-30T12:23:57.285Z",
       "live": {
         "source": "https://www.morport.com/rus/news",
         "fetchedAt": "2026-09-01T01:06:04.351Z",
@@ -1108,7 +1108,7 @@
         }
       ],
       "error": null,
-      "lastAttempt": "2026-11-30T02:58:43.067Z",
+      "lastAttempt": "2026-11-30T12:23:57.285Z",
       "live": {
         "source": "https://rosstat.gov.ru/storage/mediabank/jil_dom-oper_09-2026.xls",
         "fetchedAt": "2026-11-30T02:58:43.067Z",
@@ -1251,8 +1251,8 @@
           "value": 3.3
         }
       ],
-      "error": "curl http://ssl.rosstat.gov.ru/storage/mediabank/ind_01-2026.xlsx: curl HTTP 500; wget http://ssl.rosstat.gov.ru/storage/mediabank/ind_01-2026.xlsx: Command failed: wget -q --no-check-certificate --timeout=120 --tries=2 -U Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 -O /tmp/.rosstat-1342699-uaz0ej44lor http://ssl.rosstat.gov.ru/storage/mediabank/ind_01-2026.xlsx\n; curl https://rosstat.gov.ru/storage/mediabank/ind_01-2026.xlsx: curl HTTP 404; wget https://rosstat.gov.ru/storage/mediabank/ind_01-2026.xlsx: Command failed: wget -q --no-check-certificate --timeout=120 --tries=2 -U Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 -O /tmp/.rosstat-1342699-uaz0ej44lor https://rosstat.gov.ru/storage/mediabank/ind_01-2026.xlsx\n",
-      "lastAttempt": "2026-11-30T02:58:43.067Z",
+      "error": "ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 502; rosstat.gov.ru: таймаут запроса",
+      "lastAttempt": "2026-11-30T12:23:57.285Z",
       "live": {
         "source": "http://ssl.rosstat.gov.ru/storage/mediabank/ind_08-2026.xlsx",
         "fetchedAt": "2026-10-26T02:56:34.399Z",
@@ -1411,10 +1411,10 @@
         }
       ],
       "error": null,
-      "lastAttempt": "2026-11-30T02:58:43.067Z",
+      "lastAttempt": "2026-11-30T12:23:57.285Z",
       "live": {
         "source": "cbr.ru monetary_agg.xlsx («Годовые темпы прироста», на 1-е число → месяц)",
-        "fetchedAt": "2026-11-30T02:58:43.067Z",
+        "fetchedAt": "2026-11-30T12:23:57.285Z",
         "appended": 0,
         "revised": 0,
         "note": null
@@ -1425,8 +1425,8 @@
       "title": "Прибыль Сбербанка РСБУ",
       "meta": "г/г %, 1П'26 +20.4% (995.3 млрд); июн'26 +17.0% — замедление",
       "latest": {
-        "value": "+17.0%",
-        "label": "июн'26 г/г"
+        "value": "+12.6%",
+        "label": "окт'26 г/г"
       },
       "unit": "%",
       "source": "Sberbank IR",
@@ -1542,10 +1542,37 @@
           "date": "2026-06-01",
           "label": "июн'26",
           "value": 17
+        },
+        {
+          "date": "2026-07-01",
+          "label": "июл'26",
+          "value": 16.2
+        },
+        {
+          "date": "2026-08-01",
+          "label": "авг'26",
+          "value": 14.2
+        },
+        {
+          "date": "2026-09-01",
+          "label": "сен'26",
+          "value": 12.1
+        },
+        {
+          "date": "2026-10-01",
+          "label": "окт'26",
+          "value": 12.6
         }
       ],
-      "error": "https://www.sberbank.com/ru/investor-relations/news: WAF/F5 блокирует (страница-заглушка, нужны сертификаты Минцифры); https://www.sberbank.com/investor-relations: WAF/F5 блокирует (страница-заглушка, нужны сертификаты Минцифры); https://www.sberbank.ru/ru/about/investor_relations: WAF/F5 блокирует (страница-заглушка, нужны сертификаты Минцифры)",
-      "lastAttempt": "2026-11-30T02:58:43.067Z"
+      "error": null,
+      "lastAttempt": "2026-11-30T12:23:57.285Z",
+      "live": {
+        "source": "https://www.cbr.ru/banking_sector/credit/coinfo/f101/?regnum=1481 (ЦБ РФ форма 101, счёт 706 РСБУ)",
+        "fetchedAt": "2026-11-30T12:23:57.285Z",
+        "appended": 4,
+        "revised": 0,
+        "note": "ЦБ РФ форма 101 (рег. №1481) / Sberbank IR, прибыль РСБУ за месяц"
+      }
     },
     "roe": {
       "key": "roe",
@@ -1752,30 +1779,25 @@
         ]
       },
       "error": null,
-      "lastAttempt": "2026-11-30T02:58:43.067Z",
+      "lastAttempt": "2026-11-30T12:23:57.285Z",
       "live": {
         "source": "средняя ключевая ставка за квартал из живого SOAP KeyRate ЦБ; ROE — Sberbank IR (обновляется при доступности)",
-        "fetchedAt": "2026-11-30T02:58:43.067Z",
+        "fetchedAt": "2026-11-30T12:23:57.285Z",
         "appended": 0,
         "revised": 0
       }
     }
   },
   "liveErrors": [
-    "consumer: curl http://ssl.rosstat.gov.ru/storage/mediabank/ind_01-2026.xlsx: curl HTTP 500; wget http://ssl.rosstat.gov.ru/storage/mediabank/ind_01-2026.xlsx: Command failed: wget -q --no-check-certificate --timeout=120 --tries=2 -U Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 -O /tmp/.rosstat-1342699-uaz0ej44lor http://ssl.rosstat.gov.ru/storage/mediabank/ind_01-2026.xlsx\n; curl https://rosstat.gov.ru/storage/mediabank/ind_01-2026.xlsx: curl HTTP 404; wget https://rosstat.gov.ru/storage/mediabank/ind_01-2026.xlsx: Command failed: wget -q --no-check-certificate --timeout=120 --tries=2 -U Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 -O /tmp/.rosstat-1342699-uaz0ej44lor https://rosstat.gov.ru/storage/mediabank/ind_01-2026.xlsx\n",
+    "consumer: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 502; rosstat.gov.ru: таймаут запроса",
+    "housing: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 502; rosstat.gov.ru: таймаут запроса",
     "ports: нет новостей «Грузооборот морских портов…» (страницы без ссылок)",
-    "rzhd: https://www.rzd.ru/ru/9402: curl: (28) Connection timed out after 6001 milliseconds; Command failed: curl -sSL -k --connect-timeout 15 --max-time 6 -A Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 -o /tmp/.rf-live-1342699-p4ug4gozav -w %{http_code} https://www.rzd.ru/ru/9402\ncurl: (28) Connection timed out after 6001 milliseconds\n; https://company.rzd.ru/ru/9397: curl: (28) Connection timed out after 6002 milliseconds; Command failed: curl -sSL -k --connect-timeout 15 --max-time 6 -A Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 -o /tmp/.rf-live-1342699-6te7hjqa573 -w %{http_code} https://company.rzd.ru/ru/9397\ncurl: (28) Connection timed out after 6002 milliseconds\n; https://press.rzd.ru/: curl: (28) Connection timed out after 6001 milliseconds; Command failed: curl -sSL -k --connect-timeout 15 --max-time 6 -A Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 -o /tmp/.rf-live-1342699-4inrw4t58rm -w %{http_code} https://press.rzd.ru/\ncurl: (28) Connection timed out after 6001 milliseconds\n",
-    "sberbank: https://www.sberbank.com/ru/investor-relations/news: WAF/F5 блокирует (страница-заглушка, нужны сертификаты Минцифры); https://www.sberbank.com/investor-relations: WAF/F5 блокирует (страница-заглушка, нужны сертификаты Минцифры); https://www.sberbank.ru/ru/about/investor_relations: WAF/F5 блокирует (страница-заглушка, нужны сертификаты Минцифры)",
-    "autostat: /news/63575/: HTTP 404",
-    "autostat: /press-releases/63575/: HTTP 404",
-    "autostat: /news/63573/: HTTP 404",
-    "autostat: /press-releases/63573/: HTTP 404"
+    "rzhd: https://www.rzd.ru/ru/9402: curl: таймаут соединения (код 28); www.rzd.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://company.rzd.ru/ru/9397: curl: таймаут соединения (код 28); company.rzd.ru: сетевой таймаут или блокировка TLS; https://press.rzd.ru/: curl: таймаут соединения (код 28); press.rzd.ru: сетевой таймаут или …"
   ],
   "liveSummary": [
-    "housing: +0 новых, 0 ревизий",
     "gdp: +0 новых, 0 ревизий",
-    "avtovaz: +1 новых, 0 ревизий (скан 192 новостей)",
-    "kamaz: +0 новых, 0 ревизий",
+    "sberbank: +4 новых, 0 ревизий",
+    "avtovaz (ТОП-10): +1 новых, 0 ревизий",
     "m2: +0 новых, 0 ревизий",
     "roe: КС за квартал +0 новых, 0 ревизий"
   ],
