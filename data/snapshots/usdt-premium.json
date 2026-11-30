@@ -1,6 +1,6 @@
 {
   "status": "OK",
-  "fetchedAt": "2026-11-29T19:55:28.577Z",
+  "fetchedAt": "2026-11-30T11:47:50.577Z",
   "seamDate": "2026-07-09",
   "formula": "prem = USDT/RUB_spot − USDRUBF_last (₽)",
   "btcDaily": {
@@ -4748,15 +4748,19 @@
       },
       {
         "date": "2026-11-29",
-        "value": 60468.13
+        "value": 60013.02
+      },
+      {
+        "date": "2026-11-30",
+        "value": 59642.69
       }
     ]
   },
   "live": {
     "usdt": {
-      "value": 87.16499999999999,
+      "value": 87.215,
       "source": "Rapira api.rapira.net/open/market/rates USDT/RUB mid",
-      "asOf": "2026-11-29T19:55:24.229Z"
+      "asOf": "2026-11-30T11:47:41.883Z"
     },
     "usdrubf": {
       "value": 80.55,
@@ -4770,11 +4774,11 @@
       "asOf": "2026-11-28",
       "usedCache": false
     },
-    "prem": 6.614999999999995,
-    "premPct": 8.21229050279329,
-    "premCbr": 4.891799999999989,
-    "dprem1d": 3.674999999999997,
-    "dprem5d": 2.9849999999999994,
+    "prem": 6.665000000000006,
+    "premPct": 8.274363749224092,
+    "premCbr": 4.941800000000001,
+    "dprem1d": 3.7250000000000085,
+    "dprem5d": 3.035000000000011,
     "premZ60d": 1.324253743106213,
     "daysAbove4": 0
   },
@@ -11697,7 +11701,12 @@
       },
       {
         "date": "2026-11-29",
-        "value": 87.16499999999999,
+        "value": 87.21,
+        "source": "rapira"
+      },
+      {
+        "date": "2026-11-30",
+        "value": 87.215,
         "source": "rapira"
       }
     ],
@@ -22746,14 +22755,20 @@
     },
     {
       "date": "2026-11-29",
-      "usdt": 87.16499999999999,
+      "usdt": 87.21,
+      "prem": null,
+      "sourceUsdt": "rapira"
+    },
+    {
+      "date": "2026-11-30",
+      "usdt": 87.215,
       "prem": null,
       "sourceUsdt": "rapira"
     }
   ],
   "errors": [
-    "USDRUBF: fetch failed",
-    "USDRUBF history: fetch failed"
+    "USDRUBF: Finam bars USDRUBF@MISX HTTP 404",
+    "USDRUBF history: Finam bars USDRUBF@MISX HTTP 404"
   ],
   "notes": [
     "EXMO только до 2026-07-09 и только при объёме ≥ 50 000; после этой даты — Rapira (market/history + live rates).",
