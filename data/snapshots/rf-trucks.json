@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "fetchedAt": "2026-11-30T03:11:07.283Z",
+  "fetchedAt": "2026-12-01T03:10:16.270Z",
   "source": "autostat.ru HTML-релизы HCV >16т (АО «ППК»), не API и не ряд АЕБ",
   "note": "Живые месяцы — публичные HTML-новости autostat.ru (HCV полной массой от 16 т, данные АО «ППК»). Отдельного ряда АЕБ по HCV >16т нет. Помесячная детализация 2015–2024 — реконструкция лендинга из квартальных/годовых сводок ±10%; годовые суммы сходятся с публикациями. Доли ОЕМ — только когда месячный релиз называет марки.",
   "series": {
@@ -721,8 +721,8 @@
           "value": 3990
         }
       ],
-      "error": null,
-      "lastAttempt": "2026-11-30T03:11:07.283Z",
+      "error": "скан autostat не удался: не найден свежайший id новости (https://m.autostat.ru/news/: curl: таймаут соединения (код 28); m.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://www.autostat.ru/news/: curl: таймаут соединения (код 28); www.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://m.autostat.ru/news/themes-6/: curl: таймаут соединения (код 28); m.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://www.autostat.ru/news/themes-6/: curl: таймаут соединения (код 28); www.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://m.autostat.ru/news/themes-7/: curl: таймаут соединения (код 28); m.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://www.autostat.ru/news/themes-7/: curl: таймаут соединения (код 28); www.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://m.autostat.ru/press-releases/: curl: таймаут соединения (код 28); m.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://www.autostat.ru/press-releases/: curl: таймаут соединения (код 28); www.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28))",
+      "lastAttempt": "2026-12-01T03:10:16.270Z",
       "live": {
         "source": "https://www.autostat.ru/news/ (HCV >16т: «Рынок крупнотоннажных…» / «Продажи новых крупнотоннажных|тяжёлых…», штуки из описания релиза)",
         "fetchedAt": "2026-11-30T03:11:07.283Z",
@@ -745,82 +745,971 @@
       "pageUrl": "https://rosstat.gov.ru/enterprise_industrial",
       "points": [
         {
+          "date": "2017-01-01",
+          "value": 4450,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2017-02-01",
+          "value": 11463,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2017-03-01",
+          "value": 13874,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2017-04-01",
+          "value": 13553,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2017-05-01",
+          "value": 11860,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2017-06-01",
+          "value": 13772,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2017-07-01",
+          "value": 10651,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2017-08-01",
+          "value": 12530,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2017-09-01",
+          "value": 16264,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2017-10-01",
+          "value": 18645,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2017-11-01",
+          "value": 17205,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2017-12-01",
+          "value": 18647,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2018-01-01",
+          "value": 5182,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2018-02-01",
+          "value": 11982,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2018-03-01",
+          "value": 13539,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2018-04-01",
+          "value": 14571,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2018-05-01",
+          "value": 11934,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2018-06-01",
+          "value": 14705,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2018-07-01",
+          "value": 10882,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2018-08-01",
+          "value": 13037,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2018-09-01",
+          "value": 13685,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2018-10-01",
+          "value": 16073,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2018-11-01",
+          "value": 15640,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2018-12-01",
+          "value": 16266,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2019-01-01",
+          "value": 4282,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2019-02-01",
+          "value": 12024,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2019-03-01",
+          "value": 12918,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2019-04-01",
+          "value": 14509,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2019-05-01",
+          "value": 11927,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2019-06-01",
+          "value": 12974,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2019-07-01",
+          "value": 13339,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2019-08-01",
+          "value": 12935,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2019-09-01",
+          "value": 14526,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2019-10-01",
+          "value": 16285,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2019-11-01",
+          "value": 15624,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2019-12-01",
+          "value": 14457,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2020-01-01",
+          "value": 3727,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2020-02-01",
+          "value": 10354,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2020-03-01",
+          "value": 13238,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2020-04-01",
+          "value": 9136,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2020-05-01",
+          "value": 7855,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2020-06-01",
+          "value": 9585,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2020-07-01",
+          "value": 10963,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2020-08-01",
+          "value": 12462,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2020-09-01",
+          "value": 14628,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2020-10-01",
+          "value": 16870,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2020-11-01",
+          "value": 15572,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2020-12-01",
+          "value": 18721,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2021-01-01",
+          "value": 5606,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2021-02-01",
+          "value": 15038,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2021-03-01",
+          "value": 17640,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2021-04-01",
+          "value": 17635,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2021-05-01",
+          "value": 12512,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2021-06-01",
+          "value": 17288,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2021-07-01",
+          "value": 15075,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2021-08-01",
+          "value": 11404,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2021-09-01",
+          "value": 17701,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2021-10-01",
+          "value": 18263,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2021-11-01",
+          "value": 17510,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2021-12-01",
+          "value": 20522,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2022-01-01",
+          "value": 8893,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2022-02-01",
+          "value": 17540,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2022-03-01",
+          "value": 14164,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2022-04-01",
+          "value": 12264,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2022-05-01",
+          "value": 7572,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2022-06-01",
+          "value": 10362,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2022-07-01",
+          "value": 9586,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2022-08-01",
+          "value": 11071,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2022-09-01",
+          "value": 11747,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2022-10-01",
+          "value": 10959,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2022-11-01",
+          "value": 11240,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2022-12-01",
+          "value": 15157,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2023-01-01",
+          "value": 6121,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2023-02-01",
+          "value": 12954,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2023-03-01",
+          "value": 16141,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2023-04-01",
+          "value": 14988,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2023-05-01",
+          "value": 14051,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2023-06-01",
+          "value": 15530,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2023-07-01",
+          "value": 14353,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2023-08-01",
+          "value": 14135,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2023-09-01",
+          "value": 18198,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2023-10-01",
+          "value": 17751,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2023-11-01",
+          "value": 17891,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2023-12-01",
+          "value": 17570,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2024-01-01",
+          "value": 12845,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2024-02-01",
+          "value": 15255,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2024-03-01",
+          "value": 15284,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2024-04-01",
+          "value": 16017,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2024-05-01",
+          "value": 13146,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2024-06-01",
+          "value": 17265,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2024-07-01",
+          "value": 16364,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2024-08-01",
+          "value": 14819,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2024-09-01",
+          "value": 18949,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2024-10-01",
+          "value": 19431,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2024-11-01",
+          "value": 17435,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2024-12-01",
+          "value": 17123,
+          "vintage": "report",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2025-01-01",
+          "value": 8900,
+          "vintage": "operational",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2025-02-01",
+          "value": 13500,
+          "vintage": "operational",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2025-03-01",
+          "value": 14200,
+          "vintage": "operational",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2025-04-01",
+          "value": 13000,
+          "vintage": "operational",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2025-05-01",
+          "value": 8900,
+          "vintage": "operational",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2025-06-01",
+          "value": 10300,
+          "vintage": "operational",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2025-07-01",
+          "value": 8300,
+          "vintage": "operational",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2025-08-01",
+          "value": 9300,
+          "vintage": "operational",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2025-09-01",
+          "value": 11100,
+          "vintage": "operational",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2025-10-01",
+          "value": 11400,
+          "vintage": "operational",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2025-11-01",
+          "value": 9900,
+          "vintage": "operational",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2025-12-01",
+          "value": 11900,
+          "vintage": "operational",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2026-01-01",
+          "value": 5700,
+          "vintage": "operational",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2026-02-01",
+          "value": 9300,
+          "vintage": "operational",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2026-03-01",
+          "value": 10500,
+          "vintage": "operational",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2026-04-01",
+          "value": 12400,
+          "vintage": "operational",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2026-05-01",
+          "value": 9400,
+          "vintage": "operational",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2026-06-01",
+          "value": 13200,
+          "vintage": "operational",
+          "sourceFile": "base"
+        },
+        {
+          "date": "2026-07-01",
+          "value": 9900,
+          "vintage": "operational",
+          "sourceFile": "base"
+        },
+        {
           "date": "2026-08-01",
           "value": 12256,
+          "vintage": "previous",
           "sourceFile": "Prom_09_2026.xlsx"
         },
         {
           "date": "2026-09-01",
           "value": 17096,
+          "vintage": "report",
           "sourceFile": "Prom_09_2026.xlsx"
         }
       ],
+      "release": {
+        "asOf": "2026-09-01",
+        "ytdUnits": 99572,
+        "officialYoyPct": 54.8,
+        "officialYtdYoyPct": 2.7,
+        "sourceUrl": "https://rosstat.gov.ru/enterprise_industrial"
+      },
       "asOf": "2026-09-01",
-      "fetchedAt": "2026-11-30T03:12:44.387Z",
+      "fetchedAt": "2026-12-01T03:11:58.302Z",
       "error": null,
       "errors": [
-        "Prom_12_2025.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/Prom_12_2025.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/Prom_12_2025.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/Prom_12_2025.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/Prom_12_2025.xlsx: rossta…",
-        "Prom_11-2025.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/Prom_11-2025.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/Prom_11-2025.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/Prom_11-2025.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/Prom_11-2025.xlsx: rossta…",
-        "Prom_01_2026.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/Prom_01_2026.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/Prom_01_2026.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/Prom_01_2026.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/Prom_01_2026.xlsx: rossta…",
-        "Prom_10-2025.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/Prom_10-2025.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/Prom_10-2025.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/Prom_10-2025.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/Prom_10-2025.xlsx: rossta…",
-        "Prom_09-2025.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/Prom_09-2025.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/Prom_09-2025.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/Prom_09-2025.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/Prom_09-2025.xlsx: rossta…",
-        "Prom_07-2025.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/Prom_07-2025.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/Prom_07-2025.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/Prom_07-2025.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/Prom_07-2025.xlsx: rossta…",
-        "Prom_08-2025.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/Prom_08-2025.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/Prom_08-2025.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/Prom_08-2025.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/Prom_08-2025.xlsx: rossta…",
-        "Prom_06-2025.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/Prom_06-2025.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/Prom_06-2025.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/Prom_06-2025.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/Prom_06-2025.xlsx: rossta…",
-        "Prom_05-2025.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/Prom_05-2025.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/Prom_05-2025.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/Prom_05-2025.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/Prom_05-2025.xlsx: rossta…",
-        "Prom_03-2025.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/Prom_03-2025.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/Prom_03-2025.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/Prom_03-2025.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/Prom_03-2025.xlsx: rossta…",
-        "Prom_04-2025.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/Prom_04-2025.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/Prom_04-2025.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/Prom_04-2025.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/Prom_04-2025.xlsx: rossta…",
-        "Prom_02-2025.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/Prom_02-2025.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/Prom_02-2025.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/Prom_02-2025.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/Prom_02-2025.xlsx: rossta…",
-        "Prom_01-2025.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/Prom_01-2025.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/Prom_01-2025.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/Prom_01-2025.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/Prom_01-2025.xlsx: rossta…",
-        "Prom_12-2024.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/Prom_12-2024.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/Prom_12-2024.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/Prom_12-2024.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/Prom_12-2024.xlsx: rossta…",
-        "prom_11-2024.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/prom_11-2024.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/prom_11-2024.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/prom_11-2024.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/prom_11-2024.xlsx: rossta…",
-        "prom_10-2024.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/prom_10-2024.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/prom_10-2024.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/prom_10-2024.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/prom_10-2024.xlsx: rossta…",
-        "prom_09-2024.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/prom_09-2024.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/prom_09-2024.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/prom_09-2024.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/prom_09-2024.xlsx: rossta…",
-        "prom_08-2024.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/prom_08-2024.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/prom_08-2024.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/prom_08-2024.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/prom_08-2024.xlsx: rossta…",
-        "Prom_07_2024.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/Prom_07_2024.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/Prom_07_2024.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/Prom_07_2024.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/Prom_07_2024.xlsx: rossta…",
-        "prom_06-2024.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/prom_06-2024.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/prom_06-2024.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/prom_06-2024.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/prom_06-2024.xlsx: rossta…",
-        "prom_05-2024.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/prom_05-2024.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/prom_05-2024.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/prom_05-2024.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/prom_05-2024.xlsx: rossta…",
-        "prom_04-2024.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/prom_04-2024.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/prom_04-2024.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/prom_04-2024.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/prom_04-2024.xlsx: rossta…",
-        "prom_03-2024.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/prom_03-2024.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/prom_03-2024.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/prom_03-2024.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/prom_03-2024.xlsx: rossta…",
-        "prom_02-2024.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/prom_02-2024.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/prom_02-2024.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/prom_02-2024.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/prom_02-2024.xlsx: rossta…",
-        "prom_01-2024.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/prom_01-2024.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/prom_01-2024.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/prom_01-2024.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/prom_01-2024.xlsx: rossta…",
-        "Prom_12_2023.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/Prom_12_2023.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/Prom_12_2023.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/Prom_12_2023.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/Prom_12_2023.xlsx: rossta…",
-        "prom_11-2023.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/prom_11-2023.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/prom_11-2023.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/prom_11-2023.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/prom_11-2023.xlsx: rossta…",
-        "prom_10-2023.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/prom_10-2023.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/prom_10-2023.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/prom_10-2023.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/prom_10-2023.xlsx: rossta…",
-        "prom_09-2023.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/prom_09-2023.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/prom_09-2023.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/prom_09-2023.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/prom_09-2023.xlsx: rossta…",
-        "prom_07-2023.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/prom_07-2023.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/prom_07-2023.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/prom_07-2023.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/prom_07-2023.xlsx: rossta…",
-        "prom_08-2023.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/prom_08-2023.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/prom_08-2023.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/prom_08-2023.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/prom_08-2023.xlsx: rossta…",
-        "prom_06-2023.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/prom_06-2023.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/prom_06-2023.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/prom_06-2023.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/prom_06-2023.xlsx: rossta…",
-        "prom_05-2023.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/prom_05-2023.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/prom_05-2023.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/prom_05-2023.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/prom_05-2023.xlsx: rossta…",
-        "prom_03-2023.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/prom_03-2023.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/prom_03-2023.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/prom_03-2023.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/prom_03-2023.xlsx: rossta…",
-        "prom_04-2023.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/prom_04-2023.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/prom_04-2023.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/prom_04-2023.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/prom_04-2023.xlsx: rossta…",
-        "prom_02-2023.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/prom_02-2023.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/prom_02-2023.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/prom_02-2023.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/prom_02-2023.xlsx: rossta…",
-        "prom_01-2023.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/prom_01-2023.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/prom_01-2023.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/prom_01-2023.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/prom_01-2023.xlsx: rossta…",
-        "prom-december_2022.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/prom-december_2022.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/prom-december_2022.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/prom-december_2022.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/p…",
-        "prom-november_2022.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/prom-november_2022.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/prom-november_2022.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/prom-november_2022.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/p…",
-        "prom-october_2022.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/prom-october_2022.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/prom-october_2022.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/prom-october_2022.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/prom-…",
-        "prom-july_2022.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/prom-july_2022.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/prom-july_2022.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/prom-july_2022.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/prom-july_2022.xl…",
-        "prom-september_2022.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/prom-september_2022.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/prom-september_2022.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/prom-september_2022.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediaba…",
-        "prom-august_2022.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/prom-august_2022.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/prom-august_2022.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/prom-august_2022.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/prom-augu…",
-        "prom-june_2022.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/prom-june_2022.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/prom-june_2022.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/prom-june_2022.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/prom-june_2022.xl…",
-        "prom-april_2022.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/prom-april_2022.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/prom-april_2022.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/prom-april_2022.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/prom-april_20…",
-        "prom-may_2022.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/prom-may_2022.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/prom-may_2022.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/prom-may_2022.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/prom-may_2022.xlsx: r…",
-        "prom-march_2022.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/prom-march_2022.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/prom-march_2022.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/prom-march_2022.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/prom-march_20…",
-        "prom-february_2022.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/prom-february_2022.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/prom-february_2022.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/prom-february_2022.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/p…",
+        "Proizvodstvo_mes_2017-2024.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "Prom_11-2025.xlsx: ssl.rosstat.gov.ru: сброс соединения (TLS/TCP) (код 56); ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "Prom_12_2025.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "Prom_01_2026.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "Prom_09-2025.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "Prom_10-2025.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "Prom_08-2025.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "Prom_07-2025.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "Prom_06-2025.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "Prom_04-2025.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "Prom_05-2025.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "Prom_03-2025.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "Prom_02-2025.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "Prom_01-2025.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "Prom_12-2024.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom_11-2024.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom_10-2024.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom_08-2024.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom_09-2024.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "Prom_07_2024.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom_06-2024.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom_03-2024.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom_05-2024.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom_04-2024.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom_02-2024.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom_01-2024.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom_11-2023.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "Prom_12_2023.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom_10-2023.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom_09-2023.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom_07-2023.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom_06-2023.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom_08-2023.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom_05-2023.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom_04-2023.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom_02-2023.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom_03-2023.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom-december_2022.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom_01-2023.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom-november_2022.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom-october_2022.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom-september_2022.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom-august_2022.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom-july_2022.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom-june_2022.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom-may_2022.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom-april_2022.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom-march_2022.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom-february_2022.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
         "prom-december.xlsx: нет строки ОКПД2 29.10.4 / Российская Федерация без учета новых субъектов (с 01.01.2023)",
         "Prom-november.xlsx: нет строки ОКПД2 29.10.4 / Российская Федерация без учета новых субъектов (с 01.01.2023)",
-        "prom-january_2022.xlsx: http://ssl.rosstat.gov.ru/storage/mediabank/prom-january_2022.xlsx: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/prom-january_2022.xlsx: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/prom-january_2022.xlsx: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/prom-…",
+        "prom-january_2022.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
         "Prom-october.xlsx: нет строки ОКПД2 29.10.4 / Российская Федерация без учета новых субъектов (с 01.01.2023)",
-        "Prom-august.xlsx: нет строки ОКПД2 29.10.4 / Российская Федерация без учета новых субъектов (с 01.01.2023)",
         "Prom-september.xlsx: нет строки ОКПД2 29.10.4 / Российская Федерация без учета новых субъектов (с 01.01.2023)",
         "Prom-july.xlsx: нет строки ОКПД2 29.10.4 / Российская Федерация без учета новых субъектов (с 01.01.2023)",
         "Prom-june.xlsx: нет строки ОКПД2 29.10.4 / Российская Федерация без учета новых субъектов (с 01.01.2023)",
-        "Prom_april.xlsx: нет строки ОКПД2 29.10.4 / Российская Федерация без учета новых субъектов (с 01.01.2023)",
+        "Prom-august.xlsx: нет строки ОКПД2 29.10.4 / Российская Федерация без учета новых субъектов (с 01.01.2023)",
         "Prom-may.xlsx: нет строки ОКПД2 29.10.4 / Российская Федерация без учета новых субъектов (с 01.01.2023)",
         "Prom-march.xlsx: нет строки ОКПД2 29.10.4 / Российская Федерация без учета новых субъектов (с 01.01.2023)",
         "Prom-february.xlsx: нет строки ОКПД2 29.10.4 / Российская Федерация без учета новых субъектов (с 01.01.2023)",
+        "Prom_april.xlsx: нет строки ОКПД2 29.10.4 / Российская Федерация без учета новых субъектов (с 01.01.2023)",
         "Prom-january.xlsx: нет строки ОКПД2 29.10.4 / Российская Федерация без учета новых субъектов (с 01.01.2023)"
       ]
+    },
+    "napiLeasing": {
+      "status": "ok",
+      "title": "Лизинг грузовиков свыше 6 т (новые и подержанные)",
+      "unit": "тыс. шт.",
+      "source": "НАПИ по данным Федресурса (ОЛА / napinfo.ru)",
+      "sourceLabel": "НАПИ по данным Федресурса",
+      "sourceUrl": "https://assocleasing.ru/avtolizing-i-avtorynok/napi-itogi-lizinga-avtomobiley-spetstekhniki-i-selkhoztekhniki-po-itogam-trekh-kvartalov-2026-goda/",
+      "cumYtd": {
+        "2024": {
+          "12": 102.4,
+          "03": 23.6,
+          "06": 50.8,
+          "09": 77
+        },
+        "2025": {
+          "12": 54.5,
+          "03": 12,
+          "06": 24,
+          "09": 37.8
+        },
+        "2026": {
+          "03": 11.9,
+          "06": 25.8,
+          "09": 39.9
+        }
+      },
+      "points": [
+        {
+          "date": "2024-03-01",
+          "quarter": "2024-Q1",
+          "year": 2024,
+          "q": 1,
+          "endMm": "03",
+          "roman": "I",
+          "label": "I кв. 2024",
+          "axisLabel": "I 2024",
+          "value": 23.6,
+          "cumYtd": 23.6,
+          "yoyPct": null
+        },
+        {
+          "date": "2024-06-01",
+          "quarter": "2024-Q2",
+          "year": 2024,
+          "q": 2,
+          "endMm": "06",
+          "roman": "II",
+          "label": "II кв. 2024",
+          "axisLabel": "II",
+          "value": 27.2,
+          "cumYtd": 50.8,
+          "yoyPct": null
+        },
+        {
+          "date": "2024-09-01",
+          "quarter": "2024-Q3",
+          "year": 2024,
+          "q": 3,
+          "endMm": "09",
+          "roman": "III",
+          "label": "III кв. 2024",
+          "axisLabel": "III",
+          "value": 26.2,
+          "cumYtd": 77,
+          "yoyPct": null
+        },
+        {
+          "date": "2024-12-01",
+          "quarter": "2024-Q4",
+          "year": 2024,
+          "q": 4,
+          "endMm": "12",
+          "roman": "IV",
+          "label": "IV кв. 2024",
+          "axisLabel": "IV",
+          "value": 25.4,
+          "cumYtd": 102.4,
+          "yoyPct": null
+        },
+        {
+          "date": "2025-03-01",
+          "quarter": "2025-Q1",
+          "year": 2025,
+          "q": 1,
+          "endMm": "03",
+          "roman": "I",
+          "label": "I кв. 2025",
+          "axisLabel": "I 2025",
+          "value": 12,
+          "cumYtd": 12,
+          "yoyPct": -49.2
+        },
+        {
+          "date": "2025-06-01",
+          "quarter": "2025-Q2",
+          "year": 2025,
+          "q": 2,
+          "endMm": "06",
+          "roman": "II",
+          "label": "II кв. 2025",
+          "axisLabel": "II",
+          "value": 12,
+          "cumYtd": 24,
+          "yoyPct": -55.9
+        },
+        {
+          "date": "2025-09-01",
+          "quarter": "2025-Q3",
+          "year": 2025,
+          "q": 3,
+          "endMm": "09",
+          "roman": "III",
+          "label": "III кв. 2025",
+          "axisLabel": "III",
+          "value": 13.8,
+          "cumYtd": 37.8,
+          "yoyPct": -47.3
+        },
+        {
+          "date": "2025-12-01",
+          "quarter": "2025-Q4",
+          "year": 2025,
+          "q": 4,
+          "endMm": "12",
+          "roman": "IV",
+          "label": "IV кв. 2025",
+          "axisLabel": "IV",
+          "value": 16.7,
+          "cumYtd": 54.5,
+          "yoyPct": -34.3
+        },
+        {
+          "date": "2026-03-01",
+          "quarter": "2026-Q1",
+          "year": 2026,
+          "q": 1,
+          "endMm": "03",
+          "roman": "I",
+          "label": "I кв. 2026",
+          "axisLabel": "I 2026",
+          "value": 11.9,
+          "cumYtd": 11.9,
+          "yoyPct": -0.8
+        },
+        {
+          "date": "2026-06-01",
+          "quarter": "2026-Q2",
+          "year": 2026,
+          "q": 2,
+          "endMm": "06",
+          "roman": "II",
+          "label": "II кв. 2026",
+          "axisLabel": "II",
+          "value": 13.9,
+          "cumYtd": 25.8,
+          "yoyPct": 15.8
+        },
+        {
+          "date": "2026-09-01",
+          "quarter": "2026-Q3",
+          "year": 2026,
+          "q": 3,
+          "endMm": "09",
+          "roman": "III",
+          "label": "III кв. 2026",
+          "axisLabel": "III",
+          "value": 14.1,
+          "cumYtd": 39.9,
+          "yoyPct": 2.2
+        }
+      ],
+      "meta": {
+        "usedShareNote": "Больше половины б/у",
+        "newSegmentNote": "Новые: −2,8% за 7 мес.",
+        "classifierNote": "Примечание: квартал = разница итогов с начала года; данные пересматриваются; во II кв. 2026 Федресурс сменил классификатор."
+      },
+      "sources": [
+        "https://napinfo.ru/infographics/lizing-novyh-gruzovikov-ruhnul-na-64-6/",
+        "https://napinfo.ru/infographics/samye-populyarnye-lizingovye-gruzoviki/",
+        "https://assocleasing.ru/avtolizing-i-avtorynok/napi-itogi-lizinga-za-3-kvartala-2025-goda-sht-/",
+        "https://napinfo.ru/infographics/lizing-gruzovyh-avtomobilej-itogi-2025/",
+        "https://assocleasing.ru/avtolizing-i-avtorynok/napi-itogi-lizinga-avtomobiley-spetstekhniki-i-selkhoztekhniki-v-pervom-polugodii-2026-goda/",
+        "https://napinfo.ru/press-releases/itogi-lizinga-avtomobilej-spetstehniki-i-selhoztehniki-po-itogam-treh-kvartalov-2026-goda/",
+        "https://assocleasing.ru/avtolizing-i-avtorynok/napi-itogi-lizinga-avtomobiley-spetstekhniki-i-selkhoztekhniki-po-itogam-trekh-kvartalov-2026-goda/"
+      ],
+      "asOf": "2026-09-01",
+      "fetchedAt": "2026-12-01T03:10:16.271Z",
+      "error": null
     }
   },
   "release": {

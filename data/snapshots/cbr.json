@@ -1,16 +1,12 @@
 {
   "status": "ok",
-  "fetchedAt": "2026-11-30T02:58:17.756Z",
+  "fetchedAt": "2026-12-01T03:06:04.894Z",
   "keyRate": {
-    "date": "2026-11-27",
+    "date": "2026-11-30",
     "value": 14
   },
   "keyRateError": null,
   "keyRateHistory": [
-    {
-      "date": "2016-11-30",
-      "value": 10
-    },
     {
       "date": "2016-12-30",
       "value": 10
@@ -488,13 +484,13 @@
       "value": 14
     },
     {
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "value": 14
     }
   ],
   "usdRub": {
-    "value": 82.2732,
-    "date": "2026-11-28",
+    "value": 82.3692,
+    "date": "2026-12-01",
     "source": "www.cbr.ru XML_daily R01235",
     "usedCache": false,
     "error": null
@@ -979,6 +975,10 @@
     {
       "date": "2026-11-28",
       "value": 82.2732
+    },
+    {
+      "date": "2026-12-01",
+      "value": 82.3692
     }
   ],
   "cnyHistory": [
@@ -1461,6 +1461,10 @@
     {
       "date": "2026-11-28",
       "value": 12.327
+    },
+    {
+      "date": "2026-12-01",
+      "value": 12.3651
     }
   ],
   "cpi": {
@@ -7756,8 +7760,8 @@
         "value": 14.12
       },
       {
-        "date": "2026-11-26",
-        "value": 13.99
+        "date": "2026-11-27",
+        "value": 14.05
       }
     ]
   },
@@ -8239,8 +8243,8 @@
       "value": 14.12
     },
     {
-      "date": "2026-11-26",
-      "value": 13.99
+      "date": "2026-11-27",
+      "value": 14.05
     }
   ],
   "ruoniaError": null,
@@ -8575,7 +8579,7 @@
     "source": "sbercib.ru/publication/prognoz-klyuchevoi-stavki-na-2026-god",
     "fetchedAt": "2026-10-26T02:55:39.298Z",
     "error": "SberCIB forecast: не разобрали таблицу месяц→ставка",
-    "lastAttempt": "2026-11-30T02:58:17.492Z"
+    "lastAttempt": "2026-12-01T03:06:04.604Z"
   },
   "depositMax": {
     "source": "https://cbr.ru/vfs/statistics/bank_sector/ibudv/szmdv_202610.xls",
@@ -8589,7 +8593,7 @@
     "m0": "https://cbr.ru/vfs/statistics/credit_statistics/monetary_agg.xlsx",
     "usd": "www.cbr.ru XML_dynamic R01235",
     "cny": "www.cbr.ru XML_dynamic R01375",
-    "deposit": "https://www.cbr.ru/dataservice/data?y1=2016&y2=2026&publicationId=18&datasetId=37&measureId=2",
-    "transfer": "https://www.cbr.ru/dataservice/data?y1=2016&y2=2026&publicationId=5&datasetId=6&measureId=-1 · переводные депозиты ДХ element_id=16, YoY"
+    "deposit": "http://www.cbr.ru/dataservice/data?y1=2016&y2=2026&publicationId=18&datasetId=37&measureId=2",
+    "transfer": "http://www.cbr.ru/dataservice/data?y1=2016&y2=2026&publicationId=5&datasetId=6&measureId=-1 · переводные депозиты ДХ element_id=16, YoY"
   }
 }

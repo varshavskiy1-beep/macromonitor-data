@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T02:58:17.756Z",
+  "fetchedAt": "2026-12-01T03:06:04.894Z",
   "status": "ok",
   "source": "Росстат enterprise_industrial + statistics/accounts (ssl.rosstat.gov.ru → rosstat.gov.ru)",
   "attempted": {
@@ -1145,10 +1145,10 @@
     "file": null,
     "month": null,
     "value": null,
-    "error": "http://ssl.rosstat.gov.ru/storage/mediabank/29_04-03-2026.html: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/29_04-03-2026.html: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/29_04-03-2026.html: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/29_04-03-2026.html: rosstat.gov.ru: сетев…"
+    "error": "ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса"
   },
   "errors": [
     "ind_baza: на странице нет ссылок ind_baza_BBBB_MM-YYYY.xlsx",
-    "пресс-релиз ИПП: http://ssl.rosstat.gov.ru/storage/mediabank/29_04-03-2026.html: curl HTTP 500; http://ssl.rosstat.gov.ru/storage/mediabank/29_04-03-2026.html: ssl.rosstat.gov.ru: сетевой таймаут или блокировка TLS; https://rosstat.gov.ru/storage/mediabank/29_04-03-2026.html: curl HTTP 404; https://rosstat.gov.ru/storage/mediabank/29_04-03-2026.html: ross…"
+    "пресс-релиз ИПП: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса"
   ]
 }
