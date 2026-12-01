@@ -1,6 +1,6 @@
 {
   "status": "OK",
-  "fetchedAt": "2026-11-30T11:53:28.993Z",
+  "fetchedAt": "2026-12-01T01:02:26.523Z",
   "seamDate": "2026-07-09",
   "formula": "prem = USDT/RUB_spot − USDRUBF_last (₽)",
   "btcDaily": {
@@ -4752,34 +4752,38 @@
       },
       {
         "date": "2026-11-30",
-        "value": 59577.21
+        "value": 59612.76
+      },
+      {
+        "date": "2026-12-01",
+        "value": 59406.85
       }
     ]
   },
   "live": {
     "usdt": {
-      "value": 87.215,
+      "value": 87.125,
       "source": "Rapira api.rapira.net/open/market/rates USDT/RUB mid",
-      "asOf": "2026-11-30T11:53:20.886Z"
+      "asOf": "2026-12-01T01:02:12.762Z"
     },
     "usdrubf": {
-      "value": 82.61,
+      "value": 82.67,
       "source": "Finam Trade API v1 USDRUBF@RTSX quotes/latest",
-      "asOf": "2026-11-30T11:53:19.785525655Z",
+      "asOf": "2026-11-30T20:49:58.051Z",
       "inSession": true
     },
     "cbr": {
-      "value": 82.2732,
+      "value": 82.3692,
       "source": "www.cbr.ru XML_daily R01235",
-      "asOf": "2026-11-28",
+      "asOf": "2026-12-01",
       "usedCache": false
     },
-    "prem": 4.605000000000004,
-    "premPct": 5.574385667594727,
-    "premCbr": 4.941800000000001,
-    "dprem1d": -0.10500000000000398,
-    "dprem5d": -0.125,
-    "premZ60d": 1.2134576711604061,
+    "prem": 4.454999999999998,
+    "premPct": 5.38889560904802,
+    "premCbr": 4.755799999999994,
+    "dprem1d": -0.25500000000000966,
+    "dprem5d": -0.2750000000000057,
+    "premZ60d": 1.0045799913503834,
     "daysAbove4": 13
   },
   "exmoHistory": {
@@ -11706,7 +11710,12 @@
       },
       {
         "date": "2026-11-30",
-        "value": 87.215,
+        "value": 87.13,
+        "source": "rapira"
+      },
+      {
+        "date": "2026-12-01",
+        "value": 87.125,
         "source": "rapira"
       }
     ],
@@ -15144,7 +15153,7 @@
       },
       {
         "date": "2026-11-30",
-        "value": 82.61
+        "value": 82.67
       }
     ],
     "source": "Finam Trade API v1 USDRUBF@RTSX (TIME_FRAME_D close)"
@@ -23040,9 +23049,15 @@
     },
     {
       "date": "2026-11-30",
-      "usdt": 87.215,
-      "usdrubf": 82.61,
-      "prem": 4.605000000000004,
+      "usdt": 87.13,
+      "usdrubf": 82.67,
+      "prem": 4.459999999999994,
+      "sourceUsdt": "rapira"
+    },
+    {
+      "date": "2026-12-01",
+      "usdt": 87.125,
+      "prem": null,
       "sourceUsdt": "rapira"
     }
   ],
