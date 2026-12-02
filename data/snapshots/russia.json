@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T03:06:04.894Z",
+  "fetchedAt": "2026-12-02T01:13:40.898Z",
   "status": "ok",
   "phase": {
     "id": 8,
@@ -131,13 +131,13 @@
     "signal": 1,
     "reason": null,
     "dual": {
-      "ok": false,
+      "ok": true,
       "month": "2026-10",
       "eia": 92.02045243259992,
-      "imf": null,
-      "gapPp": null,
-      "warn": false,
-      "note": "дубль-ряд МВФ (POILBREUSDM) за этот месяц недоступен — публикуем один ряд EIA, среднее не считаем"
+      "imf": 69.44438438348837,
+      "gapPp": 22.58,
+      "warn": true,
+      "note": "сверка EIA/МВФ за 2026-10: разрыв 22.6 п.п. — подозрительно много, проверьте ряды; среднее двух ведомств не считаем"
     },
     "source": "EIA via FRED MCOILBRENTEU",
     "dualSource": "МВФ via FRED POILBREUSDM"
@@ -160,18 +160,18 @@
     ]
   },
   "keyRate": {
-    "asOf": "2026-11-30",
+    "asOf": "2026-12-01",
     "current": {
       "keyRate": 14,
       "effectiveSince": "2026-07-24",
-      "ruonia": 14.05,
+      "ruonia": 14.15,
       "rusfar": null,
       "isLive": true
     },
     "nextMeeting": {
       "date": "2026-12-18",
       "type": "заседание",
-      "daysUntil": 17,
+      "daysUntil": 16,
       "isAnchor": false
     },
     "marketImplied": {
@@ -1042,19 +1042,19 @@
         "spread": 0.12
       },
       {
-        "date": "2026-11-27",
-        "ruonia": 14.05,
+        "date": "2026-11-30",
+        "ruonia": 14.15,
         "keyRate": 14,
-        "spreadBps": 5,
-        "spread": 0.05
+        "spreadBps": 15,
+        "spread": 0.15
       }
     ],
-    "spreadRuoniaKey": 5,
+    "spreadRuoniaKey": 15,
     "path": {
       "market": [
         {
           "label": "Сегодня",
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "rate": 14,
           "series": "implied"
         },
@@ -1092,7 +1092,7 @@
       "consensus": [
         {
           "label": "Сегодня",
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "rate": 14,
           "series": "consensus"
         },
@@ -6336,6 +6336,12 @@
         "rate": 14,
         "change": 0,
         "shortDate": "26-11"
+      },
+      {
+        "date": "2026-12-01",
+        "rate": 14,
+        "change": 0,
+        "shortDate": "26-12"
       }
     ],
     "meetings": [
@@ -7324,7 +7330,7 @@
   },
   "metrics": {
     "imoex": 2364.93,
-    "imoexYoy": -14.52,
+    "imoexYoy": -11.63830788889637,
     "imoexHl": {
       "high": 2912.01,
       "low": 1898.51
@@ -7338,8 +7344,8 @@
     "spread": 6.430000000000001,
     "spreadMonth": "2026-10-01",
     "real": 7.13,
-    "keyDate": "2026-11-30",
-    "asOf": "2026-11-30",
+    "keyDate": "2026-12-01",
+    "asOf": "2026-12-01",
     "kpis": [
       {
         "id": "imoex",
@@ -7393,7 +7399,7 @@
         "value": 7.13,
         "digits": 1,
         "unit": "п.п.",
-        "hint": "Жёсткость ДКП = ключевая ставка − ИПЦ · ключ 30.11.2026 · ИПЦ октябрь 2026",
+        "hint": "Жёсткость ДКП = ключевая ставка − ИПЦ · ключ 01.12.2026 · ИПЦ октябрь 2026",
         "tone": "bad"
       }
     ]
@@ -9744,6 +9750,13 @@
         "m2": 12.2,
         "cpi": null,
         "key": 14
+      },
+      {
+        "date": "2026-12-01",
+        "imoex": null,
+        "m2": null,
+        "cpi": null,
+        "key": 14
       }
     ],
     "emptyReason": null,
@@ -11570,13 +11583,9 @@
           "title": "Ключевая ставка",
           "latest": 14,
           "unit": "%",
-          "asOf": "2026-11-30",
+          "asOf": "2026-12-01",
           "source": "www.cbr.ru SOAP KeyRate",
           "points": [
-            {
-              "date": "2016-12-01",
-              "value": 10
-            },
             {
               "date": "2016-12-02",
               "value": 10
@@ -21632,6 +21641,10 @@
             {
               "date": "2026-11-30",
               "value": 14
+            },
+            {
+              "date": "2026-12-01",
+              "value": 14
             }
           ],
           "emptyReason": null,
@@ -21654,7 +21667,7 @@
           "latest": 12.2,
           "unit": "%",
           "asOf": "2026-11-01",
-          "source": "https://cbr.ru/vfs/statistics/credit_statistics/monetary_agg.xlsx",
+          "source": "https://www.cbr.ru/vfs/statistics/credit_statistics/monetary_agg.xlsx",
           "points": [
             {
               "date": "2002-01-01",
@@ -24214,7 +24227,7 @@
           ],
           "emptyReason": null,
           "meaning": "Официальная инфляция. Пока она не ниже 5%, ценовой порог режима принятия риска закрыт. Красная линейка издания — не «плохой» цвет этого графика.",
-          "conclusion": "ИПЦ 6.9% — порог < 5% закрыт. Сверка: таблица ЦБ hd_base/infl за 2026-10 подтверждает 6,87% г/г (разрыв 0,00 п.п. — округление м/м-индексов); среднее не считаем.",
+          "conclusion": "ИПЦ 6.9% — порог < 5% закрыт. Таблица ЦБ hd_base/infl за общий месяц недоступна — публикуем один длинный ряд Росстата, среднее не считаем.",
           "color": "#A81829",
           "showMA": true,
           "refY": null,
@@ -25446,7 +25459,7 @@
           "title": "Реальная ставка",
           "latest": 7.13,
           "unit": "п.п.",
-          "asOf": "2026-11-30",
+          "asOf": "2026-12-01",
           "source": "Ключ SOAP минус ИПЦ Росстата",
           "points": [
             {
@@ -26966,7 +26979,7 @@
           "latest": 12.2,
           "unit": "%",
           "asOf": "2026-11-01",
-          "source": "https://cbr.ru/vfs/statistics/credit_statistics/monetary_agg.xlsx · live ЦБ",
+          "source": "https://www.cbr.ru/vfs/statistics/credit_statistics/monetary_agg.xlsx · live ЦБ",
           "points": [
             {
               "date": "2002-01-01",
@@ -28526,7 +28539,7 @@
       "id": "bolshegruzy",
       "kicker": "Большегрузы",
       "title": "Большегрузы как индикатор экономики",
-      "conclusion": "Последний релиз Autostat — окт'26: 3 990 ед. (-20.0% г/г). Скользящий 12м: 40.9 тыс. (-67.5% от пика 2023). Источник продаж временно недоступен. Показаны данные последнего доступного релиза. Сверка АЕБ: сверочного релиза АЕБ за окт'26 нет — публикуем один ряд Autostat, среднее двух агентств не считаем.",
+      "conclusion": "Последний релиз Autostat — окт'26: 3 990 ед. (-20.0% г/г). Скользящий 12м: 40.9 тыс. (-67.5% от пика 2023). Живой скан autostat: 2026-12-02. Сверка АЕБ: сверочного релиза АЕБ за окт'26 нет — публикуем один ряд Autostat, среднее двух агентств не считаем.",
       "cards": [
         {
           "id": "hcv_units",
@@ -29107,7 +29120,7 @@
           ],
           "emptyReason": null,
           "meaning": "Помесячные продажи новых крупнотоннажных грузовиков (HCV >16т) в штуках. Живые месяцы — публичные HTML-релизы autostat.ru (АО «ППК»), не API и не ряд АЕБ. Помесячная детализация 2015–2024 — реконструкция лендинга ±10%; годовые суммы сходятся с публикациями.",
-          "conclusion": "окт'26: 3 990 ед., -20.0% г/г (релиз Autostat). Источник продаж временно недоступен. Показаны данные последнего доступного релиза.",
+          "conclusion": "окт'26: 3 990 ед., -20.0% г/г (релиз Autostat). Живой скан autostat: 2026-12-02.",
           "color": "#0B93A6",
           "showMA": true,
           "refY": null,
@@ -31034,7 +31047,7 @@
             "value": "3 990 ед.",
             "delta": "-20.0% г/г",
             "tone": "bad",
-            "note": "последний доступный релиз"
+            "note": "Автостат"
           },
           {
             "id": "hcv_ytd",
@@ -31208,7 +31221,7 @@
           "source": "https://www.autostat.ru/news/63442/",
           "modelsNote": null,
           "error": false,
-          "lastAttempt": "2026-11-12T05:40:56.439Z"
+          "lastAttempt": "2026-12-02T01:33:22.048Z"
         },
         "release": {
           "month": "2026-10-01",
@@ -33132,18 +33145,18 @@
       "conclusion": "нет данных",
       "cards": [],
       "keyRate": {
-        "asOf": "2026-11-30",
+        "asOf": "2026-12-01",
         "current": {
           "keyRate": 14,
           "effectiveSince": "2026-07-24",
-          "ruonia": 14.05,
+          "ruonia": 14.15,
           "rusfar": null,
           "isLive": true
         },
         "nextMeeting": {
           "date": "2026-12-18",
           "type": "заседание",
-          "daysUntil": 17,
+          "daysUntil": 16,
           "isAnchor": false
         },
         "marketImplied": {
@@ -34014,19 +34027,19 @@
             "spread": 0.12
           },
           {
-            "date": "2026-11-27",
-            "ruonia": 14.05,
+            "date": "2026-11-30",
+            "ruonia": 14.15,
             "keyRate": 14,
-            "spreadBps": 5,
-            "spread": 0.05
+            "spreadBps": 15,
+            "spread": 0.15
           }
         ],
-        "spreadRuoniaKey": 5,
+        "spreadRuoniaKey": 15,
         "path": {
           "market": [
             {
               "label": "Сегодня",
-              "date": "2026-12-01",
+              "date": "2026-12-02",
               "rate": 14,
               "series": "implied"
             },
@@ -34064,7 +34077,7 @@
           "consensus": [
             {
               "label": "Сегодня",
-              "date": "2026-12-01",
+              "date": "2026-12-02",
               "rate": 14,
               "series": "consensus"
             },
@@ -39308,6 +39321,12 @@
             "rate": 14,
             "change": 0,
             "shortDate": "26-11"
+          },
+          {
+            "date": "2026-12-01",
+            "rate": 14,
+            "change": 0,
+            "shortDate": "26-12"
           }
         ],
         "meetings": [
@@ -40399,9 +40418,9 @@
         {
           "id": "global_equity_duration",
           "title": "GLOBAL · S&P 500 / 10л UST",
-          "latest": 1477.5964912280701,
+          "latest": 1477.8128772635814,
           "unit": "отн.",
-          "asOf": "2026-10-30",
+          "asOf": "2026-11-30",
           "source": "FRED SP500 / GS10 · замена SPY/TLT: индекс S&P 500 и доходность 10-летних UST (не NAV TLT)",
           "points": [
             {
@@ -40879,17 +40898,21 @@
             {
               "date": "2026-10-30",
               "value": 1477.5964912280701
+            },
+            {
+              "date": "2026-11-30",
+              "value": 1477.8128772635814
             }
           ],
           "emptyReason": null,
           "meaning": "Акции против длинной дюрации. Растёт — широкий рынок США обгоняет доходность 10-летних казначейских (прокси режима принятия риска против «безопасных» облигаций). GS10 — официальная доходность, не цена ETF.",
-          "conclusion": "режим снижения риска: в сравнении с 12м -9.3%, в сравнении с 7л -26.0%.",
+          "conclusion": "режим снижения риска: в сравнении с 12м -8.1%, в сравнении с 7л -26.0%.",
           "color": "#A81829",
           "showMA": true,
           "refY": null,
           "refLabel": null,
           "maIncomplete": false,
-          "span": 118,
+          "span": 119,
           "tone": "none",
           "toneLabel": null,
           "toneWord": null,
@@ -40898,9 +40921,9 @@
         {
           "id": "global_hy_ig",
           "title": "GLOBAL · HY / IG (ICE BofA TR)",
-          "latest": 0.5240850384314784,
+          "latest": 0.5246740265720287,
           "unit": "отн.",
-          "asOf": "2026-11-27",
+          "asOf": "2026-11-30",
           "source": "FRED BAMLHYH0A0HYM2TRIV / BAMLCC0A0CMTRIV · замена HYG/LQD: total return ICE BofA HY Master II и US Corporate Master",
           "points": [
             {
@@ -41044,13 +41067,13 @@
               "value": 0.5264802761008622
             },
             {
-              "date": "2026-11-27",
-              "value": 0.5240850384314784
+              "date": "2026-11-30",
+              "value": 0.5246740265720287
             }
           ],
           "emptyReason": null,
           "meaning": "Кредитный аппетит в США. Растёт — высокодоходные облигации обгоняют инвестиционный корпоративный индекс (режим принятия риска в кредите).",
-          "conclusion": "смешанный: в сравнении с 12м -0.1%, в сравнении с 7л 1.9%.",
+          "conclusion": "смешанный: в сравнении с 12м -0.2%, в сравнении с 7л 2.0%.",
           "color": "#0C0C0C",
           "showMA": true,
           "refY": null,

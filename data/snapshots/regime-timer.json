@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T03:06:13.346Z",
+  "fetchedAt": "2026-12-02T02:56:55.921Z",
   "status": "ok",
   "caption": "Это таймер режима рынка, а не сигнал купить бумагу. Атака только когда оба якоря выше своей средней. Нет котировки по любому якорю — оборона.",
   "usa": {
@@ -8,11 +8,11 @@
     "anchorsLabel": "JPM ∧ BTC",
     "regime": "defense",
     "regimeWord": "ОБОРОНА",
-    "asOf": "2026-11-30",
+    "asOf": "2026-12-01",
     "stale": false,
     "staleNote": null,
     "lastSwitch": "2026-11-05",
-    "daysInRegime": 17,
+    "daysInRegime": 18,
     "anchors": [
       {
         "id": "jpm",
@@ -21,10 +21,10 @@
         "source": "JPM, закрытие · Yahoo Finance, закрытые дневные свечи",
         "note": "по закрытию дня",
         "hasData": true,
-        "asOf": "2026-11-30",
-        "close": 322.30999755859375,
-        "ema100": 335.1932695853605,
-        "gapPct": -3.843535415464505,
+        "asOf": "2026-12-01",
+        "close": 324.1099853515625,
+        "ema100": 334.9737986104338,
+        "gapPct": -3.24318299041223,
         "above": false,
         "warning": null
       },
@@ -35,10 +35,10 @@
         "source": "Binance BTCUSDT daily klines, закрытые сутки UTC, закрытие USDT",
         "note": "по закрытию суток UTC",
         "hasData": true,
-        "asOf": "2026-11-30",
-        "close": 59612.76,
-        "ema100": 72624.15430595019,
-        "gapPct": -17.916069977401637,
+        "asOf": "2026-12-01",
+        "close": 59696.32,
+        "ema100": 72368.15758702047,
+        "gapPct": -17.510239322844413,
         "above": false,
         "warning": null
       }
@@ -1469,6 +1469,13 @@
             "jpmEma": 335.1932695853605,
             "jpmFillBase": 335.1932695853605,
             "jpmFill": 0
+          },
+          {
+            "date": "2026-12-01",
+            "jpmClose": 324.1099853515625,
+            "jpmEma": 334.9737986104338,
+            "jpmFillBase": 334.9737986104338,
+            "jpmFill": 0
           }
         ]
       },
@@ -2260,6 +2267,13 @@
             "btcEma": 72624.15430595019,
             "btcFillBase": 72624.15430595019,
             "btcFill": 0
+          },
+          {
+            "date": "2026-12-01",
+            "btcClose": 59696.32,
+            "btcEma": 72368.15758702047,
+            "btcFillBase": 72368.15758702047,
+            "btcFill": 0
           }
         ]
       }
@@ -2272,7 +2286,7 @@
     "anchorsLabel": "ROSN ∧ HG",
     "regime": "defense",
     "regimeWord": "ОБОРОНА",
-    "asOf": "2026-11-30",
+    "asOf": "2026-12-01",
     "stale": false,
     "staleNote": null,
     "lastSwitch": "2026-11-03",
@@ -2282,13 +2296,13 @@
         "id": "rosn",
         "name": "ROSN",
         "label": "ROSN, закрытие",
-        "source": "Finam Trade API v1 ROSN@MISX (TIME_FRAME_D close)",
+        "source": "MOEX ISS daily ROSN TQBR",
         "note": null,
         "hasData": true,
-        "asOf": "2026-11-30",
-        "close": 327.25,
-        "ema100": 354.58895211303656,
-        "gapPct": -7.710040583644973,
+        "asOf": "2026-12-01",
+        "close": 322.7,
+        "ema100": 355.7217714559993,
+        "gapPct": -9.283033568858723,
         "above": false,
         "warning": null
       },
@@ -2299,10 +2313,10 @@
         "source": "медь COMEX, фьючерс · Yahoo Finance, закрытые дневные свечи",
         "note": "медь — по закрытию дня",
         "hasData": true,
-        "asOf": "2026-11-30",
-        "close": 5.461999893188477,
-        "ema100": 6.266138236522074,
-        "gapPct": -12.833076976289659,
+        "asOf": "2026-12-01",
+        "close": 5.504000186920166,
+        "ema100": 6.251046393955699,
+        "gapPct": -11.950738483686052,
         "above": false,
         "warning": null
       }
@@ -2314,1200 +2328,829 @@
         "label": "ROSN, закрытие",
         "rows": [
           {
-            "date": "2010-01-29",
-            "rosnClose": 236.25,
-            "rosnEma": null,
-            "rosnFillBase": null,
-            "rosnFill": 0
-          },
-          {
-            "date": "2010-02-27",
-            "rosnClose": 231.2,
-            "rosnEma": null,
-            "rosnFillBase": null,
-            "rosnFill": 0
-          },
-          {
-            "date": "2010-03-31",
-            "rosnClose": 233.56,
-            "rosnEma": null,
-            "rosnFillBase": null,
-            "rosnFill": 0
-          },
-          {
-            "date": "2010-04-30",
-            "rosnClose": 237.19,
-            "rosnEma": null,
-            "rosnFillBase": null,
-            "rosnFill": 0
-          },
-          {
-            "date": "2010-05-31",
-            "rosnClose": 228.86,
-            "rosnEma": null,
-            "rosnFillBase": null,
-            "rosnFill": 0
-          },
-          {
-            "date": "2010-06-30",
-            "rosnClose": 192.9,
-            "rosnEma": 227.9957303445887,
-            "rosnFillBase": 227.9957303445887,
-            "rosnFill": 0
-          },
-          {
-            "date": "2010-07-30",
-            "rosnClose": 203.19,
-            "rosnEma": 215.7450728156579,
-            "rosnFillBase": 215.7450728156579,
-            "rosnFill": 0
-          },
-          {
-            "date": "2010-08-31",
-            "rosnClose": 196.36,
-            "rosnEma": 210.44457496394855,
-            "rosnFillBase": 210.44457496394855,
-            "rosnFill": 0
-          },
-          {
-            "date": "2010-09-30",
-            "rosnClose": 203.52,
-            "rosnEma": 207.54277703757333,
-            "rosnFillBase": 207.54277703757333,
-            "rosnFill": 0
-          },
-          {
-            "date": "2010-10-29",
-            "rosnClose": 216.01,
-            "rosnEma": 209.40197116266606,
-            "rosnFillBase": 209.40197116266606,
-            "rosnFill": 6.608028837333933
-          },
-          {
-            "date": "2010-11-30",
-            "rosnClose": 207.77,
-            "rosnEma": 211.306136552973,
-            "rosnFillBase": 211.306136552973,
-            "rosnFill": 0
-          },
-          {
-            "date": "2010-12-30",
-            "rosnClose": 218.85,
-            "rosnEma": 214.11478083527192,
-            "rosnFillBase": 214.11478083527192,
-            "rosnFill": 4.735219164728079
-          },
-          {
-            "date": "2011-01-31",
-            "rosnClose": 255,
-            "rosnEma": 221.63801019839607,
-            "rosnFillBase": 221.63801019839607,
-            "rosnFill": 33.361989801603926
-          },
-          {
-            "date": "2011-02-28",
-            "rosnClose": 271.68,
-            "rosnEma": 233.55138382101413,
-            "rosnFillBase": 233.55138382101413,
-            "rosnFill": 38.12861617898588
-          },
-          {
-            "date": "2011-03-31",
-            "rosnClose": 259.99,
-            "rosnEma": 243.65676951688056,
-            "rosnFillBase": 243.65676951688056,
-            "rosnFill": 16.33323048311945
-          },
-          {
-            "date": "2011-04-29",
-            "rosnClose": 243.6,
-            "rosnEma": 246.96144332503957,
-            "rosnFillBase": 246.96144332503957,
-            "rosnFill": 0
-          },
-          {
-            "date": "2011-05-31",
-            "rosnClose": 242.15,
-            "rosnEma": 242.18885658608366,
-            "rosnFillBase": 242.18885658608366,
-            "rosnFill": 0
-          },
-          {
-            "date": "2011-06-30",
-            "rosnClose": 236.1,
-            "rosnEma": 241.09059170622166,
-            "rosnFillBase": 241.09059170622166,
-            "rosnFill": 0
-          },
-          {
-            "date": "2011-07-29",
-            "rosnClose": 235.8,
-            "rosnEma": 239.68819383398292,
-            "rosnFillBase": 239.68819383398292,
-            "rosnFill": 0
-          },
-          {
-            "date": "2011-08-31",
-            "rosnClose": 228,
-            "rosnEma": 229.14047046115996,
-            "rosnFillBase": 229.14047046115996,
-            "rosnFill": 0
-          },
-          {
-            "date": "2011-09-30",
-            "rosnClose": 190.28,
-            "rosnEma": 221.89971667804306,
-            "rosnFillBase": 221.89971667804306,
-            "rosnFill": 0
-          },
-          {
-            "date": "2011-10-31",
-            "rosnClose": 217.82,
-            "rosnEma": 214.5370600638771,
-            "rosnFillBase": 214.5370600638771,
-            "rosnFill": 3.2829399361228866
-          },
-          {
-            "date": "2011-11-30",
-            "rosnClose": 223.13,
-            "rosnEma": 215.0478492475183,
-            "rosnFillBase": 215.0478492475183,
-            "rosnFill": 8.08215075248171
-          },
-          {
-            "date": "2011-12-30",
-            "rosnClose": 213.8,
-            "rosnEma": 213.96542637884085,
-            "rosnFillBase": 213.96542637884085,
-            "rosnFill": 0
-          },
-          {
-            "date": "2012-01-31",
-            "rosnClose": 224.83,
-            "rosnEma": 218.32362364052636,
-            "rosnFillBase": 218.32362364052636,
-            "rosnFill": 6.506376359473649
-          },
-          {
-            "date": "2012-02-29",
-            "rosnClose": 225.99,
-            "rosnEma": 219.3836518627933,
-            "rosnFillBase": 219.3836518627933,
-            "rosnFill": 6.606348137206709
-          },
-          {
-            "date": "2012-03-30",
-            "rosnClose": 210.19,
-            "rosnEma": 218.18604151446434,
-            "rosnFillBase": 218.18604151446434,
-            "rosnFill": 0
-          },
-          {
-            "date": "2012-04-28",
-            "rosnClose": 210.28,
-            "rosnEma": 215.4049991678703,
-            "rosnFillBase": 215.4049991678703,
-            "rosnFill": 0
-          },
-          {
-            "date": "2012-05-31",
-            "rosnClose": 208.57,
-            "rosnEma": 209.55627541839658,
-            "rosnFillBase": 209.55627541839658,
-            "rosnFill": 0
-          },
-          {
-            "date": "2012-06-29",
-            "rosnClose": 204.32,
-            "rosnEma": 206.82788661565596,
-            "rosnFillBase": 206.82788661565596,
-            "rosnFill": 0
-          },
-          {
-            "date": "2012-07-31",
-            "rosnClose": 195.5,
-            "rosnEma": 205.73252951697313,
-            "rosnFillBase": 205.73252951697313,
-            "rosnFill": 0
-          },
-          {
-            "date": "2012-08-31",
-            "rosnClose": 192.8,
-            "rosnEma": 203.33520542240524,
-            "rosnFillBase": 203.33520542240524,
-            "rosnFill": 0
-          },
-          {
-            "date": "2012-09-28",
-            "rosnClose": 210.92,
-            "rosnEma": 204.19618853257617,
-            "rosnFillBase": 204.19618853257617,
-            "rosnFill": 6.723811467423815
-          },
-          {
-            "date": "2012-10-31",
-            "rosnClose": 232.7,
-            "rosnEma": 209.62381492685313,
-            "rosnFillBase": 209.62381492685313,
-            "rosnFill": 23.07618507314686
-          },
-          {
-            "date": "2012-11-30",
-            "rosnClose": 243.88,
-            "rosnEma": 221.64189824638294,
-            "rosnFillBase": 221.64189824638294,
-            "rosnFill": 22.23810175361706
-          },
-          {
-            "date": "2012-12-28",
-            "rosnClose": 270.01,
-            "rosnEma": 233.70256586897102,
-            "rosnFillBase": 233.70256586897102,
-            "rosnFill": 36.30743413102897
-          },
-          {
-            "date": "2013-01-31",
-            "rosnClose": 267.15,
-            "rosnEma": 243.68306145842925,
-            "rosnFillBase": 243.68306145842925,
-            "rosnFill": 23.466938541570727
-          },
-          {
-            "date": "2013-02-28",
-            "rosnClose": 244.01,
-            "rosnEma": 247.10313885832252,
-            "rosnFillBase": 247.10313885832252,
-            "rosnFill": 0
-          },
-          {
-            "date": "2013-03-29",
-            "rosnClose": 238.66,
-            "rosnEma": 245.32900592807033,
-            "rosnFillBase": 245.32900592807033,
-            "rosnFill": 0
-          },
-          {
-            "date": "2013-04-30",
-            "rosnClose": 214.38,
-            "rosnEma": 236.8894962347157,
-            "rosnFillBase": 236.8894962347157,
-            "rosnFill": 0
-          },
-          {
-            "date": "2013-05-31",
-            "rosnClose": 211.5,
-            "rosnEma": 230.3353200592198,
-            "rosnFillBase": 230.3353200592198,
-            "rosnFill": 0
-          },
-          {
-            "date": "2013-06-28",
-            "rosnClose": 227.8,
-            "rosnEma": 226.50177636719815,
-            "rosnFillBase": 226.50177636719815,
-            "rosnFill": 1.2982236328018644
-          },
-          {
-            "date": "2013-07-31",
-            "rosnClose": 234.5,
-            "rosnEma": 231.06938913724073,
-            "rosnFillBase": 231.06938913724073,
-            "rosnFill": 3.4306108627592664
-          },
-          {
-            "date": "2013-08-30",
-            "rosnClose": 246.33,
-            "rosnEma": 232.52504827426748,
-            "rosnFillBase": 232.52504827426748,
-            "rosnFill": 13.804951725732536
-          },
-          {
-            "date": "2013-09-30",
-            "rosnClose": 263.71,
-            "rosnEma": 242.00598205571828,
-            "rosnFillBase": 242.00598205571828,
-            "rosnFill": 21.704017944281702
-          },
-          {
-            "date": "2013-10-31",
-            "rosnClose": 254,
-            "rosnEma": 248.1920559051528,
-            "rosnFillBase": 248.1920559051528,
-            "rosnFill": 5.807944094847187
-          },
-          {
-            "date": "2013-11-29",
-            "rosnClose": 238.49,
-            "rosnEma": 246.921117969402,
-            "rosnFillBase": 246.921117969402,
-            "rosnFill": 0
-          },
-          {
-            "date": "2013-12-30",
-            "rosnClose": 251.6,
-            "rosnEma": 244.77048988562026,
-            "rosnFillBase": 244.77048988562026,
-            "rosnFill": 6.82951011437973
-          },
-          {
-            "date": "2014-01-31",
-            "rosnClose": 245,
-            "rosnEma": 245.05327233534774,
-            "rosnFillBase": 245.05327233534774,
-            "rosnFill": 0
-          },
-          {
-            "date": "2014-02-28",
-            "rosnClose": 243.95,
-            "rosnEma": 245.5163946044311,
-            "rosnFillBase": 245.5163946044311,
-            "rosnFill": 0
-          },
-          {
-            "date": "2014-03-31",
-            "rosnClose": 234.53,
-            "rosnEma": 240.8278237472161,
-            "rosnFillBase": 240.8278237472161,
-            "rosnFill": 0
-          },
-          {
-            "date": "2014-04-30",
-            "rosnClose": 222.62,
-            "rosnEma": 236.48491079359061,
-            "rosnFillBase": 236.48491079359061,
-            "rosnFill": 0
-          },
-          {
-            "date": "2014-05-30",
-            "rosnClose": 226,
-            "rosnEma": 233.8461515623112,
-            "rosnFillBase": 233.8461515623112,
-            "rosnFill": 0
-          },
-          {
             "date": "2014-06-30",
             "rosnClose": 249.3,
-            "rosnEma": 237.60954186210026,
-            "rosnFillBase": 237.60954186210026,
-            "rosnFill": 11.690458137899753
+            "rosnEma": null,
+            "rosnFillBase": null,
+            "rosnFill": 0
           },
           {
             "date": "2014-07-31",
             "rosnClose": 223,
-            "rosnEma": 236.793128035357,
-            "rosnFillBase": 236.793128035357,
+            "rosnEma": null,
+            "rosnFillBase": null,
             "rosnFill": 0
           },
           {
             "date": "2014-08-29",
             "rosnClose": 226,
-            "rosnEma": 233.0880443713362,
-            "rosnFillBase": 233.0880443713362,
+            "rosnEma": null,
+            "rosnFillBase": null,
             "rosnFill": 0
           },
           {
             "date": "2014-09-30",
             "rosnClose": 232,
-            "rosnEma": 233.23208380673958,
-            "rosnFillBase": 233.23208380673958,
+            "rosnEma": null,
+            "rosnFillBase": null,
             "rosnFill": 0
           },
           {
             "date": "2014-10-31",
             "rosnClose": 239.9,
-            "rosnEma": 231.61007773038932,
-            "rosnFillBase": 231.61007773038932,
-            "rosnFill": 8.289922269610685
+            "rosnEma": 232.46675952061514,
+            "rosnFillBase": 232.46675952061514,
+            "rosnFill": 7.433240479384864
           },
           {
             "date": "2014-11-28",
             "rosnClose": 233.74,
-            "rosnEma": 233.238871378408,
-            "rosnFillBase": 233.238871378408,
-            "rosnFill": 0.5011286215920165
+            "rosnEma": 233.82471557353296,
+            "rosnFillBase": 233.82471557353296,
+            "rosnFill": 0
           },
           {
             "date": "2014-12-30",
             "rosnClose": 195.8,
-            "rosnEma": 223.6387920754173,
-            "rosnFillBase": 223.6387920754173,
+            "rosnEma": 224.0160915400598,
+            "rosnFillBase": 224.0160915400598,
             "rosnFill": 0
           },
           {
             "date": "2015-01-30",
             "rosnClose": 229.35,
-            "rosnEma": 223.5514146196818,
-            "rosnFillBase": 223.5514146196818,
-            "rosnFill": 5.798585380318201
+            "rosnEma": 223.80943189483162,
+            "rosnFillBase": 223.80943189483162,
+            "rosnFill": 5.540568105168376
           },
           {
             "date": "2015-02-27",
             "rosnClose": 265.85,
-            "rosnEma": 236.60341770293525,
-            "rosnFillBase": 236.60341770293525,
-            "rosnFill": 29.246582297064776
+            "rosnEma": 236.77986352519173,
+            "rosnFillBase": 236.77986352519173,
+            "rosnFill": 29.070136474808294
           },
           {
             "date": "2015-03-31",
             "rosnClose": 252.15,
-            "rosnEma": 240.55648808984756,
-            "rosnFillBase": 240.55648808984756,
-            "rosnFill": 11.593511910152444
+            "rosnEma": 240.67241963308052,
+            "rosnFillBase": 240.67241963308052,
+            "rosnFill": 11.477580366919483
           },
           {
             "date": "2015-04-30",
             "rosnClose": 256.5,
-            "rosnEma": 246.64383583148387,
-            "rosnFillBase": 246.64383583148387,
-            "rosnFill": 9.85616416851613
+            "rosnEma": 246.71849887254652,
+            "rosnFillBase": 246.71849887254652,
+            "rosnFill": 9.781501127453481
           },
           {
             "date": "2015-05-29",
             "rosnClose": 234,
-            "rosnEma": 247.91342324016367,
-            "rosnFillBase": 247.91342324016367,
+            "rosnEma": 247.96551325122417,
+            "rosnFillBase": 247.96551325122417,
             "rosnFill": 0
           },
           {
             "date": "2015-06-30",
             "rosnClose": 232,
-            "rosnEma": 245.5746611690648,
-            "rosnFillBase": 245.5746611690648,
+            "rosnEma": 245.6088862659927,
+            "rosnFillBase": 245.6088862659927,
             "rosnFill": 0
           },
           {
             "date": "2015-07-31",
             "rosnClose": 236.7,
-            "rosnEma": 238.81134030260162,
-            "rosnFillBase": 238.81134030260162,
+            "rosnEma": 238.83294571525272,
+            "rosnFillBase": 238.83294571525272,
             "rosnFill": 0
           },
           {
             "date": "2015-08-31",
             "rosnClose": 245.1,
-            "rosnEma": 238.97798599106116,
-            "rosnFillBase": 238.97798599106116,
-            "rosnFill": 6.122014008938834
+            "rosnEma": 238.99218155998298,
+            "rosnFillBase": 238.99218155998298,
+            "rosnFill": 6.107818440017013
           },
           {
             "date": "2015-09-30",
             "rosnClose": 242.95,
-            "rosnEma": 241.17726781769935,
-            "rosnFillBase": 241.17726781769935,
-            "rosnFill": 1.7727321823006434
+            "rosnEma": 241.18641014700657,
+            "rosnFillBase": 241.18641014700657,
+            "rosnFill": 1.7635898529934195
           },
           {
             "date": "2015-10-30",
             "rosnClose": 258.1,
-            "rosnEma": 245.47232840453103,
-            "rosnFillBase": 245.47232840453103,
-            "rosnFill": 12.627671595468996
+            "rosnEma": 245.4782163112166,
+            "rosnFillBase": 245.4782163112166,
+            "rosnFill": 12.62178368878341
           },
           {
             "date": "2015-11-30",
             "rosnClose": 265,
-            "rosnEma": 252.825757427776,
-            "rosnFillBase": 252.825757427776,
-            "rosnFill": 12.174242572223989
+            "rosnEma": 252.82970415703,
+            "rosnFillBase": 252.82970415703,
+            "rosnFill": 12.170295842970006
           },
           {
             "date": "2015-12-30",
             "rosnClose": 253.25,
-            "rosnEma": 252.0262948642441,
-            "rosnFillBase": 252.0262948642441,
-            "rosnFill": 1.2237051357558926
+            "rosnEma": 252.0288366643456,
+            "rosnFillBase": 252.0288366643456,
+            "rosnFill": 1.2211633356544098
           },
           {
             "date": "2016-01-29",
             "rosnClose": 272.45,
-            "rosnEma": 250.7720240421976,
-            "rosnFillBase": 250.7720240421976,
-            "rosnFill": 21.677975957802403
+            "rosnEma": 250.77379737467268,
+            "rosnFillBase": 250.77379737467268,
+            "rosnFill": 21.676202625327306
           },
           {
             "date": "2016-02-29",
             "rosnClose": 287.6,
-            "rosnEma": 259.79766784270026,
-            "rosnFillBase": 259.79766784270026,
-            "rosnFill": 27.80233215729976
+            "rosnEma": 259.7988329888503,
+            "rosnFillBase": 259.7988329888503,
+            "rosnFill": 27.801167011149744
           },
           {
             "date": "2016-03-31",
             "rosnClose": 305.2,
-            "rosnEma": 275.3479880822236,
-            "rosnFillBase": 275.3479880822236,
-            "rosnFill": 29.852011917776395
+            "rosnEma": 275.3091441190656,
+            "rosnFillBase": 275.3091441190656,
+            "rosnFill": 29.890855880934396
           },
           {
             "date": "2016-04-29",
             "rosnClose": 351,
-            "rosnEma": 290.9225044974027,
-            "rosnFillBase": 290.9225044974027,
-            "rosnFill": 60.07749550259729
+            "rosnEma": 290.8969825522719,
+            "rosnFillBase": 290.8969825522719,
+            "rosnFill": 60.10301744772812
           },
           {
             "date": "2016-05-31",
             "rosnClose": 316,
-            "rosnEma": 301.2262465175577,
-            "rosnFillBase": 301.2262465175577,
-            "rosnFill": 14.773753482442316
+            "rosnEma": 301.2087932652838,
+            "rosnFillBase": 301.2087932652838,
+            "rosnFill": 14.791206734716184
           },
           {
             "date": "2016-06-30",
             "rosnClose": 330,
-            "rosnEma": 310.98711450348026,
-            "rosnFillBase": 310.98711450348026,
-            "rosnFill": 19.012885496519743
+            "rosnEma": 310.97564706013316,
+            "rosnFillBase": 310.97564706013316,
+            "rosnFill": 19.024352939866844
           },
           {
             "date": "2016-07-29",
             "rosnClose": 325.5,
-            "rosnEma": 317.8633559640789,
-            "rosnFillBase": 317.8633559640789,
-            "rosnFill": 7.636644035921108
+            "rosnEma": 317.85582142238707,
+            "rosnFillBase": 317.85582142238707,
+            "rosnFill": 7.644178577612934
           },
           {
             "date": "2016-08-31",
             "rosnClose": 344.7,
-            "rosnEma": 326.02988326305314,
-            "rosnFillBase": 326.02988326305314,
-            "rosnFill": 18.670116736946852
+            "rosnEma": 326.0251269030424,
+            "rosnFillBase": 326.0251269030424,
+            "rosnFill": 18.674873096957583
           },
           {
             "date": "2016-09-30",
             "rosnClose": 342.8,
-            "rosnEma": 336.7055641886122,
-            "rosnFillBase": 336.7055641886122,
-            "rosnFill": 6.094435811387825
+            "rosnEma": 336.7025009644638,
+            "rosnFillBase": 336.7025009644638,
+            "rosnFill": 6.097499035536202
           },
           {
             "date": "2016-10-31",
             "rosnClose": 347.65,
-            "rosnEma": 340.95654074259494,
-            "rosnFillBase": 340.95654074259494,
-            "rosnFill": 6.693459257405038
+            "rosnEma": 340.9545280890889,
+            "rosnFillBase": 340.9545280890889,
+            "rosnFill": 6.695471910911067
           },
           {
             "date": "2016-11-30",
             "rosnClose": 340.2,
-            "rosnEma": 341.3306066655915,
-            "rosnFillBase": 341.3306066655915,
+            "rosnEma": 341.3292842765208,
+            "rosnFillBase": 341.3292842765208,
             "rosnFill": 0
           },
           {
             "date": "2016-12-30",
             "rosnClose": 402.8,
-            "rosnEma": 357.2674050828518,
-            "rosnFillBase": 357.2674050828518,
-            "rosnFill": 45.53259491714823
+            "rosnEma": 357.26655342861926,
+            "rosnFillBase": 357.26655342861926,
+            "rosnFill": 45.53344657138075
           },
           {
             "date": "2017-01-31",
             "rosnClose": 400.6,
-            "rosnEma": 369.89426139099635,
-            "rosnFillBase": 369.89426139099635,
-            "rosnFill": 30.705738609003674
+            "rosnEma": 369.8937018221258,
+            "rosnFillBase": 369.8937018221258,
+            "rosnFill": 30.706298177874203
           },
           {
             "date": "2017-02-28",
             "rosnClose": 331.1,
-            "rosnEma": 368.6096370820343,
-            "rosnFillBase": 368.6096370820343,
+            "rosnEma": 368.60925441932534,
+            "rosnFillBase": 368.60925441932534,
             "rosnFill": 0
           },
           {
             "date": "2017-03-31",
             "rosnClose": 323.5,
-            "rosnEma": 351.54346284240853,
-            "rosnFillBase": 351.54346284240853,
+            "rosnEma": 351.54321639730165,
+            "rosnFillBase": 351.54321639730165,
             "rosnFill": 0
           },
           {
             "date": "2017-04-28",
             "rosnClose": 317.25,
-            "rosnEma": 342.3488698575713,
-            "rosnFillBase": 342.3488698575713,
+            "rosnEma": 342.3487046626786,
+            "rosnFillBase": 342.3487046626786,
             "rosnFill": 0
           },
           {
             "date": "2017-05-31",
             "rosnClose": 301.55,
-            "rosnEma": 331.3290323808271,
-            "rosnFillBase": 331.3290323808271,
+            "rosnEma": 331.32892164885544,
+            "rosnFillBase": 331.32892164885544,
             "rosnFill": 0
           },
           {
             "date": "2017-06-30",
             "rosnClose": 323,
-            "rosnEma": 325.5222347725859,
-            "rosnFillBase": 325.5222347725859,
+            "rosnEma": 325.5221620175147,
+            "rosnFillBase": 325.5221620175147,
             "rosnFill": 0
           },
           {
             "date": "2017-07-31",
             "rosnClose": 311.3,
-            "rosnEma": 322.6938891283143,
-            "rosnFillBase": 322.6938891283143,
+            "rosnEma": 322.69384132549544,
+            "rosnFillBase": 322.69384132549544,
             "rosnFill": 0
           },
           {
             "date": "2017-08-31",
             "rosnClose": 304,
-            "rosnEma": 316.56402956939183,
-            "rosnFillBase": 316.56402956939183,
+            "rosnEma": 316.56399939271694,
+            "rosnFillBase": 316.56399939271694,
             "rosnFill": 0
           },
           {
             "date": "2017-09-29",
             "rosnClose": 318.95,
-            "rosnEma": 316.11684345878064,
-            "rosnFillBase": 316.11684345878064,
-            "rosnFill": 2.8331565412193527
+            "rosnEma": 316.11682363156996,
+            "rosnFillBase": 316.11682363156996,
+            "rosnFill": 2.8331763684300313
           },
           {
             "date": "2017-10-31",
             "rosnClose": 318.7,
-            "rosnEma": 317.3182646035877,
-            "rosnFillBase": 317.3182646035877,
-            "rosnFill": 1.3817353964122958
+            "rosnEma": 317.3182518343292,
+            "rosnFillBase": 317.3182518343292,
+            "rosnFill": 1.3817481656707855
           },
           {
             "date": "2017-11-30",
             "rosnClose": 293.6,
-            "rosnEma": 314.69904841137156,
-            "rosnFillBase": 314.69904841137156,
+            "rosnEma": 314.6990400214882,
+            "rosnFillBase": 314.6990400214882,
             "rosnFill": 0
           },
           {
             "date": "2017-12-29",
             "rosnClose": 291.5,
-            "rosnEma": 307.99911975172375,
-            "rosnFillBase": 307.99911975172375,
+            "rosnEma": 307.99911423925465,
+            "rosnFillBase": 307.99911423925465,
             "rosnFill": 0
           },
           {
             "date": "2018-01-31",
             "rosnClose": 343.2,
-            "rosnEma": 315.30222112436905,
-            "rosnFillBase": 315.30222112436905,
-            "rosnFill": 27.897778875630934
+            "rosnEma": 315.3022174292999,
+            "rosnFillBase": 315.3022174292999,
+            "rosnFill": 27.897782570700087
           },
           {
             "date": "2018-02-28",
             "rosnClose": 330.5,
-            "rosnEma": 320.28797357110324,
-            "rosnFillBase": 320.28797357110324,
-            "rosnFill": 10.212026428896763
+            "rosnEma": 320.28797104421983,
+            "rosnFillBase": 320.28797104421983,
+            "rosnFill": 10.21202895578017
           },
           {
             "date": "2018-03-30",
             "rosnClose": 313.9,
-            "rosnEma": 318.45838884833523,
-            "rosnFillBase": 318.45838884833523,
+            "rosnEma": 318.45838718807767,
+            "rosnFillBase": 318.45838718807767,
             "rosnFill": 0
           },
           {
             "date": "2018-04-30",
             "rosnClose": 383,
-            "rosnEma": 326.2370020333243,
-            "rosnFillBase": 326.2370020333243,
-            "rosnFill": 56.7629979666757
+            "rosnEma": 326.25753829351777,
+            "rosnFillBase": 326.25753829351777,
+            "rosnFill": 56.74246170648223
           },
           {
             "date": "2018-05-31",
             "rosnClose": 385.3,
-            "rosnEma": 347.1714961257431,
-            "rosnFillBase": 347.1714961257431,
-            "rosnFill": 38.12850387425692
+            "rosnEma": 347.1849892212781,
+            "rosnFillBase": 347.1849892212781,
+            "rosnFill": 38.11501077872191
           },
           {
             "date": "2018-06-29",
             "rosnClose": 396.15,
-            "rosnEma": 361.0602180186836,
-            "rosnFillBase": 361.0602180186836,
-            "rosnFill": 35.08978198131638
+            "rosnEma": 361.0690834900693,
+            "rosnFillBase": 361.0690834900693,
+            "rosnFill": 35.08091650993066
           },
           {
             "date": "2018-07-31",
             "rosnClose": 419,
-            "rosnEma": 375.6925472637701,
-            "rosnFillBase": 375.6925472637701,
-            "rosnFill": 43.30745273622989
+            "rosnEma": 375.69825686648613,
+            "rosnFillBase": 375.69825686648613,
+            "rosnFill": 43.30174313351387
           },
           {
             "date": "2018-08-31",
             "rosnClose": 435.7,
-            "rosnEma": 395.69032521876403,
-            "rosnFillBase": 395.69032521876403,
-            "rosnFill": 40.00967478123596
+            "rosnEma": 395.693929542311,
+            "rosnFillBase": 395.693929542311,
+            "rosnFill": 40.00607045768896
           },
           {
             "date": "2018-09-28",
             "rosnClose": 493,
-            "rosnEma": 413.1605202798602,
-            "rosnFillBase": 413.1605202798602,
-            "rosnFill": 79.83947972013982
+            "rosnEma": 413.16293629797036,
+            "rosnFillBase": 413.16293629797036,
+            "rosnFill": 79.83706370202964
           },
           {
             "date": "2018-10-31",
             "rosnClose": 460.45,
-            "rosnEma": 434.21287034394214,
-            "rosnFillBase": 434.21287034394214,
-            "rosnFill": 26.237129656057846
+            "rosnEma": 434.2143955132748,
+            "rosnFillBase": 434.2143955132748,
+            "rosnFill": 26.235604486725208
           },
           {
             "date": "2018-11-30",
             "rosnClose": 423.1,
-            "rosnEma": 434.0661738592083,
-            "rosnFillBase": 434.0661738592083,
+            "rosnEma": 434.06717595283754,
+            "rosnFillBase": 434.06717595283754,
             "rosnFill": 0
           },
           {
             "date": "2018-12-29",
             "rosnClose": 432.5,
-            "rosnEma": 430.074821698505,
-            "rosnFillBase": 430.074821698505,
-            "rosnFill": 2.4251783014950092
+            "rosnEma": 430.07548011171895,
+            "rosnFillBase": 430.07548011171895,
+            "rosnFill": 2.424519888281054
           },
           {
             "date": "2019-01-31",
             "rosnClose": 411.25,
-            "rosnEma": 426.78043912824046,
-            "rosnFillBase": 426.78043912824046,
+            "rosnEma": 426.78088046993145,
+            "rosnFillBase": 426.78088046993145,
             "rosnFill": 0
           },
           {
             "date": "2019-02-28",
             "rosnClose": 398.8,
-            "rosnEma": 419.7552121537339,
-            "rosnFillBase": 419.7552121537339,
+            "rosnEma": 419.7555079899717,
+            "rosnFillBase": 419.7555079899717,
             "rosnFill": 0
           },
           {
             "date": "2019-03-29",
             "rosnClose": 412,
-            "rosnEma": 414.2183489127062,
-            "rosnFillBase": 414.2183489127062,
+            "rosnEma": 414.21854721502257,
+            "rosnFillBase": 414.21854721502257,
             "rosnFill": 0
           },
           {
             "date": "2019-04-30",
             "rosnClose": 428.8,
-            "rosnEma": 419.9249442653708,
-            "rosnFillBase": 419.9249442653708,
-            "rosnFill": 8.8750557346292
+            "rosnEma": 419.9250719774117,
+            "rosnFillBase": 419.9250719774117,
+            "rosnFill": 8.874928022588335
           },
           {
             "date": "2019-05-31",
             "rosnClose": 433,
-            "rosnEma": 420.5906324616135,
-            "rosnFillBase": 420.5906324616135,
-            "rosnFill": 12.409367538386505
+            "rosnEma": 420.590716373229,
+            "rosnFillBase": 420.590716373229,
+            "rosnFill": 12.409283626771014
           },
           {
             "date": "2019-06-28",
             "rosnClose": 414.5,
-            "rosnEma": 419.8785622372456,
-            "rosnFillBase": 419.8785622372456,
+            "rosnEma": 419.8786196204344,
+            "rosnFillBase": 419.8786196204344,
             "rosnFill": 0
           },
           {
             "date": "2019-07-31",
             "rosnClose": 421.95,
-            "rosnEma": 420.44153174938407,
-            "rosnFillBase": 420.44153174938407,
-            "rosnFill": 1.5084682506159197
+            "rosnEma": 420.4415679738973,
+            "rosnFillBase": 420.4415679738973,
+            "rosnFill": 1.508432026102696
           },
           {
             "date": "2019-08-30",
             "rosnClose": 406.95,
-            "rosnEma": 415.5026670361577,
-            "rosnFillBase": 415.5026670361577,
+            "rosnEma": 415.5026903657213,
+            "rosnFillBase": 415.5026903657213,
             "rosnFill": 0
           },
           {
             "date": "2019-09-30",
             "rosnClose": 419.3,
-            "rosnEma": 417.5216687208812,
-            "rosnFillBase": 417.5216687208812,
-            "rosnFill": 1.7783312791187882
+            "rosnEma": 417.52168404928216,
+            "rosnFillBase": 417.52168404928216,
+            "rosnFill": 1.7783159507178539
           },
           {
             "date": "2019-10-31",
             "rosnClose": 426,
-            "rosnEma": 417.9720669873608,
-            "rosnFillBase": 417.9720669873608,
-            "rosnFill": 8.02793301263921
+            "rosnEma": 417.9720766637814,
+            "rosnFillBase": 417.9720766637814,
+            "rosnFill": 8.027923336218578
           },
           {
             "date": "2019-11-29",
             "rosnClose": 441,
-            "rosnEma": 429.2397720035826,
-            "rosnFillBase": 429.2397720035826,
-            "rosnFill": 11.760227996417427
+            "rosnEma": 429.23977848979484,
+            "rosnFillBase": 429.23977848979484,
+            "rosnFill": 11.760221510205156
           },
           {
             "date": "2019-12-30",
             "rosnClose": 449.7,
-            "rosnEma": 436.06759284825154,
-            "rosnFillBase": 436.06759284825154,
-            "rosnFill": 13.632407151748453
+            "rosnEma": 436.06759710993697,
+            "rosnFillBase": 436.06759710993697,
+            "rosnFill": 13.63240289006302
           },
           {
             "date": "2020-01-31",
             "rosnClose": 480.5,
-            "rosnEma": 448.820674593231,
-            "rosnFillBase": 448.820674593231,
-            "rosnFill": 31.67932540676901
+            "rosnEma": 448.82067744988615,
+            "rosnFillBase": 448.82067744988615,
+            "rosnFill": 31.679322550113852
           },
           {
             "date": "2020-02-28",
             "rosnClose": 403.4,
-            "rosnEma": 451.1411624604048,
-            "rosnFillBase": 451.1411624604048,
+            "rosnEma": 451.1411644139362,
+            "rosnFillBase": 451.1411644139362,
             "rosnFill": 0
           },
           {
             "date": "2020-03-31",
             "rosnClose": 314.35,
-            "rosnEma": 403.09733537769813,
-            "rosnFillBase": 403.09733537769813,
+            "rosnEma": 403.0973366612416,
+            "rosnFillBase": 403.0973366612416,
             "rosnFill": 0
           },
           {
             "date": "2020-04-30",
             "rosnClose": 335.65,
-            "rosnEma": 376.4825384361145,
-            "rosnFillBase": 376.4825384361145,
+            "rosnEma": 376.4825392627511,
+            "rosnFillBase": 376.4825392627511,
             "rosnFill": 0
           },
           {
             "date": "2020-05-29",
             "rosnClose": 376.2,
-            "rosnEma": 371.71732372120795,
-            "rosnFillBase": 371.71732372120795,
-            "rosnFill": 4.482676278792042
+            "rosnEma": 371.7173242865055,
+            "rosnFillBase": 371.7173242865055,
+            "rosnFill": 4.482675713494473
           },
           {
             "date": "2020-06-30",
             "rosnClose": 361.8,
-            "rosnEma": 374.1996387477816,
-            "rosnFillBase": 374.1996387477816,
+            "rosnEma": 374.19963912670687,
+            "rosnFillBase": 374.19963912670687,
             "rosnFill": 0
           },
           {
             "date": "2020-07-31",
             "rosnClose": 356.9,
-            "rosnEma": 369.46186722080597,
-            "rosnFillBase": 369.46186722080597,
+            "rosnEma": 369.4618674648441,
+            "rosnFillBase": 369.4618674648441,
             "rosnFill": 0
           },
           {
             "date": "2020-08-31",
             "rosnClose": 373.2,
-            "rosnEma": 373.12711540157545,
-            "rosnFillBase": 373.12711540157545,
-            "rosnFill": 0.07288459842453676
+            "rosnEma": 373.12711556191766,
+            "rosnFillBase": 373.12711556191766,
+            "rosnFill": 0.07288443808232614
           },
           {
             "date": "2020-09-30",
             "rosnClose": 383,
-            "rosnEma": 374.1582560481082,
-            "rosnFillBase": 374.1582560481082,
-            "rosnFill": 8.841743951891772
+            "rosnEma": 374.1582561513729,
+            "rosnFillBase": 374.1582561513729,
+            "rosnFill": 8.841743848627118
           },
           {
             "date": "2020-10-30",
             "rosnClose": 349.8,
-            "rosnEma": 375.45740193229796,
-            "rosnFillBase": 375.45740193229796,
+            "rosnEma": 375.45740199880316,
+            "rosnFillBase": 375.45740199880316,
             "rosnFill": 0
           },
           {
             "date": "2020-11-30",
             "rosnClose": 449.5,
-            "rosnEma": 394.48150287248194,
-            "rosnFillBase": 394.48150287248194,
-            "rosnFill": 55.01849712751806
+            "rosnEma": 394.4815029170611,
+            "rosnFillBase": 394.4815029170611,
+            "rosnFill": 55.01849708293889
           },
           {
             "date": "2020-12-30",
             "rosnClose": 435.1,
-            "rosnEma": 410.2844368753116,
-            "rosnFillBase": 410.2844368753116,
-            "rosnFill": 24.815563124688424
+            "rosnEma": 410.2844369040217,
+            "rosnFillBase": 410.2844369040217,
+            "rosnFill": 24.815563095978348
           },
           {
             "date": "2021-01-29",
             "rosnClose": 473,
-            "rosnEma": 434.42317180025555,
-            "rosnFillBase": 434.42317180025555,
-            "rosnFill": 38.576828199744455
+            "rosnEma": 434.42317181988903,
+            "rosnFillBase": 434.42317181988903,
+            "rosnFill": 38.576828180110965
           },
           {
             "date": "2021-02-26",
             "rosnClose": 523.35,
-            "rosnEma": 458.3442723135865,
-            "rosnFillBase": 458.3442723135865,
-            "rosnFill": 65.00572768641354
+            "rosnEma": 458.34427232674693,
+            "rosnFillBase": 458.34427232674693,
+            "rosnFill": 65.00572767325309
           },
           {
             "date": "2021-03-31",
             "rosnClose": 572.6,
-            "rosnEma": 495.3410615084631,
-            "rosnFillBase": 495.3410615084631,
-            "rosnFill": 77.25893849153692
+            "rosnEma": 495.3410615169388,
+            "rosnFillBase": 495.3410615169388,
+            "rosnFill": 77.25893848306123
           },
           {
             "date": "2021-04-30",
             "rosnClose": 525.2,
-            "rosnEma": 512.6051188152179,
-            "rosnFillBase": 512.6051188152179,
-            "rosnFill": 12.594881184782139
+            "rosnEma": 512.6051188206764,
+            "rosnFillBase": 512.6051188206764,
+            "rosnFill": 12.594881179323693
           },
           {
             "date": "2021-05-31",
             "rosnClose": 531.4,
-            "rosnEma": 519.3565729701853,
-            "rosnFillBase": 519.3565729701853,
-            "rosnFill": 12.043427029814666
+            "rosnEma": 519.356572973844,
+            "rosnFillBase": 519.356572973844,
+            "rosnFill": 12.043427026155996
           },
           {
             "date": "2021-06-30",
             "rosnClose": 571.2,
-            "rosnEma": 530.51599621145,
-            "rosnFillBase": 530.51599621145,
-            "rosnFill": 40.68400378855006
+            "rosnEma": 530.5159962138061,
+            "rosnFillBase": 530.5159962138061,
+            "rosnFill": 40.6840037861939
           },
           {
             "date": "2021-07-30",
             "rosnClose": 544.5,
-            "rosnEma": 541.4938825591885,
-            "rosnFillBase": 541.4938825591885,
-            "rosnFill": 3.006117440811522
+            "rosnEma": 541.4938825607059,
+            "rosnFillBase": 541.4938825607059,
+            "rosnFill": 3.006117439294144
           },
           {
             "date": "2021-08-31",
             "rosnClose": 533.6,
-            "rosnEma": 543.2794370075309,
-            "rosnFillBase": 543.2794370075309,
+            "rosnEma": 543.2794370085082,
+            "rosnFillBase": 543.2794370085082,
             "rosnFill": 0
           },
           {
             "date": "2021-09-30",
             "rosnClose": 614.35,
-            "rosnEma": 555.0500957539209,
-            "rosnFillBase": 555.0500957539209,
-            "rosnFill": 59.29990424607911
+            "rosnEma": 555.0500957545504,
+            "rosnFillBase": 555.0500957545504,
+            "rosnFill": 59.299904245449625
           },
           {
             "date": "2021-10-29",
             "rosnClose": 636.1,
-            "rosnEma": 584.3293362515287,
-            "rosnFillBase": 584.3293362515287,
-            "rosnFill": 51.77066374847129
+            "rosnEma": 584.3293362519422,
+            "rosnFillBase": 584.3293362519422,
+            "rosnFill": 51.770663748057814
           },
           {
             "date": "2021-11-30",
             "rosnClose": 566.1,
-            "rosnEma": 592.0972186672346,
-            "rosnFillBase": 592.0972186672346,
+            "rosnEma": 592.0972186675064,
+            "rosnFillBase": 592.0972186675064,
             "rosnFill": 0
           },
           {
             "date": "2021-12-30",
             "rosnClose": 599,
-            "rosnEma": 586.3858030312946,
-            "rosnFillBase": 586.3858030312946,
-            "rosnFill": 12.614196968705414
+            "rosnEma": 586.3858030314695,
+            "rosnFillBase": 586.3858030314695,
+            "rosnFill": 12.61419696853045
           },
           {
             "date": "2022-01-31",
             "rosnClose": 576.95,
-            "rosnEma": 584.0645097241534,
-            "rosnFillBase": 584.0645097241534,
+            "rosnEma": 584.0645097242708,
+            "rosnFillBase": 584.0645097242708,
             "rosnFill": 0
           },
           {
             "date": "2022-02-25",
             "rosnClose": 307.95,
-            "rosnEma": 562.1478700556129,
-            "rosnFillBase": 562.1478700556129,
+            "rosnEma": 562.1478700556946,
+            "rosnFillBase": 562.1478700556946,
             "rosnFill": 0
           },
           {
             "date": "2022-03-31",
             "rosnClose": 437.5,
-            "rosnEma": 541.5959137036427,
-            "rosnFillBase": 541.5959137036427,
+            "rosnEma": 541.5959137037153,
+            "rosnFillBase": 541.5959137037153,
             "rosnFill": 0
           },
           {
             "date": "2022-04-29",
             "rosnClose": 409,
-            "rosnEma": 493.8276895856715,
-            "rosnFillBase": 493.8276895856715,
+            "rosnEma": 493.827689585719,
+            "rosnFillBase": 493.827689585719,
             "rosnFill": 0
           },
           {
             "date": "2022-05-31",
             "rosnClose": 377,
-            "rosnEma": 461.13523812858017,
-            "rosnFillBase": 461.13523812858017,
+            "rosnEma": 461.1352381286133,
+            "rosnFillBase": 461.1352381286133,
             "rosnFill": 0
           },
           {
             "date": "2022-06-30",
             "rosnClose": 362.25,
-            "rosnEma": 431.8714308465666,
-            "rosnFillBase": 431.8714308465666,
+            "rosnEma": 431.87143084658834,
+            "rosnFillBase": 431.87143084658834,
             "rosnFill": 0
           },
           {
             "date": "2022-07-29",
             "rosnClose": 353,
-            "rosnEma": 401.39014381440757,
-            "rosnFillBase": 401.39014381440757,
+            "rosnEma": 401.3901438144218,
+            "rosnFillBase": 401.3901438144218,
             "rosnFill": 0
           },
           {
             "date": "2022-08-31",
             "rosnClose": 368,
-            "rosnEma": 381.1333211120966,
-            "rosnFillBase": 381.1333211120966,
+            "rosnEma": 381.13332111210553,
+            "rosnFillBase": 381.13332111210553,
             "rosnFill": 0
           },
           {
             "date": "2022-09-30",
             "rosnClose": 264.05,
-            "rosnEma": 363.5955346104393,
-            "rosnFillBase": 363.5955346104393,
+            "rosnEma": 363.5955346104449,
+            "rosnFillBase": 363.5955346104449,
             "rosnFill": 0
           },
           {
             "date": "2022-10-31",
             "rosnClose": 333.9,
-            "rosnEma": 344.6128411367865,
-            "rosnFillBase": 344.6128411367865,
+            "rosnEma": 344.6128411367902,
+            "rosnFillBase": 344.6128411367902,
             "rosnFill": 0
           },
           {
             "date": "2022-11-30",
             "rosnClose": 336.25,
-            "rosnEma": 343.2001578337934,
-            "rosnFillBase": 343.2001578337934,
+            "rosnEma": 343.2001578337959,
+            "rosnFillBase": 343.2001578337959,
             "rosnFill": 0
           },
           {
             "date": "2022-12-30",
             "rosnClose": 365.4,
-            "rosnEma": 342.99588734928705,
-            "rosnFillBase": 342.99588734928705,
-            "rosnFill": 22.404112650712932
+            "rosnEma": 342.9958873492887,
+            "rosnFillBase": 342.9958873492887,
+            "rosnFill": 22.404112650711284
           },
           {
             "date": "2023-01-31",
             "rosnClose": 340.75,
-            "rosnEma": 344.40556856089796,
-            "rosnFillBase": 344.40556856089796,
+            "rosnEma": 344.4055685608991,
+            "rosnFillBase": 344.4055685608991,
             "rosnFill": 0
           },
           {
             "date": "2023-02-28",
             "rosnClose": 358.4,
-            "rosnEma": 345.8360685859511,
-            "rosnFillBase": 345.8360685859511,
-            "rosnFill": 12.563931414048852
+            "rosnEma": 345.8360685859518,
+            "rosnFillBase": 345.8360685859518,
+            "rosnFill": 12.56393141404817
           },
           {
             "date": "2023-03-31",
             "rosnClose": 380.9,
-            "rosnEma": 354.8025732440883,
-            "rosnFillBase": 354.8025732440883,
-            "rosnFill": 26.09742675591167
+            "rosnEma": 354.8025732440887,
+            "rosnFillBase": 354.8025732440887,
+            "rosnFill": 26.097426755911272
           },
           {
             "date": "2023-04-28",
             "rosnClose": 393.8,
-            "rosnEma": 367.7644917177153,
-            "rosnFillBase": 367.7644917177153,
-            "rosnFill": 26.035508282284695
+            "rosnEma": 367.7644917177157,
+            "rosnFillBase": 367.7644917177157,
+            "rosnFill": 26.035508282284297
           },
           {
             "date": "2023-05-31",
             "rosnClose": 450.1,
-            "rosnEma": 383.37776849919726,
-            "rosnFillBase": 383.37776849919726,
-            "rosnFill": 66.72223150080276
+            "rosnEma": 383.37776849919754,
+            "rosnFillBase": 383.37776849919754,
+            "rosnFill": 66.72223150080248
           },
           {
             "date": "2023-06-30",
             "rosnClose": 482.35,
-            "rosnEma": 414.1799575893015,
-            "rosnFillBase": 414.1799575893015,
-            "rosnFill": 68.1700424106985
+            "rosnEma": 414.17995758930164,
+            "rosnFillBase": 414.17995758930164,
+            "rosnFill": 68.17004241069839
           },
           {
             "date": "2023-07-31",
             "rosnClose": 508.75,
-            "rosnEma": 438.79484196420583,
-            "rosnFillBase": 438.79484196420583,
-            "rosnFill": 69.95515803579417
+            "rosnEma": 438.79484196420594,
+            "rosnFillBase": 438.79484196420594,
+            "rosnFill": 69.95515803579406
           },
           {
             "date": "2023-08-31",
             "rosnClose": 556.15,
-            "rosnEma": 476.2126885295588,
-            "rosnFillBase": 476.2126885295588,
-            "rosnFill": 79.93731147044116
+            "rosnEma": 476.21268852955893,
+            "rosnFillBase": 476.21268852955893,
+            "rosnFill": 79.93731147044105
           },
           {
             "date": "2023-09-29",
             "rosnClose": 537,
-            "rosnEma": 499.72490853146826,
-            "rosnFillBase": 499.72490853146826,
-            "rosnFill": 37.27509146853174
+            "rosnEma": 499.7249085314683,
+            "rosnFillBase": 499.7249085314683,
+            "rosnFill": 37.275091468531684
           },
           {
             "date": "2023-10-31",
             "rosnClose": 574.55,
-            "rosnEma": 524.4103596580528,
-            "rosnFillBase": 524.4103596580528,
-            "rosnFill": 50.13964034194714
+            "rosnEma": 524.4103596580529,
+            "rosnFillBase": 524.4103596580529,
+            "rosnFill": 50.13964034194703
           },
           {
             "date": "2023-11-30",
             "rosnClose": 584.3,
-            "rosnEma": 545.8950122165078,
-            "rosnFillBase": 545.8950122165078,
-            "rosnFill": 38.404987783492174
+            "rosnEma": 545.8950122165079,
+            "rosnFillBase": 545.8950122165079,
+            "rosnFill": 38.40498778349206
           },
           {
             "date": "2023-12-29",
             "rosnClose": 593.2,
-            "rosnEma": 555.014035052683,
-            "rosnFillBase": 555.014035052683,
-            "rosnFill": 38.185964947317075
+            "rosnEma": 555.0140350526832,
+            "rosnFillBase": 555.0140350526832,
+            "rosnFill": 38.18596494731685
           },
           {
             "date": "2024-01-31",
             "rosnClose": 575,
-            "rosnEma": 564.6004371648445,
-            "rosnFillBase": 564.6004371648445,
-            "rosnFill": 10.399562835155507
+            "rosnEma": 564.6004371648446,
+            "rosnFillBase": 564.6004371648446,
+            "rosnFill": 10.399562835155393
           },
           {
             "date": "2024-02-29",
             "rosnClose": 578,
-            "rosnEma": 569.9645620395714,
-            "rosnFillBase": 569.9645620395714,
-            "rosnFill": 8.035437960428567
+            "rosnEma": 569.9645620395715,
+            "rosnFillBase": 569.9645620395715,
+            "rosnFill": 8.035437960428453
           },
           {
             "date": "2024-03-29",
             "rosnClose": 565.75,
-            "rosnEma": 570.7960629753875,
-            "rosnFillBase": 570.7960629753875,
+            "rosnEma": 570.7960629753876,
+            "rosnFillBase": 570.7960629753876,
             "rosnFill": 0
           },
           {
@@ -3590,148 +3233,155 @@
           {
             "date": "2025-03-31",
             "rosnClose": 490.5,
-            "rosnEma": 528.409510786486,
-            "rosnFillBase": 528.409510786486,
+            "rosnEma": 529.3229195761996,
+            "rosnFillBase": 529.3229195761996,
             "rosnFill": 0
           },
           {
             "date": "2025-04-30",
             "rosnClose": 454.5,
-            "rosnEma": 500.13281457660497,
-            "rosnFillBase": 500.13281457660497,
+            "rosnEma": 505.42896474621625,
+            "rosnFillBase": 505.42896474621625,
             "rosnFill": 0
           },
           {
-            "date": "2025-05-31",
-            "rosnClose": 428.35,
-            "rosnEma": 472.6879163196243,
-            "rosnFillBase": 472.6879163196243,
+            "date": "2025-05-30",
+            "rosnClose": 427.15,
+            "rosnEma": 481.30753779814444,
+            "rosnFillBase": 481.30753779814444,
             "rosnFill": 0
           },
           {
             "date": "2025-06-30",
             "rosnClose": 442.3,
-            "rosnEma": 458.4419681035759,
-            "rosnFillBase": 458.4419681035759,
+            "rosnEma": 467.1778014985438,
+            "rosnFillBase": 467.1778014985438,
             "rosnFill": 0
           },
           {
             "date": "2025-07-31",
             "rosnClose": 419.65,
-            "rosnEma": 440.4208784956935,
-            "rosnFillBase": 440.4208784956935,
+            "rosnEma": 449.95191856446263,
+            "rosnFillBase": 449.95191856446263,
             "rosnFill": 0
           },
           {
-            "date": "2025-08-31",
-            "rosnClose": 463,
-            "rosnEma": 448.13846978195215,
-            "rosnFillBase": 448.13846978195215,
-            "rosnFill": 14.861530218047847
+            "date": "2025-08-29",
+            "rosnClose": 459.75,
+            "rosnEma": 452.44583676623023,
+            "rosnFillBase": 452.44583676623023,
+            "rosnFill": 7.304163233769771
           },
           {
             "date": "2025-09-30",
             "rosnClose": 411.4,
-            "rosnEma": 444.38913183696354,
-            "rosnFillBase": 444.38913183696354,
+            "rosnEma": 447.82088403677267,
+            "rosnFillBase": 447.82088403677267,
             "rosnFill": 0
           },
           {
             "date": "2025-10-31",
             "rosnClose": 382.45,
-            "rosnEma": 425.6811716561973,
-            "rosnFillBase": 425.6811716561973,
+            "rosnEma": 430.13580766051797,
+            "rosnFillBase": 430.13580766051797,
             "rosnFill": 0
           },
           {
-            "date": "2025-11-30",
-            "rosnClose": 407.35,
-            "rosnEma": 413.69155027335563,
-            "rosnFillBase": 413.69155027335563,
+            "date": "2025-11-28",
+            "rosnClose": 405,
+            "rosnEma": 418.9130948487175,
+            "rosnFillBase": 418.9130948487175,
             "rosnFill": 0
           },
           {
             "date": "2025-12-30",
             "rosnClose": 409,
-            "rosnEma": 410.99916610051986,
-            "rosnFillBase": 410.99916610051986,
+            "rosnEma": 414.69038770702406,
+            "rosnFillBase": 414.69038770702406,
             "rosnFill": 0
           },
           {
-            "date": "2026-01-31",
-            "rosnClose": 408.6,
-            "rosnEma": 406.68892305040106,
-            "rosnFillBase": 406.68892305040106,
-            "rosnFill": 1.9110769495989643
+            "date": "2026-01-30",
+            "rosnClose": 407.75,
+            "rosnEma": 409.82617243626254,
+            "rosnFillBase": 409.82617243626254,
+            "rosnFill": 0
           },
           {
-            "date": "2026-02-28",
-            "rosnClose": 405.85,
-            "rosnEma": 401.9099318803381,
-            "rosnFillBase": 401.9099318803381,
-            "rosnFill": 3.9400681196619303
+            "date": "2026-02-27",
+            "rosnClose": 394.25,
+            "rosnEma": 404.56358492151355,
+            "rosnFillBase": 404.56358492151355,
+            "rosnFill": 0
           },
           {
             "date": "2026-03-31",
             "rosnClose": 481.75,
-            "rosnEma": 437.5637195119539,
-            "rosnFillBase": 437.5637195119539,
-            "rosnFill": 44.18628048804612
+            "rosnEma": 434.09486002925047,
+            "rosnFillBase": 434.09486002925047,
+            "rosnFill": 47.65513997074953
           },
           {
             "date": "2026-04-30",
             "rosnClose": 428.25,
-            "rosnEma": 441.6766432460325,
-            "rosnFillBase": 441.6766432460325,
+            "rosnEma": 438.72366276723324,
+            "rosnFillBase": 438.72366276723324,
             "rosnFill": 0
           },
           {
-            "date": "2026-05-31",
-            "rosnClose": 390.5,
-            "rosnEma": 425.0426409306009,
-            "rosnFillBase": 425.0426409306009,
+            "date": "2026-05-29",
+            "rosnClose": 389.35,
+            "rosnEma": 427.2730817509094,
+            "rosnFillBase": 427.2730817509094,
             "rosnFill": 0
           },
           {
             "date": "2026-06-30",
             "rosnClose": 328.95,
-            "rosnEma": 392.08468452210803,
-            "rosnFillBase": 392.08468452210803,
+            "rosnEma": 399.75765022189177,
+            "rosnFillBase": 399.75765022189177,
             "rosnFill": 0
           },
           {
             "date": "2026-07-31",
             "rosnClose": 347.7,
-            "rosnEma": 361.1169690833834,
-            "rosnFillBase": 361.1169690833834,
+            "rosnEma": 372.674327201769,
+            "rosnFillBase": 372.674327201769,
             "rosnFill": 0
           },
           {
             "date": "2026-08-31",
             "rosnClose": 316.3,
-            "rosnEma": 345.8617197053354,
-            "rosnFillBase": 345.8617197053354,
+            "rosnEma": 356.5400445810473,
+            "rosnFillBase": 356.5400445810473,
             "rosnFill": 0
           },
           {
             "date": "2026-09-30",
             "rosnClose": 344.65,
-            "rosnEma": 348.01725741120396,
-            "rosnFillBase": 348.01725741120396,
+            "rosnEma": 354.18246222557667,
+            "rosnFillBase": 354.18246222557667,
             "rosnFill": 0
           },
           {
-            "date": "2026-10-31",
-            "rosnClose": 384.8,
-            "rosnEma": 359.71654121505946,
-            "rosnFillBase": 359.71654121505946,
-            "rosnFill": 25.083458784940547
+            "date": "2026-10-30",
+            "rosnClose": 383.65,
+            "rosnEma": 361.42824994447426,
+            "rosnFillBase": 361.42824994447426,
+            "rosnFill": 22.221750055525717
           },
           {
             "date": "2026-11-30",
             "rosnClose": 327.25,
-            "rosnEma": 354.58895211303656,
-            "rosnFillBase": 354.58895211303656,
+            "rosnEma": 356.3888779500599,
+            "rosnFillBase": 356.3888779500599,
+            "rosnFill": 0
+          },
+          {
+            "date": "2026-12-01",
+            "rosnClose": 322.7,
+            "rosnEma": 355.7217714559993,
+            "rosnFillBase": 355.7217714559993,
             "rosnFill": 0
           }
         ]
@@ -5160,6 +4810,13 @@
             "hgClose": 5.461999893188477,
             "hgEma": 6.266138236522074,
             "hgFillBase": 6.266138236522074,
+            "hgFill": 0
+          },
+          {
+            "date": "2026-12-01",
+            "hgClose": 5.504000186920166,
+            "hgEma": 6.251046393955699,
+            "hgFillBase": 6.251046393955699,
             "hgFill": 0
           }
         ]

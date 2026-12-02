@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "fetchedAt": "2026-12-01T03:10:16.270Z",
+  "fetchedAt": "2026-12-02T01:33:22.048Z",
   "source": "autostat.ru HTML-релизы HCV >16т (АО «ППК»), не API и не ряд АЕБ",
   "note": "Живые месяцы — публичные HTML-новости autostat.ru (HCV полной массой от 16 т, данные АО «ППК»). Отдельного ряда АЕБ по HCV >16т нет. Помесячная детализация 2015–2024 — реконструкция лендинга из квартальных/годовых сводок ±10%; годовые суммы сходятся с публикациями. Доли ОЕМ — только когда месячный релиз называет марки.",
   "series": {
@@ -721,11 +721,11 @@
           "value": 3990
         }
       ],
-      "error": "скан autostat не удался: не найден свежайший id новости (https://m.autostat.ru/news/: curl: таймаут соединения (код 28); m.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://www.autostat.ru/news/: curl: таймаут соединения (код 28); www.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://m.autostat.ru/news/themes-6/: curl: таймаут соединения (код 28); m.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://www.autostat.ru/news/themes-6/: curl: таймаут соединения (код 28); www.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://m.autostat.ru/news/themes-7/: curl: таймаут соединения (код 28); m.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://www.autostat.ru/news/themes-7/: curl: таймаут соединения (код 28); www.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://m.autostat.ru/press-releases/: curl: таймаут соединения (код 28); m.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://www.autostat.ru/press-releases/: curl: таймаут соединения (код 28); www.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28))",
-      "lastAttempt": "2026-12-01T03:10:16.270Z",
+      "error": null,
+      "lastAttempt": "2026-12-02T01:33:22.048Z",
       "live": {
         "source": "https://www.autostat.ru/news/ (HCV >16т: «Рынок крупнотоннажных…» / «Продажи новых крупнотоннажных|тяжёлых…», штуки из описания релиза)",
-        "fetchedAt": "2026-11-30T03:11:07.283Z",
+        "fetchedAt": "2026-12-02T01:33:22.048Z",
         "appended": 0,
         "revised": 0
       }
@@ -1455,71 +1455,71 @@
         "sourceUrl": "https://rosstat.gov.ru/enterprise_industrial"
       },
       "asOf": "2026-09-01",
-      "fetchedAt": "2026-12-01T03:11:58.302Z",
+      "fetchedAt": "2026-12-02T01:35:16.196Z",
       "error": null,
       "errors": [
-        "Proizvodstvo_mes_2017-2024.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "Prom_11-2025.xlsx: ssl.rosstat.gov.ru: сброс соединения (TLS/TCP) (код 56); ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "Prom_12_2025.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "Prom_01_2026.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "Prom_09-2025.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "Prom_10-2025.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "Prom_08-2025.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "Prom_07-2025.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "Prom_06-2025.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "Prom_04-2025.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "Prom_05-2025.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "Prom_03-2025.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "Prom_02-2025.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "Prom_01-2025.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "Prom_12-2024.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "prom_11-2024.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "prom_10-2024.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "prom_08-2024.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "prom_09-2024.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "Prom_07_2024.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "prom_06-2024.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "prom_03-2024.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "prom_05-2024.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "prom_04-2024.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "prom_02-2024.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "prom_01-2024.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "prom_11-2023.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "Prom_12_2023.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "prom_10-2023.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "prom_09-2023.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "prom_07-2023.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "prom_06-2023.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "prom_08-2023.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "prom_05-2023.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "prom_04-2023.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "prom_02-2023.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "prom_03-2023.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "prom-december_2022.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "prom_01-2023.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "prom-november_2022.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "prom-october_2022.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "prom-september_2022.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "prom-august_2022.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "prom-july_2022.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "prom-june_2022.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "prom-may_2022.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "prom-april_2022.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "prom-march_2022.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "prom-february_2022.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "Proizvodstvo_mes_2017-2024.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "Prom_12_2025.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "Prom_11-2025.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "Prom_01_2026.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "Prom_10-2025.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "Prom_07-2025.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "Prom_08-2025.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "Prom_09-2025.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "Prom_06-2025.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "Prom_04-2025.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "Prom_05-2025.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "Prom_03-2025.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "Prom_02-2025.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "Prom_01-2025.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "Prom_12-2024.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom_10-2024.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom_09-2024.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom_08-2024.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "Prom_07_2024.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom_11-2024.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom_06-2024.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom_05-2024.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom_04-2024.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom_03-2024.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom_02-2024.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom_01-2024.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "Prom_12_2023.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom_11-2023.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom_10-2023.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom_09-2023.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom_08-2023.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom_07-2023.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom_05-2023.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom_06-2023.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom_04-2023.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom_03-2023.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom_02-2023.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom_01-2023.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom-december_2022.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom-october_2022.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom-november_2022.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom-september_2022.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom-august_2022.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom-july_2022.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom-june_2022.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom-may_2022.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom-april_2022.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom-march_2022.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
         "prom-december.xlsx: нет строки ОКПД2 29.10.4 / Российская Федерация без учета новых субъектов (с 01.01.2023)",
+        "prom-february_2022.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
+        "prom-january_2022.xlsx: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
         "Prom-november.xlsx: нет строки ОКПД2 29.10.4 / Российская Федерация без учета новых субъектов (с 01.01.2023)",
-        "prom-january_2022.xlsx: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-        "Prom-october.xlsx: нет строки ОКПД2 29.10.4 / Российская Федерация без учета новых субъектов (с 01.01.2023)",
-        "Prom-september.xlsx: нет строки ОКПД2 29.10.4 / Российская Федерация без учета новых субъектов (с 01.01.2023)",
-        "Prom-july.xlsx: нет строки ОКПД2 29.10.4 / Российская Федерация без учета новых субъектов (с 01.01.2023)",
-        "Prom-june.xlsx: нет строки ОКПД2 29.10.4 / Российская Федерация без учета новых субъектов (с 01.01.2023)",
         "Prom-august.xlsx: нет строки ОКПД2 29.10.4 / Российская Федерация без учета новых субъектов (с 01.01.2023)",
+        "Prom-september.xlsx: нет строки ОКПД2 29.10.4 / Российская Федерация без учета новых субъектов (с 01.01.2023)",
+        "Prom-october.xlsx: нет строки ОКПД2 29.10.4 / Российская Федерация без учета новых субъектов (с 01.01.2023)",
+        "Prom-july.xlsx: нет строки ОКПД2 29.10.4 / Российская Федерация без учета новых субъектов (с 01.01.2023)",
+        "Prom_april.xlsx: нет строки ОКПД2 29.10.4 / Российская Федерация без учета новых субъектов (с 01.01.2023)",
+        "Prom-june.xlsx: нет строки ОКПД2 29.10.4 / Российская Федерация без учета новых субъектов (с 01.01.2023)",
         "Prom-may.xlsx: нет строки ОКПД2 29.10.4 / Российская Федерация без учета новых субъектов (с 01.01.2023)",
         "Prom-march.xlsx: нет строки ОКПД2 29.10.4 / Российская Федерация без учета новых субъектов (с 01.01.2023)",
-        "Prom-february.xlsx: нет строки ОКПД2 29.10.4 / Российская Федерация без учета новых субъектов (с 01.01.2023)",
-        "Prom_april.xlsx: нет строки ОКПД2 29.10.4 / Российская Федерация без учета новых субъектов (с 01.01.2023)",
-        "Prom-january.xlsx: нет строки ОКПД2 29.10.4 / Российская Федерация без учета новых субъектов (с 01.01.2023)"
+        "Prom-january.xlsx: нет строки ОКПД2 29.10.4 / Российская Федерация без учета новых субъектов (с 01.01.2023)",
+        "Prom-february.xlsx: нет строки ОКПД2 29.10.4 / Российская Федерация без учета новых субъектов (с 01.01.2023)"
       ]
     },
     "napiLeasing": {
@@ -1708,7 +1708,7 @@
         "https://assocleasing.ru/avtolizing-i-avtorynok/napi-itogi-lizinga-avtomobiley-spetstekhniki-i-selkhoztekhniki-po-itogam-trekh-kvartalov-2026-goda/"
       ],
       "asOf": "2026-09-01",
-      "fetchedAt": "2026-12-01T03:10:16.271Z",
+      "fetchedAt": "2026-12-02T01:33:22.055Z",
       "error": null
     }
   },
@@ -1812,7 +1812,7 @@
     "source": "https://www.autostat.ru/news/63442/",
     "modelsNote": null,
     "error": null,
-    "lastAttempt": "2026-11-12T05:40:56.439Z"
+    "lastAttempt": "2026-12-02T01:33:22.048Z"
   },
   "aeb": {
     "month": "2026-10-01",
@@ -1820,7 +1820,7 @@
     "autostat": -20,
     "source": null,
     "note": "АЕБ недоступен/релиз не найден (https://aebrus.ru/en/media/press-releases/: релиз по грузовикам за месяц не найден; https://aebrus.ru/en/media/press-releases/sales-of-cars-and-light-commercial) — публикуем один ряд Autostat, среднее не считаем",
-    "checkedAt": "2026-11-30T03:11:07.283Z"
+    "checkedAt": "2026-12-02T01:33:22.048Z"
   },
   "scrape": {
     "autostat": {
@@ -1835,21 +1835,21 @@
       "units": 2687,
       "yoy": -27,
       "source": "https://www.autostat.ru/news/63041/",
-      "fetchedAt": "2026-11-12T05:40:56.439Z"
+      "fetchedAt": "2026-12-02T01:33:22.048Z"
     },
     {
       "period": "2026-09-01",
       "units": 3418,
       "yoy": -3.3,
       "source": "https://www.autostat.ru/news/63290/",
-      "fetchedAt": "2026-11-12T05:40:56.439Z"
+      "fetchedAt": "2026-12-02T01:33:22.048Z"
     },
     {
       "period": "2026-10-01",
       "units": 3990,
       "yoy": -20,
       "source": "https://www.autostat.ru/news/63442/",
-      "fetchedAt": "2026-11-12T05:40:56.439Z"
+      "fetchedAt": "2026-12-02T01:33:22.048Z"
     }
   ]
 }
