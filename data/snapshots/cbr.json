@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "fetchedAt": "2026-12-02T01:13:40.898Z",
+  "fetchedAt": "2026-12-03T01:12:16.233Z",
   "keyRate": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "value": 14
   },
   "keyRateError": null,
@@ -488,13 +488,13 @@
       "value": 14
     },
     {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "value": 14
     }
   ],
   "usdRub": {
-    "value": 83.0415,
-    "date": "2026-12-02",
+    "value": 83.0426,
+    "date": "2026-12-03",
     "source": "www.cbr.ru XML_daily R01235",
     "usedCache": false,
     "error": null
@@ -981,8 +981,8 @@
       "value": 82.2732
     },
     {
-      "date": "2026-12-02",
-      "value": 83.0415
+      "date": "2026-12-03",
+      "value": 83.0426
     }
   ],
   "cnyHistory": [
@@ -1467,8 +1467,8 @@
       "value": 12.327
     },
     {
-      "date": "2026-12-02",
-      "value": 12.4195
+      "date": "2026-12-03",
+      "value": 12.4308
     }
   ],
   "cpi": {
@@ -3574,13 +3574,13 @@
     }
   ],
   "cpiDual": {
-    "ok": false,
+    "ok": true,
     "month": "2026-10",
     "rosstat": 6.87,
-    "cbr": null,
-    "gapPp": null,
+    "cbr": 6.87,
+    "gapPp": 0,
     "warn": false,
-    "note": "таблица ЦБ hd_base/infl за общий месяц недоступна — публикуем один длинный ряд Росстата, среднее не считаем"
+    "note": "сверка: таблица ЦБ hd_base/infl за 2026-10 подтверждает 6,87% г/г (разрыв 0,00 п.п. — округление м/м-индексов); среднее не считаем"
   },
   "cpiError": null,
   "m2Yoy": {
@@ -7766,6 +7766,10 @@
       {
         "date": "2026-11-30",
         "value": 14.15
+      },
+      {
+        "date": "2026-12-01",
+        "value": 14.09
       }
     ]
   },
@@ -8249,6 +8253,10 @@
     {
       "date": "2026-11-30",
       "value": 14.15
+    },
+    {
+      "date": "2026-12-01",
+      "value": 14.09
     }
   ],
   "ruoniaError": null,
@@ -8583,7 +8591,7 @@
     "source": "sbercib.ru/publication/prognoz-klyuchevoi-stavki-na-2026-god",
     "fetchedAt": "2026-10-26T02:55:39.298Z",
     "error": "SberCIB forecast: не разобрали таблицу месяц→ставка",
-    "lastAttempt": "2026-12-02T01:13:40.614Z"
+    "lastAttempt": "2026-12-03T01:12:15.928Z"
   },
   "depositMax": {
     "value": null,

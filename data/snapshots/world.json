@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02T02:57:42.613Z",
+  "fetchedAt": "2026-12-03T01:12:16.233Z",
   "status": "ok",
   "sections": [
     {
@@ -10,36 +10,36 @@
       "headline": "Ликвидность под наблюдением: буфер ON RRP почти исчерпан",
       "soWhat": "SOFR выше IORB — репо-напряжение; буфер ON RRP почти исчерпан",
       "metrics": {
-        "sofr": 4.03,
-        "sofrDate": "2026-11-30",
+        "sofr": 4.02,
+        "sofrDate": "2026-12-01",
         "iorb": 3.9,
         "iorbDate": "2026-11-30",
-        "spreadBp": 13.000000000000034,
-        "rrpBn": 0.57,
-        "rrpDate": "2026-12-01",
+        "spreadBp": 11.999999999999966,
+        "rrpBn": 0.876,
+        "rrpDate": "2026-12-02",
         "walclBn": 6732.044,
-        "tgaBn": 965.602,
-        "netLiquidityBn": 5765.872
+        "tgaBn": 1031.763,
+        "netLiquidityBn": 5699.405
       },
       "signals": [
         {
           "id": "rrp_buf",
           "name": "Буфер ON RRP",
-          "value": 0.57,
+          "value": 0.876,
           "unit": "млрд $",
           "word": "исчерпан"
         },
         {
           "id": "spread",
           "name": "SOFR − IORB",
-          "value": 13.000000000000034,
+          "value": 11.999999999999966,
           "unit": "б.п.",
           "word": "напряжение"
         },
         {
           "id": "hy",
           "name": "HY OAS",
-          "value": 3.6,
+          "value": 3.51,
           "unit": "п.п.",
           "word": "нейтральный"
         }
@@ -48,9 +48,9 @@
         {
           "id": "sofr",
           "title": "SOFR",
-          "latest": 4.03,
+          "latest": 4.02,
           "unit": "%",
-          "asOf": "2026-11-30",
+          "asOf": "2026-12-01",
           "source": "NY Fed last/120.json · запасной ряд FRED SOFR · fred-api",
           "points": [
             {
@@ -468,11 +468,15 @@
             {
               "date": "2026-11-30",
               "value": 4.03
+            },
+            {
+              "date": "2026-12-01",
+              "value": 4.02
             }
           ],
           "emptyReason": null,
           "meaning": "Обеспеченная ставка овернайт. Это факт рынка репо, не прогноз фьючерса. График — ряд FRED SOFR; последнее значение берём с NY Fed, если оно есть.",
-          "conclusion": "SOFR 4,03% на 2026-11-30. Это фактическая овернайт-ставка, не SOFR-фьючерс.",
+          "conclusion": "SOFR 4,02% на 2026-12-01. Это фактическая овернайт-ставка, не SOFR-фьючерс.",
           "color": "#0C0C0C",
           "showMA": true,
           "mode": "LIVE",
@@ -486,7 +490,7 @@
           "title": "IORB",
           "latest": 3.9,
           "unit": "%",
-          "asOf": "2026-12-02",
+          "asOf": "2026-12-03",
           "source": "FRED IORB · fred-api",
           "points": [
             {
@@ -750,7 +754,7 @@
               "value": 3.9
             },
             {
-              "date": "2026-12-02",
+              "date": "2026-12-03",
               "value": 3.9
             }
           ],
@@ -768,9 +772,9 @@
         {
           "id": "sofr_iorb_spread",
           "title": "Спред SOFR − IORB",
-          "latest": 13.000000000000034,
+          "latest": 11.999999999999966,
           "unit": "б.п.",
-          "asOf": "2026-11-30",
+          "asOf": "2026-12-01",
           "source": "SOFR (NY Fed или FRED) минус FRED IORB, в базисных пунктах",
           "points": [
             {
@@ -1028,11 +1032,15 @@
             {
               "date": "2026-11-30",
               "value": 13.000000000000034
+            },
+            {
+              "date": "2026-12-01",
+              "value": 11.999999999999966
             }
           ],
           "emptyReason": null,
           "meaning": "Положительный спред — репо дороже пола IORB. Это напряжение в овернайт-рынке, не прогноз ставки.",
-          "conclusion": "Спред 13 б.п. — SOFR заметно выше IORB.",
+          "conclusion": "Спред 12 б.п. — SOFR заметно выше IORB.",
           "color": "#B8860B",
           "showMA": true,
           "mode": "LIVE",
@@ -1044,9 +1052,9 @@
         {
           "id": "sofr30dayavg",
           "title": "SOFR 30-дневная средняя",
-          "latest": 3.93302,
+          "latest": 3.93536,
           "unit": "%",
-          "asOf": "2026-12-01",
+          "asOf": "2026-12-02",
           "source": "FRED SOFR30DAYAVG · fred-api",
           "points": [
             {
@@ -1462,13 +1470,13 @@
               "value": 3.93033
             },
             {
-              "date": "2026-12-01",
-              "value": 3.93302
+              "date": "2026-12-02",
+              "value": 3.93536
             }
           ],
           "emptyReason": null,
           "meaning": "Сглаженный SOFR FRED SOFR30DAYAVG. Это средняя, не фьючерс CME.",
-          "conclusion": "30-дневная средняя SOFR 3,93%.",
+          "conclusion": "30-дневная средняя SOFR 3,94%.",
           "color": "#0C0C0C",
           "showMA": true,
           "mode": "LIVE",
@@ -1482,7 +1490,7 @@
           "title": "Effective federal funds (DFF)",
           "latest": 3.89,
           "unit": "%",
-          "asOf": "2026-11-30",
+          "asOf": "2026-12-01",
           "source": "FRED DFF · fred-api",
           "points": [
             {
@@ -2056,6 +2064,10 @@
             {
               "date": "2026-11-30",
               "value": 3.89
+            },
+            {
+              "date": "2026-12-01",
+              "value": 3.89
             }
           ],
           "emptyReason": null,
@@ -2072,9 +2084,9 @@
         {
           "id": "rrp",
           "title": "ON RRP",
-          "latest": 0.57,
+          "latest": 0.876,
           "unit": "млрд $",
-          "asOf": "2026-12-01",
+          "asOf": "2026-12-02",
           "source": "FRED RRPONTSYD · fred-api",
           "points": [
             {
@@ -2650,13 +2662,13 @@
               "value": 0.242
             },
             {
-              "date": "2026-12-01",
-              "value": 0.57
+              "date": "2026-12-02",
+              "value": 0.876
             }
           ],
           "emptyReason": null,
           "meaning": "Овернайт reverse repo ФРС. Пока остаток большой, он амортизирует изъятие ликвидности. Исчерпание буфера — наблюдение, не призыв к сделке.",
-          "conclusion": "ON RRP 0,6 млрд $ — буфер почти исчерпан.",
+          "conclusion": "ON RRP 0,9 млрд $ — буфер почти исчерпан.",
           "color": "#A81829",
           "showMA": true,
           "mode": "LIVE",
@@ -3260,9 +3272,9 @@
         {
           "id": "tga",
           "title": "TGA — счёт Казначейства",
-          "latest": 965.602,
+          "latest": 1031.763,
           "unit": "млрд $",
-          "asOf": "2026-11-30",
+          "asOf": "2026-12-01",
           "source": "Treasury DTS operating_cash_balance open_today_bal · Treasury General Account (TGA) Opening Balance",
           "points": [
             {
@@ -3488,11 +3500,15 @@
             {
               "date": "2026-11-30",
               "value": 965.602
+            },
+            {
+              "date": "2026-12-01",
+              "value": 1031.763
             }
           ],
           "emptyReason": null,
           "meaning": "Остаток TGA. Рост TGA изымает ликвидность из системы, падение — возвращает. Поле open_today_bal, не close.",
-          "conclusion": "TGA 966 млрд $ на 2026-11-30.",
+          "conclusion": "TGA 1 032 млрд $ на 2026-12-01.",
           "color": "#0C0C0C",
           "showMA": true,
           "mode": "LIVE",
@@ -3732,7 +3748,7 @@
           ],
           "emptyReason": null,
           "meaning": "Счётная ликвидность: баланс ФРС минус TGA минус ON RRP. Это арифметика трёх официальных рядов, не индекс Bloomberg.",
-          "conclusion": "Net liquidity 5 766 млрд $ = WALCL − TGA − ON RRP.",
+          "conclusion": "Net liquidity 5 699 млрд $ = WALCL − TGA − ON RRP.",
           "color": "#0C0C0C",
           "showMA": true,
           "mode": "LIVE",
@@ -3744,9 +3760,9 @@
         {
           "id": "hy_oas",
           "title": "US HY OAS",
-          "latest": 3.6,
+          "latest": 3.51,
           "unit": "п.п.",
-          "asOf": "2026-11-30",
+          "asOf": "2026-12-01",
           "source": "FRED BAMLH0A0HYM2 · fred-api",
           "points": [
             {
@@ -3892,11 +3908,15 @@
             {
               "date": "2026-11-30",
               "value": 3.6
+            },
+            {
+              "date": "2026-12-01",
+              "value": 3.51
             }
           ],
           "emptyReason": null,
           "meaning": "Опционная премия US High Yield (ICE BofA). Шире спред — дороже кредит. Это общий HY, не Tech HY.",
-          "conclusion": "HY OAS 3,6 п.п.",
+          "conclusion": "HY OAS 3,51 п.п.",
           "color": "#A81829",
           "showMA": true,
           "mode": "LIVE",
@@ -3908,9 +3928,9 @@
         {
           "id": "sofr_futures",
           "title": "SOFR-фьючерсы · implied 3M (Atlanta Fed MPT)",
-          "latest": 4.2873,
+          "latest": 4.2998,
           "unit": "%",
-          "asOf": "2026-11-30",
+          "asOf": "2026-12-01",
           "source": "Atlanta Fed Market Probability Tracker: распределение из опционов на 3-мес. SOFR CME (с разрешения CME). Last-цены фьючерсов CME не загружаем.",
           "points": [
             {
@@ -4092,11 +4112,15 @@
             {
               "date": "2026-11-30",
               "value": 4.2873
+            },
+            {
+              "date": "2026-12-01",
+              "value": 4.2998
             }
           ],
           "emptyReason": null,
           "meaning": "Implied 3-мес. SOFR из опционов CME, официальная оценка ФРС Атланты. Это не last фьючерса CME.",
-          "conclusion": "Ближайшее окно SR3: implied mean 4,29% на 2026-11-30 (Atlanta Fed MPT по опционам CME, не last фьючерса). Это выше спотового SOFR 4,03%: рынок закладывает более высокую 3-мес. среднюю, чем сегодняшний овернайт. Выше верхней границы коридора FOMC 375bps - 400bps (3,75–4%). Вероятность 3-мес. средней ниже коридора 0,9%, выше — 98,2% (как публикует MPT). Реализованная 90-дневная средняя FRED SOFR90DAYAVG 3,88% — то, к чему 3-мес. контракт сходится; расхождение со implied не доказывает причинность. Спотовый SOFR — факт овернайт NY Fed/FRED; path — опционная оценка ФРС Атланты.",
+          "conclusion": "Ближайшее окно SR3: implied mean 4,3% на 2026-12-01 (Atlanta Fed MPT по опционам CME, не last фьючерса). Это выше спотового SOFR 4,02%: рынок закладывает более высокую 3-мес. среднюю, чем сегодняшний овернайт. Выше верхней границы коридора FOMC 375bps - 400bps (3,75–4%). Вероятность 3-мес. средней ниже коридора 0,4%, выше — 98,6% (как публикует MPT). Реализованная 90-дневная средняя FRED SOFR90DAYAVG 3,88% — то, к чему 3-мес. контракт сходится; расхождение со implied не доказывает причинность. Спотовый SOFR — факт овернайт NY Fed/FRED; path — опционная оценка ФРС Атланты.",
           "color": "#0C0C0C",
           "showMA": true,
           "mode": "LIVE",
@@ -4108,9 +4132,9 @@
         {
           "id": "tech_hy",
           "title": "HY OAS по рейтингу · ICE BofA",
-          "latest": 13.71,
+          "latest": 13.53,
           "unit": "п.п.",
-          "asOf": "2026-11-30",
+          "asOf": "2026-12-01",
           "source": "FRED BAMLH0A3HYC · fred-api",
           "points": [
             {
@@ -4256,11 +4280,15 @@
             {
               "date": "2026-11-30",
               "value": 13.71
+            },
+            {
+              "date": "2026-12-01",
+              "value": 13.53
             }
           ],
           "emptyReason": null,
           "meaning": "Исходный лендинг писал Tech HY. В FRED нет отраслевого Tech HY OAS (проверено). Берём официальные под-индексы ICE BofA по рейтингу через FRED — цена кредита по качеству, не сектор tech.",
-          "conclusion": "CCC OAS 13,71 п.п. против BB 2,13 п.п. (разрыв 11,58 п.п. на 2026-11-30). Разрыв CCC−BB расширился с 11,18 — стресс в худших кредитах, не «tech». Single-B 3,95 п.п. Кросс-чек: HY 3,6 п.п. против IG 0,96 п.п. Окно FRED ICE сейчас с ~2023-08-28 (скользящие 3 года) — точки до 2023 не выдумываем. MA 7 лет неполная.",
+          "conclusion": "CCC OAS 13,53 п.п. против BB 2,06 п.п. (разрыв 11,47 п.п. на 2026-12-01). Разрыв CCC−BB сузился с 11,58 — худшие кредиты дешевеют относительно BB, не сектор tech. Single-B 3,86 п.п. Кросс-чек: HY 3,51 п.п. против IG 0,95 п.п. Окно FRED ICE сейчас с ~2023-08-28 (скользящие 3 года) — точки до 2023 не выдумываем. MA 7 лет неполная.",
           "color": "#A81829",
           "showMA": true,
           "mode": "LIVE",
@@ -4476,14 +4504,14 @@
         {
           "id": "fomc_calendar",
           "title": "Календарь событий FOMC",
-          "latest": 7,
+          "latest": 6,
           "unit": "дн. до заседания",
           "asOf": "2026-12-09",
           "source": "Календарь Board of Governors, json/calendar.json — первоисточник, не Investing.com.",
           "points": [],
           "emptyReason": null,
           "meaning": "Календарь Board of Governors, json/calendar.json — первоисточник, не Investing.com.",
-          "conclusion": "До следующего FOMC Meeting 7 дней (statement 08.12–09.12.2026, ET 2:00 p.m.). Это календарь Board of Governors, не вероятность решения.",
+          "conclusion": "До следующего FOMC Meeting 6 дней (statement 08.12–09.12.2026, ET 2:00 p.m.). Это календарь Board of Governors, не вероятность решения.",
           "color": "#0C0C0C",
           "showMA": false,
           "mode": "LIVE",
@@ -4495,7 +4523,7 @@
               "time": "2:00 p.m.",
               "type": "FOMC",
               "kind": "meeting",
-              "daysUntil": 7
+              "daysUntil": 6
             },
             {
               "date": "2026-12-09",
@@ -4504,7 +4532,7 @@
               "time": "2:30 p.m.",
               "type": "FOMC",
               "kind": "press",
-              "daysUntil": 7
+              "daysUntil": 6
             },
             {
               "date": "2026-12-30",
@@ -4513,7 +4541,7 @@
               "time": "2:00 p.m.",
               "type": "FOMC",
               "kind": "minutes",
-              "daysUntil": 28
+              "daysUntil": 27
             }
           ],
           "past": [
@@ -4524,7 +4552,7 @@
               "time": "2:00 p.m.",
               "type": "FOMC",
               "kind": "meeting",
-              "daysUntil": -126
+              "daysUntil": -127
             },
             {
               "date": "2026-07-29",
@@ -4533,7 +4561,7 @@
               "time": "2:30 p.m.",
               "type": "FOMC",
               "kind": "press",
-              "daysUntil": -126
+              "daysUntil": -127
             },
             {
               "date": "2026-08-19",
@@ -4542,7 +4570,7 @@
               "time": "2:00 p.m.",
               "type": "FOMC",
               "kind": "minutes",
-              "daysUntil": -105
+              "daysUntil": -106
             },
             {
               "date": "2026-09-02",
@@ -4551,7 +4579,7 @@
               "time": "2:00 p.m.",
               "type": "Beige",
               "kind": "beige",
-              "daysUntil": -91
+              "daysUntil": -92
             },
             {
               "date": "2026-09-16",
@@ -4560,7 +4588,7 @@
               "time": "2:00 p.m.",
               "type": "FOMC",
               "kind": "meeting",
-              "daysUntil": -77
+              "daysUntil": -78
             },
             {
               "date": "2026-09-16",
@@ -4569,7 +4597,7 @@
               "time": "2:30 p.m.",
               "type": "FOMC",
               "kind": "press",
-              "daysUntil": -77
+              "daysUntil": -78
             },
             {
               "date": "2026-10-07",
@@ -4578,7 +4606,7 @@
               "time": "2:00 p.m.",
               "type": "FOMC",
               "kind": "minutes",
-              "daysUntil": -56
+              "daysUntil": -57
             },
             {
               "date": "2026-10-14",
@@ -4587,7 +4615,7 @@
               "time": "2:00 p.m.",
               "type": "Beige",
               "kind": "beige",
-              "daysUntil": -49
+              "daysUntil": -50
             },
             {
               "date": "2026-10-28",
@@ -4596,7 +4624,7 @@
               "time": "2:00 p.m.",
               "type": "FOMC",
               "kind": "meeting",
-              "daysUntil": -35
+              "daysUntil": -36
             },
             {
               "date": "2026-10-28",
@@ -4605,7 +4633,7 @@
               "time": "2:30 p.m.",
               "type": "FOMC",
               "kind": "press",
-              "daysUntil": -35
+              "daysUntil": -36
             },
             {
               "date": "2026-11-18",
@@ -4614,7 +4642,7 @@
               "time": "2:00 p.m.",
               "type": "FOMC",
               "kind": "minutes",
-              "daysUntil": -14
+              "daysUntil": -15
             },
             {
               "date": "2026-11-25",
@@ -4623,7 +4651,7 @@
               "time": "2:00 p.m.",
               "type": "Beige",
               "kind": "beige",
-              "daysUntil": -7
+              "daysUntil": -8
             }
           ],
           "nextMeeting": {
@@ -4631,7 +4659,7 @@
             "startDate": "2026-12-08",
             "title": "FOMC Meeting",
             "time": "2:00 p.m.",
-            "daysUntil": 7
+            "daysUntil": 6
           }
         }
       ]
@@ -35256,9 +35284,9 @@
         {
           "id": "t10y3m",
           "title": "Кривая 10л − 3мес (T10Y3M)",
-          "latest": 0.61,
+          "latest": 0.74,
           "unit": "п.п.",
-          "asOf": "2026-11-30",
+          "asOf": "2026-12-02",
           "source": "FRED T10Y3M · fred-api",
           "points": [
             {
@@ -37416,11 +37444,15 @@
             {
               "date": "2026-11-30",
               "value": 0.61
+            },
+            {
+              "date": "2026-12-02",
+              "value": 0.74
             }
           ],
           "emptyReason": null,
           "meaning": "Рецессионный фон США, не AI-сигнал. Ниже нуля — инверсия. Это ряд FRED, не вероятность рецессии из модели.",
-          "conclusion": "Спред 0,61 п.п. — кривая не инвертирована.",
+          "conclusion": "Спред 0,74 п.п. — кривая не инвертирована.",
           "color": "#0C0C0C",
           "showMA": true,
           "mode": "LIVE",
@@ -48926,7 +48958,7 @@
           "latest": 86,
           "unit": "индекс",
           "asOf": "2026-10-01",
-          "source": "FRED IY3344 · fred-api",
+          "source": "FRED IY3344 · fredgraph.csv",
           "points": [
             {
               "date": "2005-12-01",
@@ -53377,26 +53409,26 @@
       "conclusion": "площадки согласованы, среднее всё равно не показываем Фаза: стресс. Вместо Fear & Greed — реализованная волатильность из тех же свечей Coinbase; вместо доминации CoinGecko — официальные споты Coinbase через FRED (CBBTCUSD/CBETHUSD).",
       "divergence": {
         "status": "ok",
-        "coinbase": 59755.085,
-        "binance": 59818.78,
+        "coinbase": 59258.885,
+        "binance": 59320.01,
         "mid": null,
-        "gapPct": 0.10653665832412412,
+        "gapPct": 0.10309591770103778,
         "diverged": false,
         "note": "площадки согласованы, среднее всё равно не показываем"
       },
       "phase": {
         "label": "стресс",
         "tone": "bad",
-        "text": "Цена ниже MA 12 мес при повышенной волатильности — стресс. Цена 59 752 $ против MA 12 мес 71 646; волатильность 49,6% против её MA 40,3%."
+        "text": "Цена ниже MA 12 мес при повышенной волатильности — стресс. Цена 59 240 $ против MA 12 мес 71 607; волатильность 49,5% против её MA 40,3%."
       },
       "phaseRule": "Правило фазы (официальные ряды, не таксономия CoinGecko): цена BTC против MA 12 мес и реализованная волатильность против её MA 12 мес. Цена выше MA и волатильность не выше своей средней — «рост»; цена выше MA при повышенной волатильности — «перегрев»; цена ниже MA при спокойной волатильности — «остывание»; цена ниже MA при повышенной волатильности — «стресс». MA 7 лет — длинный ориентир на графиках.",
       "cards": [
         {
           "id": "btc_coinbase",
           "title": "BTC-USD Coinbase",
-          "latest": 59751.9,
+          "latest": 59239.82,
           "unit": "$",
-          "asOf": "2026-12-02",
+          "asOf": "2026-12-03",
           "source": "Coinbase Exchange BTC-USD candles granularity=86400, monthly last close",
           "points": [
             {
@@ -53828,13 +53860,13 @@
               "value": 59539.5
             },
             {
-              "date": "2026-12-02",
-              "value": 59751.9
+              "date": "2026-12-03",
+              "value": 59239.82
             }
           ],
           "emptyReason": null,
           "meaning": "Цена ниже MA 12 мес — цикл остывает. Месячные закрытия официальных свечей Coinbase Exchange; спот и расхождение с Binance — отдельно, среднее не считаем.",
-          "conclusion": "Последнее закрытие 59 752 $, MA 12 мес 71 646, MA 7 лет 50 219.",
+          "conclusion": "Последнее закрытие 59 240 $, MA 12 мес 71 607, MA 7 лет 50 213.",
           "color": "#A81829",
           "showMA": true,
           "mode": "LIVE",
@@ -53846,7 +53878,7 @@
         {
           "id": "btc_binance",
           "title": "BTCUSDT Binance",
-          "latest": 59818.78,
+          "latest": 59320.01,
           "unit": "$",
           "asOf": "2026-12-01",
           "source": "Binance data-api.binance.vision BTCUSDT klines interval=1M",
@@ -54281,12 +54313,12 @@
             },
             {
               "date": "2026-12-01",
-              "value": 59818.78
+              "value": 59320.01
             }
           ],
           "emptyReason": null,
           "meaning": "Цена ниже MA 12 мес — цикл остывает. Месячные klines data-api.binance.vision; при расхождении с Coinbase — флаг, не среднее.",
-          "conclusion": "Последнее закрытие 59 819 $, MA 12 мес 70 396, MA 7 лет 50 741.",
+          "conclusion": "Последнее закрытие 59 320 $, MA 12 мес 70 354, MA 7 лет 50 735.",
           "color": "#A81829",
           "showMA": true,
           "mode": "LIVE",
@@ -54298,9 +54330,9 @@
         {
           "id": "btc_realized_vol",
           "title": "Реализованная волатильность BTC · Coinbase, не Fear & Greed",
-          "latest": 49.57576807676505,
+          "latest": 49.516260485397055,
           "unit": "% годовых",
-          "asOf": "2026-12-02",
+          "asOf": "2026-12-03",
           "source": "счёт из месячных закрытий Coinbase Exchange BTC-USD (тот же снимок) · alternative.me не загружаем",
           "points": [
             {
@@ -54684,13 +54716,13 @@
               "value": 49.42633113325494
             },
             {
-              "date": "2026-12-02",
-              "value": 49.57576807676505
+              "date": "2026-12-03",
+              "value": 49.516260485397055
             }
           ],
           "emptyReason": null,
           "meaning": "Реализованная волатильность BTC · Coinbase, не Fear & Greed: 12-месячное скользящее стандартное отклонение месячных лог-доходностей тех же официальных свечей Coinbase Exchange, годовое (×√12), в процентах. Индекс alternative.me не в реестре источников и не загружается.",
-          "conclusion": "Реализованная волатильность 49,6% годовых против MA 12 мес 40,3%. Высокая волатильность = стресс.",
+          "conclusion": "Реализованная волатильность 49,5% годовых против MA 12 мес 40,3%. Высокая волатильность = стресс.",
           "color": "#A81829",
           "showMA": true,
           "mode": "LIVE",
@@ -54702,9 +54734,9 @@
         {
           "id": "cbbtcusd",
           "title": "Bitcoin — официальный спот Coinbase (FRED CBBTCUSD)",
-          "latest": 59340.39,
+          "latest": 59279.06,
           "unit": "$",
-          "asOf": "2026-11-30",
+          "asOf": "2026-12-02",
           "source": "FRED CBBTCUSD · fred-api",
           "points": [
             {
@@ -55278,11 +55310,15 @@
             {
               "date": "2026-11-30",
               "value": 59340.39
+            },
+            {
+              "date": "2026-12-02",
+              "value": 59279.06
             }
           ],
           "emptyReason": null,
           "meaning": "Ряд авторства Coinbase, зеркалируемый St. Louis Fed. Живая замена слота CoinGecko: это официальная цена, а НЕ market-cap доминация. Сверка с историей свечей Coinbase — та же площадка, два канала данных; средних не считаем.",
-          "conclusion": "FRED CBBTCUSD: 59 340 $.",
+          "conclusion": "FRED CBBTCUSD: 59 279 $.",
           "color": "#0C0C0C",
           "showMA": true,
           "mode": "LIVE",
@@ -55294,9 +55330,9 @@
         {
           "id": "cbethusd",
           "title": "Ethereum — официальный спот Coinbase (FRED CBETHUSD)",
-          "latest": 1658.25,
+          "latest": 1660.43,
           "unit": "$",
-          "asOf": "2026-11-30",
+          "asOf": "2026-12-02",
           "source": "FRED CBETHUSD · fred-api",
           "points": [
             {
@@ -55806,11 +55842,15 @@
             {
               "date": "2026-11-30",
               "value": 1658.25
+            },
+            {
+              "date": "2026-12-02",
+              "value": 1660.43
             }
           ],
           "emptyReason": null,
           "meaning": "Ряд авторства Coinbase через FRED. Вторая нога замены слота CoinGecko: цены двух активов, кросс BTC/ETH — отношение двух официальных спотов, не доминация по капитализации.",
-          "conclusion": "FRED CBETHUSD: 1 658 $.",
+          "conclusion": "FRED CBETHUSD: 1 660 $.",
           "color": "#0C0C0C",
           "showMA": true,
           "mode": "LIVE",
@@ -58304,9 +58344,9 @@
     {
       "id": "sofr",
       "title": "SOFR",
-      "latest": 4.03,
+      "latest": 4.02,
       "unit": "%",
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "source": "NY Fed last/120.json · запасной ряд FRED SOFR · fred-api",
       "points": [
         {
@@ -58724,11 +58764,15 @@
         {
           "date": "2026-11-30",
           "value": 4.03
+        },
+        {
+          "date": "2026-12-01",
+          "value": 4.02
         }
       ],
       "emptyReason": null,
       "meaning": "Обеспеченная ставка овернайт. Это факт рынка репо, не прогноз фьючерса. График — ряд FRED SOFR; последнее значение берём с NY Fed, если оно есть.",
-      "conclusion": "SOFR 4,03% на 2026-11-30. Это фактическая овернайт-ставка, не SOFR-фьючерс.",
+      "conclusion": "SOFR 4,02% на 2026-12-01. Это фактическая овернайт-ставка, не SOFR-фьючерс.",
       "color": "#0C0C0C",
       "showMA": true,
       "mode": "LIVE",
@@ -58742,7 +58786,7 @@
       "title": "IORB",
       "latest": 3.9,
       "unit": "%",
-      "asOf": "2026-12-02",
+      "asOf": "2026-12-03",
       "source": "FRED IORB · fred-api",
       "points": [
         {
@@ -59006,7 +59050,7 @@
           "value": 3.9
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-03",
           "value": 3.9
         }
       ],
@@ -59024,9 +59068,9 @@
     {
       "id": "sofr_iorb_spread",
       "title": "Спред SOFR − IORB",
-      "latest": 13.000000000000034,
+      "latest": 11.999999999999966,
       "unit": "б.п.",
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "source": "SOFR (NY Fed или FRED) минус FRED IORB, в базисных пунктах",
       "points": [
         {
@@ -59284,11 +59328,15 @@
         {
           "date": "2026-11-30",
           "value": 13.000000000000034
+        },
+        {
+          "date": "2026-12-01",
+          "value": 11.999999999999966
         }
       ],
       "emptyReason": null,
       "meaning": "Положительный спред — репо дороже пола IORB. Это напряжение в овернайт-рынке, не прогноз ставки.",
-      "conclusion": "Спред 13 б.п. — SOFR заметно выше IORB.",
+      "conclusion": "Спред 12 б.п. — SOFR заметно выше IORB.",
       "color": "#B8860B",
       "showMA": true,
       "mode": "LIVE",
@@ -59300,9 +59348,9 @@
     {
       "id": "sofr30dayavg",
       "title": "SOFR 30-дневная средняя",
-      "latest": 3.93302,
+      "latest": 3.93536,
       "unit": "%",
-      "asOf": "2026-12-01",
+      "asOf": "2026-12-02",
       "source": "FRED SOFR30DAYAVG · fred-api",
       "points": [
         {
@@ -59718,13 +59766,13 @@
           "value": 3.93033
         },
         {
-          "date": "2026-12-01",
-          "value": 3.93302
+          "date": "2026-12-02",
+          "value": 3.93536
         }
       ],
       "emptyReason": null,
       "meaning": "Сглаженный SOFR FRED SOFR30DAYAVG. Это средняя, не фьючерс CME.",
-      "conclusion": "30-дневная средняя SOFR 3,93%.",
+      "conclusion": "30-дневная средняя SOFR 3,94%.",
       "color": "#0C0C0C",
       "showMA": true,
       "mode": "LIVE",
@@ -59738,7 +59786,7 @@
       "title": "Effective federal funds (DFF)",
       "latest": 3.89,
       "unit": "%",
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "source": "FRED DFF · fred-api",
       "points": [
         {
@@ -60312,6 +60360,10 @@
         {
           "date": "2026-11-30",
           "value": 3.89
+        },
+        {
+          "date": "2026-12-01",
+          "value": 3.89
         }
       ],
       "emptyReason": null,
@@ -60328,9 +60380,9 @@
     {
       "id": "rrp",
       "title": "ON RRP",
-      "latest": 0.57,
+      "latest": 0.876,
       "unit": "млрд $",
-      "asOf": "2026-12-01",
+      "asOf": "2026-12-02",
       "source": "FRED RRPONTSYD · fred-api",
       "points": [
         {
@@ -60906,13 +60958,13 @@
           "value": 0.242
         },
         {
-          "date": "2026-12-01",
-          "value": 0.57
+          "date": "2026-12-02",
+          "value": 0.876
         }
       ],
       "emptyReason": null,
       "meaning": "Овернайт reverse repo ФРС. Пока остаток большой, он амортизирует изъятие ликвидности. Исчерпание буфера — наблюдение, не призыв к сделке.",
-      "conclusion": "ON RRP 0,6 млрд $ — буфер почти исчерпан.",
+      "conclusion": "ON RRP 0,9 млрд $ — буфер почти исчерпан.",
       "color": "#A81829",
       "showMA": true,
       "mode": "LIVE",
@@ -61516,9 +61568,9 @@
     {
       "id": "tga",
       "title": "TGA — счёт Казначейства",
-      "latest": 965.602,
+      "latest": 1031.763,
       "unit": "млрд $",
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "source": "Treasury DTS operating_cash_balance open_today_bal · Treasury General Account (TGA) Opening Balance",
       "points": [
         {
@@ -61744,11 +61796,15 @@
         {
           "date": "2026-11-30",
           "value": 965.602
+        },
+        {
+          "date": "2026-12-01",
+          "value": 1031.763
         }
       ],
       "emptyReason": null,
       "meaning": "Остаток TGA. Рост TGA изымает ликвидность из системы, падение — возвращает. Поле open_today_bal, не close.",
-      "conclusion": "TGA 966 млрд $ на 2026-11-30.",
+      "conclusion": "TGA 1 032 млрд $ на 2026-12-01.",
       "color": "#0C0C0C",
       "showMA": true,
       "mode": "LIVE",
@@ -61988,7 +62044,7 @@
       ],
       "emptyReason": null,
       "meaning": "Счётная ликвидность: баланс ФРС минус TGA минус ON RRP. Это арифметика трёх официальных рядов, не индекс Bloomberg.",
-      "conclusion": "Net liquidity 5 766 млрд $ = WALCL − TGA − ON RRP.",
+      "conclusion": "Net liquidity 5 699 млрд $ = WALCL − TGA − ON RRP.",
       "color": "#0C0C0C",
       "showMA": true,
       "mode": "LIVE",
@@ -62000,9 +62056,9 @@
     {
       "id": "hy_oas",
       "title": "US HY OAS",
-      "latest": 3.6,
+      "latest": 3.51,
       "unit": "п.п.",
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "source": "FRED BAMLH0A0HYM2 · fred-api",
       "points": [
         {
@@ -62148,11 +62204,15 @@
         {
           "date": "2026-11-30",
           "value": 3.6
+        },
+        {
+          "date": "2026-12-01",
+          "value": 3.51
         }
       ],
       "emptyReason": null,
       "meaning": "Опционная премия US High Yield (ICE BofA). Шире спред — дороже кредит. Это общий HY, не Tech HY.",
-      "conclusion": "HY OAS 3,6 п.п.",
+      "conclusion": "HY OAS 3,51 п.п.",
       "color": "#A81829",
       "showMA": true,
       "mode": "LIVE",
@@ -62164,9 +62224,9 @@
     {
       "id": "sofr_futures",
       "title": "SOFR-фьючерсы · implied 3M (Atlanta Fed MPT)",
-      "latest": 4.2873,
+      "latest": 4.2998,
       "unit": "%",
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "source": "Atlanta Fed Market Probability Tracker: распределение из опционов на 3-мес. SOFR CME (с разрешения CME). Last-цены фьючерсов CME не загружаем.",
       "points": [
         {
@@ -62348,11 +62408,15 @@
         {
           "date": "2026-11-30",
           "value": 4.2873
+        },
+        {
+          "date": "2026-12-01",
+          "value": 4.2998
         }
       ],
       "emptyReason": null,
       "meaning": "Implied 3-мес. SOFR из опционов CME, официальная оценка ФРС Атланты. Это не last фьючерса CME.",
-      "conclusion": "Ближайшее окно SR3: implied mean 4,29% на 2026-11-30 (Atlanta Fed MPT по опционам CME, не last фьючерса). Это выше спотового SOFR 4,03%: рынок закладывает более высокую 3-мес. среднюю, чем сегодняшний овернайт. Выше верхней границы коридора FOMC 375bps - 400bps (3,75–4%). Вероятность 3-мес. средней ниже коридора 0,9%, выше — 98,2% (как публикует MPT). Реализованная 90-дневная средняя FRED SOFR90DAYAVG 3,88% — то, к чему 3-мес. контракт сходится; расхождение со implied не доказывает причинность. Спотовый SOFR — факт овернайт NY Fed/FRED; path — опционная оценка ФРС Атланты.",
+      "conclusion": "Ближайшее окно SR3: implied mean 4,3% на 2026-12-01 (Atlanta Fed MPT по опционам CME, не last фьючерса). Это выше спотового SOFR 4,02%: рынок закладывает более высокую 3-мес. среднюю, чем сегодняшний овернайт. Выше верхней границы коридора FOMC 375bps - 400bps (3,75–4%). Вероятность 3-мес. средней ниже коридора 0,4%, выше — 98,6% (как публикует MPT). Реализованная 90-дневная средняя FRED SOFR90DAYAVG 3,88% — то, к чему 3-мес. контракт сходится; расхождение со implied не доказывает причинность. Спотовый SOFR — факт овернайт NY Fed/FRED; path — опционная оценка ФРС Атланты.",
       "color": "#0C0C0C",
       "showMA": true,
       "mode": "LIVE",
@@ -62364,9 +62428,9 @@
     {
       "id": "tech_hy",
       "title": "HY OAS по рейтингу · ICE BofA",
-      "latest": 13.71,
+      "latest": 13.53,
       "unit": "п.п.",
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "source": "FRED BAMLH0A3HYC · fred-api",
       "points": [
         {
@@ -62512,11 +62576,15 @@
         {
           "date": "2026-11-30",
           "value": 13.71
+        },
+        {
+          "date": "2026-12-01",
+          "value": 13.53
         }
       ],
       "emptyReason": null,
       "meaning": "Исходный лендинг писал Tech HY. В FRED нет отраслевого Tech HY OAS (проверено). Берём официальные под-индексы ICE BofA по рейтингу через FRED — цена кредита по качеству, не сектор tech.",
-      "conclusion": "CCC OAS 13,71 п.п. против BB 2,13 п.п. (разрыв 11,58 п.п. на 2026-11-30). Разрыв CCC−BB расширился с 11,18 — стресс в худших кредитах, не «tech». Single-B 3,95 п.п. Кросс-чек: HY 3,6 п.п. против IG 0,96 п.п. Окно FRED ICE сейчас с ~2023-08-28 (скользящие 3 года) — точки до 2023 не выдумываем. MA 7 лет неполная.",
+      "conclusion": "CCC OAS 13,53 п.п. против BB 2,06 п.п. (разрыв 11,47 п.п. на 2026-12-01). Разрыв CCC−BB сузился с 11,58 — худшие кредиты дешевеют относительно BB, не сектор tech. Single-B 3,86 п.п. Кросс-чек: HY 3,51 п.п. против IG 0,95 п.п. Окно FRED ICE сейчас с ~2023-08-28 (скользящие 3 года) — точки до 2023 не выдумываем. MA 7 лет неполная.",
       "color": "#A81829",
       "showMA": true,
       "mode": "LIVE",
@@ -62732,14 +62800,14 @@
     {
       "id": "fomc_calendar",
       "title": "Календарь событий FOMC",
-      "latest": 7,
+      "latest": 6,
       "unit": "дн. до заседания",
       "asOf": "2026-12-09",
       "source": "Календарь Board of Governors, json/calendar.json — первоисточник, не Investing.com.",
       "points": [],
       "emptyReason": null,
       "meaning": "Календарь Board of Governors, json/calendar.json — первоисточник, не Investing.com.",
-      "conclusion": "До следующего FOMC Meeting 7 дней (statement 08.12–09.12.2026, ET 2:00 p.m.). Это календарь Board of Governors, не вероятность решения.",
+      "conclusion": "До следующего FOMC Meeting 6 дней (statement 08.12–09.12.2026, ET 2:00 p.m.). Это календарь Board of Governors, не вероятность решения.",
       "color": "#0C0C0C",
       "showMA": false,
       "mode": "LIVE",
@@ -62751,7 +62819,7 @@
           "time": "2:00 p.m.",
           "type": "FOMC",
           "kind": "meeting",
-          "daysUntil": 7
+          "daysUntil": 6
         },
         {
           "date": "2026-12-09",
@@ -62760,7 +62828,7 @@
           "time": "2:30 p.m.",
           "type": "FOMC",
           "kind": "press",
-          "daysUntil": 7
+          "daysUntil": 6
         },
         {
           "date": "2026-12-30",
@@ -62769,7 +62837,7 @@
           "time": "2:00 p.m.",
           "type": "FOMC",
           "kind": "minutes",
-          "daysUntil": 28
+          "daysUntil": 27
         }
       ],
       "past": [
@@ -62780,7 +62848,7 @@
           "time": "2:00 p.m.",
           "type": "FOMC",
           "kind": "meeting",
-          "daysUntil": -126
+          "daysUntil": -127
         },
         {
           "date": "2026-07-29",
@@ -62789,7 +62857,7 @@
           "time": "2:30 p.m.",
           "type": "FOMC",
           "kind": "press",
-          "daysUntil": -126
+          "daysUntil": -127
         },
         {
           "date": "2026-08-19",
@@ -62798,7 +62866,7 @@
           "time": "2:00 p.m.",
           "type": "FOMC",
           "kind": "minutes",
-          "daysUntil": -105
+          "daysUntil": -106
         },
         {
           "date": "2026-09-02",
@@ -62807,7 +62875,7 @@
           "time": "2:00 p.m.",
           "type": "Beige",
           "kind": "beige",
-          "daysUntil": -91
+          "daysUntil": -92
         },
         {
           "date": "2026-09-16",
@@ -62816,7 +62884,7 @@
           "time": "2:00 p.m.",
           "type": "FOMC",
           "kind": "meeting",
-          "daysUntil": -77
+          "daysUntil": -78
         },
         {
           "date": "2026-09-16",
@@ -62825,7 +62893,7 @@
           "time": "2:30 p.m.",
           "type": "FOMC",
           "kind": "press",
-          "daysUntil": -77
+          "daysUntil": -78
         },
         {
           "date": "2026-10-07",
@@ -62834,7 +62902,7 @@
           "time": "2:00 p.m.",
           "type": "FOMC",
           "kind": "minutes",
-          "daysUntil": -56
+          "daysUntil": -57
         },
         {
           "date": "2026-10-14",
@@ -62843,7 +62911,7 @@
           "time": "2:00 p.m.",
           "type": "Beige",
           "kind": "beige",
-          "daysUntil": -49
+          "daysUntil": -50
         },
         {
           "date": "2026-10-28",
@@ -62852,7 +62920,7 @@
           "time": "2:00 p.m.",
           "type": "FOMC",
           "kind": "meeting",
-          "daysUntil": -35
+          "daysUntil": -36
         },
         {
           "date": "2026-10-28",
@@ -62861,7 +62929,7 @@
           "time": "2:30 p.m.",
           "type": "FOMC",
           "kind": "press",
-          "daysUntil": -35
+          "daysUntil": -36
         },
         {
           "date": "2026-11-18",
@@ -62870,7 +62938,7 @@
           "time": "2:00 p.m.",
           "type": "FOMC",
           "kind": "minutes",
-          "daysUntil": -14
+          "daysUntil": -15
         },
         {
           "date": "2026-11-25",
@@ -62879,7 +62947,7 @@
           "time": "2:00 p.m.",
           "type": "Beige",
           "kind": "beige",
-          "daysUntil": -7
+          "daysUntil": -8
         }
       ],
       "nextMeeting": {
@@ -62887,7 +62955,7 @@
         "startDate": "2026-12-08",
         "title": "FOMC Meeting",
         "time": "2:00 p.m.",
-        "daysUntil": 7
+        "daysUntil": 6
       }
     },
     {
@@ -82109,9 +82177,9 @@
     {
       "id": "t10y3m",
       "title": "Кривая 10л − 3мес (T10Y3M)",
-      "latest": 0.61,
+      "latest": 0.74,
       "unit": "п.п.",
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-02",
       "source": "FRED T10Y3M · fred-api",
       "points": [
         {
@@ -84269,11 +84337,15 @@
         {
           "date": "2026-11-30",
           "value": 0.61
+        },
+        {
+          "date": "2026-12-02",
+          "value": 0.74
         }
       ],
       "emptyReason": null,
       "meaning": "Рецессионный фон США, не AI-сигнал. Ниже нуля — инверсия. Это ряд FRED, не вероятность рецессии из модели.",
-      "conclusion": "Спред 0,61 п.п. — кривая не инвертирована.",
+      "conclusion": "Спред 0,74 п.п. — кривая не инвертирована.",
       "color": "#0C0C0C",
       "showMA": true,
       "mode": "LIVE",
@@ -93964,7 +94036,7 @@
       "latest": 86,
       "unit": "индекс",
       "asOf": "2026-10-01",
-      "source": "FRED IY3344 · fred-api",
+      "source": "FRED IY3344 · fredgraph.csv",
       "points": [
         {
           "date": "2005-12-01",
@@ -98409,9 +98481,9 @@
     {
       "id": "btc_coinbase",
       "title": "BTC-USD Coinbase",
-      "latest": 59751.9,
+      "latest": 59239.82,
       "unit": "$",
-      "asOf": "2026-12-02",
+      "asOf": "2026-12-03",
       "source": "Coinbase Exchange BTC-USD candles granularity=86400, monthly last close",
       "points": [
         {
@@ -98843,13 +98915,13 @@
           "value": 59539.5
         },
         {
-          "date": "2026-12-02",
-          "value": 59751.9
+          "date": "2026-12-03",
+          "value": 59239.82
         }
       ],
       "emptyReason": null,
       "meaning": "Цена ниже MA 12 мес — цикл остывает. Месячные закрытия официальных свечей Coinbase Exchange; спот и расхождение с Binance — отдельно, среднее не считаем.",
-      "conclusion": "Последнее закрытие 59 752 $, MA 12 мес 71 646, MA 7 лет 50 219.",
+      "conclusion": "Последнее закрытие 59 240 $, MA 12 мес 71 607, MA 7 лет 50 213.",
       "color": "#A81829",
       "showMA": true,
       "mode": "LIVE",
@@ -98861,7 +98933,7 @@
     {
       "id": "btc_binance",
       "title": "BTCUSDT Binance",
-      "latest": 59818.78,
+      "latest": 59320.01,
       "unit": "$",
       "asOf": "2026-12-01",
       "source": "Binance data-api.binance.vision BTCUSDT klines interval=1M",
@@ -99296,12 +99368,12 @@
         },
         {
           "date": "2026-12-01",
-          "value": 59818.78
+          "value": 59320.01
         }
       ],
       "emptyReason": null,
       "meaning": "Цена ниже MA 12 мес — цикл остывает. Месячные klines data-api.binance.vision; при расхождении с Coinbase — флаг, не среднее.",
-      "conclusion": "Последнее закрытие 59 819 $, MA 12 мес 70 396, MA 7 лет 50 741.",
+      "conclusion": "Последнее закрытие 59 320 $, MA 12 мес 70 354, MA 7 лет 50 735.",
       "color": "#A81829",
       "showMA": true,
       "mode": "LIVE",
@@ -99313,9 +99385,9 @@
     {
       "id": "btc_realized_vol",
       "title": "Реализованная волатильность BTC · Coinbase, не Fear & Greed",
-      "latest": 49.57576807676505,
+      "latest": 49.516260485397055,
       "unit": "% годовых",
-      "asOf": "2026-12-02",
+      "asOf": "2026-12-03",
       "source": "счёт из месячных закрытий Coinbase Exchange BTC-USD (тот же снимок) · alternative.me не загружаем",
       "points": [
         {
@@ -99699,13 +99771,13 @@
           "value": 49.42633113325494
         },
         {
-          "date": "2026-12-02",
-          "value": 49.57576807676505
+          "date": "2026-12-03",
+          "value": 49.516260485397055
         }
       ],
       "emptyReason": null,
       "meaning": "Реализованная волатильность BTC · Coinbase, не Fear & Greed: 12-месячное скользящее стандартное отклонение месячных лог-доходностей тех же официальных свечей Coinbase Exchange, годовое (×√12), в процентах. Индекс alternative.me не в реестре источников и не загружается.",
-      "conclusion": "Реализованная волатильность 49,6% годовых против MA 12 мес 40,3%. Высокая волатильность = стресс.",
+      "conclusion": "Реализованная волатильность 49,5% годовых против MA 12 мес 40,3%. Высокая волатильность = стресс.",
       "color": "#A81829",
       "showMA": true,
       "mode": "LIVE",
@@ -99717,9 +99789,9 @@
     {
       "id": "cbbtcusd",
       "title": "Bitcoin — официальный спот Coinbase (FRED CBBTCUSD)",
-      "latest": 59340.39,
+      "latest": 59279.06,
       "unit": "$",
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-02",
       "source": "FRED CBBTCUSD · fred-api",
       "points": [
         {
@@ -100293,11 +100365,15 @@
         {
           "date": "2026-11-30",
           "value": 59340.39
+        },
+        {
+          "date": "2026-12-02",
+          "value": 59279.06
         }
       ],
       "emptyReason": null,
       "meaning": "Ряд авторства Coinbase, зеркалируемый St. Louis Fed. Живая замена слота CoinGecko: это официальная цена, а НЕ market-cap доминация. Сверка с историей свечей Coinbase — та же площадка, два канала данных; средних не считаем.",
-      "conclusion": "FRED CBBTCUSD: 59 340 $.",
+      "conclusion": "FRED CBBTCUSD: 59 279 $.",
       "color": "#0C0C0C",
       "showMA": true,
       "mode": "LIVE",
@@ -100309,9 +100385,9 @@
     {
       "id": "cbethusd",
       "title": "Ethereum — официальный спот Coinbase (FRED CBETHUSD)",
-      "latest": 1658.25,
+      "latest": 1660.43,
       "unit": "$",
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-02",
       "source": "FRED CBETHUSD · fred-api",
       "points": [
         {
@@ -100821,11 +100897,15 @@
         {
           "date": "2026-11-30",
           "value": 1658.25
+        },
+        {
+          "date": "2026-12-02",
+          "value": 1660.43
         }
       ],
       "emptyReason": null,
       "meaning": "Ряд авторства Coinbase через FRED. Вторая нога замены слота CoinGecko: цены двух активов, кросс BTC/ETH — отношение двух официальных спотов, не доминация по капитализации.",
-      "conclusion": "FRED CBETHUSD: 1 658 $.",
+      "conclusion": "FRED CBETHUSD: 1 660 $.",
       "color": "#0C0C0C",
       "showMA": true,
       "mode": "LIVE",
@@ -103279,7 +103359,7 @@
     {
       "id": "sofr",
       "label": "SOFR",
-      "value": 4.03,
+      "value": 4.02,
       "unit": "%"
     },
     {
@@ -103291,7 +103371,7 @@
     {
       "id": "rrp",
       "label": "ON RRP",
-      "value": 0.57,
+      "value": 0.876,
       "unit": "млрд $"
     },
     {
@@ -103303,21 +103383,21 @@
     {
       "id": "btc",
       "label": "BTC CB",
-      "value": 59755.085,
+      "value": 59258.885,
       "unit": "$"
     }
   ],
   "metrics": {
-    "sofr": 4.03,
-    "sofrDate": "2026-11-30",
+    "sofr": 4.02,
+    "sofrDate": "2026-12-01",
     "iorb": 3.9,
     "iorbDate": "2026-11-30",
-    "spreadBp": 13.000000000000034,
-    "rrpBn": 0.57,
-    "rrpDate": "2026-12-01",
+    "spreadBp": 11.999999999999966,
+    "rrpBn": 0.876,
+    "rrpDate": "2026-12-02",
     "walclBn": 6732.044,
-    "tgaBn": 965.602,
-    "netLiquidityBn": 5765.872,
+    "tgaBn": 1031.763,
+    "netLiquidityBn": 5699.405,
     "gpr": {
       "gprd": 119.525634765625,
       "ma7": 122.26052856445312,
@@ -103328,6 +103408,6 @@
       "stage": "Повышенное напряжение",
       "stageMa30": "Повышенное напряжение"
     },
-    "asOf": "2026-11-30"
+    "asOf": "2026-12-01"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02T02:56:55.921Z",
+  "fetchedAt": "2026-12-03T01:12:25.559Z",
   "status": "ok",
   "caption": "Это таймер режима рынка, а не сигнал купить бумагу. Атака только когда оба якоря выше своей средней. Нет котировки по любому якорю — оборона.",
   "usa": {
@@ -8,7 +8,7 @@
     "anchorsLabel": "JPM ∧ BTC",
     "regime": "defense",
     "regimeWord": "ОБОРОНА",
-    "asOf": "2026-12-01",
+    "asOf": "2026-12-02",
     "stale": false,
     "staleNote": null,
     "lastSwitch": "2026-11-05",
@@ -35,10 +35,10 @@
         "source": "Binance BTCUSDT daily klines, закрытые сутки UTC, закрытие USDT",
         "note": "по закрытию суток UTC",
         "hasData": true,
-        "asOf": "2026-12-01",
-        "close": 59696.32,
-        "ema100": 72368.15758702047,
-        "gapPct": -17.510239322844413,
+        "asOf": "2026-12-02",
+        "close": 58934.83,
+        "ema100": 72102.15110014877,
+        "gapPct": -18.262036429203842,
         "above": false,
         "warning": null
       }
@@ -2269,10 +2269,10 @@
             "btcFill": 0
           },
           {
-            "date": "2026-12-01",
-            "btcClose": 59696.32,
-            "btcEma": 72368.15758702047,
-            "btcFillBase": 72368.15758702047,
+            "date": "2026-12-02",
+            "btcClose": 58934.83,
+            "btcEma": 72102.15110014877,
+            "btcFillBase": 72102.15110014877,
             "btcFill": 0
           }
         ]
@@ -2286,7 +2286,7 @@
     "anchorsLabel": "ROSN ∧ HG",
     "regime": "defense",
     "regimeWord": "ОБОРОНА",
-    "asOf": "2026-12-01",
+    "asOf": "2026-12-02",
     "stale": false,
     "staleNote": null,
     "lastSwitch": "2026-11-03",
@@ -2299,10 +2299,10 @@
         "source": "MOEX ISS daily ROSN TQBR",
         "note": null,
         "hasData": true,
-        "asOf": "2026-12-01",
-        "close": 322.7,
-        "ema100": 355.7217714559993,
-        "gapPct": -9.283033568858723,
+        "asOf": "2026-12-02",
+        "close": 320.5,
+        "ema100": 355.02431063508845,
+        "gapPct": -9.72449198572608,
         "above": false,
         "warning": null
       },
@@ -3378,10 +3378,10 @@
             "rosnFill": 0
           },
           {
-            "date": "2026-12-01",
-            "rosnClose": 322.7,
-            "rosnEma": 355.7217714559993,
-            "rosnFillBase": 355.7217714559993,
+            "date": "2026-12-02",
+            "rosnClose": 320.5,
+            "rosnEma": 355.02431063508845,
+            "rosnFillBase": 355.02431063508845,
             "rosnFill": 0
           }
         ]
