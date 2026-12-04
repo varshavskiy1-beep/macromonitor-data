@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T13:50:23.138Z",
+  "fetchedAt": "2026-12-04T23:31:53.406Z",
   "status": "ok",
   "phase": {
     "id": 8,
@@ -29128,6 +29128,150 @@
           "source": "Минэкономразвития",
           "points": [
             {
+              "date": "2019-01-01",
+              "value": 0.6
+            },
+            {
+              "date": "2019-02-01",
+              "value": 1.4
+            },
+            {
+              "date": "2019-03-01",
+              "value": 0.6
+            },
+            {
+              "date": "2019-04-01",
+              "value": 1.8
+            },
+            {
+              "date": "2019-05-01",
+              "value": 0.3
+            },
+            {
+              "date": "2019-06-01",
+              "value": 1
+            },
+            {
+              "date": "2019-07-01",
+              "value": 1.8
+            },
+            {
+              "date": "2019-08-01",
+              "value": 1.7
+            },
+            {
+              "date": "2019-09-01",
+              "value": 1.9
+            },
+            {
+              "date": "2019-10-01",
+              "value": 2.5
+            },
+            {
+              "date": "2019-11-01",
+              "value": 1.9
+            },
+            {
+              "date": "2019-12-01",
+              "value": 2.4
+            },
+            {
+              "date": "2020-01-01",
+              "value": 1.6
+            },
+            {
+              "date": "2020-02-01",
+              "value": 2.6
+            },
+            {
+              "date": "2020-03-01",
+              "value": 0.8
+            },
+            {
+              "date": "2020-04-01",
+              "value": -9.5
+            },
+            {
+              "date": "2020-05-01",
+              "value": -8.9
+            },
+            {
+              "date": "2020-06-01",
+              "value": -5.9
+            },
+            {
+              "date": "2020-07-01",
+              "value": -4.2
+            },
+            {
+              "date": "2020-08-01",
+              "value": -3.1
+            },
+            {
+              "date": "2020-09-01",
+              "value": -2.8
+            },
+            {
+              "date": "2020-10-01",
+              "value": -4.5
+            },
+            {
+              "date": "2020-11-01",
+              "value": -3.7
+            },
+            {
+              "date": "2020-12-01",
+              "value": -3.8
+            },
+            {
+              "date": "2021-01-01",
+              "value": -1.6
+            },
+            {
+              "date": "2021-02-01",
+              "value": -2
+            },
+            {
+              "date": "2021-03-01",
+              "value": 1.2
+            },
+            {
+              "date": "2021-04-01",
+              "value": 11.2
+            },
+            {
+              "date": "2021-05-01",
+              "value": 11.6
+            },
+            {
+              "date": "2021-06-01",
+              "value": 8.9
+            },
+            {
+              "date": "2021-07-01",
+              "value": 4.9
+            },
+            {
+              "date": "2021-08-01",
+              "value": 3.7
+            },
+            {
+              "date": "2021-09-01",
+              "value": 3.7
+            },
+            {
+              "date": "2021-10-01",
+              "value": 4.9
+            },
+            {
+              "date": "2021-11-01",
+              "value": 5.3
+            },
+            {
+              "date": "2021-12-01",
+              "value": 4.3
+            },
+            {
               "date": "2022-01-01",
               "value": 4.1
             },
@@ -29321,11 +29465,11 @@
             },
             {
               "date": "2026-01-01",
-              "value": -1.7
+              "value": -1.6
             },
             {
               "date": "2026-02-01",
-              "value": -1
+              "value": -0.9
             },
             {
               "date": "2026-03-01",
@@ -29333,11 +29477,11 @@
             },
             {
               "date": "2026-04-01",
-              "value": 1.3
+              "value": 1.6
             },
             {
               "date": "2026-05-01",
-              "value": 0.3
+              "value": 0.5
             },
             {
               "date": "2026-06-01",
@@ -29363,14 +29507,16 @@
           "showMA": true,
           "refY": null,
           "refLabel": null,
-          "maIncomplete": true,
-          "span": 56,
+          "maIncomplete": false,
+          "span": 92,
           "tone": "warn",
           "toneLabel": "наблюдение",
           "toneWord": null,
           "padRight": true,
           "category": "activity",
-          "sourceUrl": "https://www.economy.gov.ru/"
+          "sourceUrl": "https://www.economy.gov.ru/",
+          "periodLabel": "сен'26",
+          "releaseNote": "Предварительная оценка Росстата за 3 кв. 2026 составила +1,0% г/г, оценку за 9 месяцев Минэкономразвития повысило до +0,8% г/г. Выпуск помесячных данных за октябрь перенесён Росстатом с 2 на 30 декабря 2026 года (приказ № 684), карточка обновляется раз в месяц сразу после выхода доклада Минэкономразвития."
         },
         {
           "id": "avtovaz",
@@ -29503,7 +29649,8 @@
           "toneWord": "стресс",
           "padRight": true,
           "category": "consumer",
-          "sourceUrl": "https://www.autostat.ru/"
+          "sourceUrl": "https://www.autostat.ru/",
+          "periodLabel": "ноя'26"
         },
         {
           "id": "kamaz",
@@ -29632,7 +29779,8 @@
           "toneWord": null,
           "padRight": true,
           "category": "consumer",
-          "sourceUrl": "https://www.autostat.ru/"
+          "sourceUrl": "https://www.autostat.ru/",
+          "periodLabel": "ноя'26"
         },
         {
           "id": "consumer",
@@ -29757,7 +29905,9 @@
           "toneWord": null,
           "padRight": true,
           "category": "consumer",
-          "sourceUrl": "https://rosstat.gov.ru"
+          "sourceUrl": "https://rosstat.gov.ru",
+          "periodLabel": "сен'26",
+          "releaseNote": "Выпуск оперативных данных Росстата за октябрь перенесён с 2 на 30 декабря 2026 года (приказ № 684), карточка обновляется раз в месяц сразу после публикации."
         },
         {
           "id": "rzhd",
@@ -29922,7 +30072,8 @@
           "toneWord": "стресс",
           "padRight": true,
           "category": "transport",
-          "sourceUrl": "https://www.rzd.ru/ru/9402"
+          "sourceUrl": "https://www.rzd.ru/ru/9402",
+          "periodLabel": "ноя'26"
         },
         {
           "id": "ports",
@@ -30043,7 +30194,8 @@
           "toneWord": null,
           "padRight": true,
           "category": "transport",
-          "sourceUrl": "https://www.morport.com"
+          "sourceUrl": "https://www.morport.com",
+          "periodLabel": "янв–сен'26"
         },
         {
           "id": "housing",
@@ -30172,7 +30324,8 @@
           "toneWord": null,
           "padRight": true,
           "category": "construction",
-          "sourceUrl": "https://rosstat.gov.ru"
+          "sourceUrl": "https://rosstat.gov.ru",
+          "periodLabel": "янв–сен'26"
         },
         {
           "id": "macro_m2",
@@ -31393,7 +31546,8 @@
           "toneWord": null,
           "padRight": true,
           "category": "monetary",
-          "sourceUrl": "https://www.cbr.ru/statistics/macro_itm/dkfs/monetary_agg/"
+          "sourceUrl": "https://www.cbr.ru/statistics/macro_itm/dkfs/monetary_agg/",
+          "periodLabel": "окт'26"
         },
         {
           "id": "sberbank",
@@ -31506,7 +31660,8 @@
           "toneWord": null,
           "padRight": true,
           "category": "banking",
-          "sourceUrl": "https://www.sberbank.com/investor-relations"
+          "sourceUrl": "https://www.sberbank.com/investor-relations",
+          "periodLabel": "окт'26"
         },
         {
           "id": "roe",
@@ -31608,6 +31763,7 @@
           "padRight": true,
           "category": "banking",
           "sourceUrl": "https://www.cbr.ru/hd_base/KeyRate/",
+          "periodLabel": "Q3'26",
           "secondary": {
             "name": "Ключевая ставка",
             "points": [
@@ -32978,6 +33134,150 @@
           "source": "Минэкономразвития",
           "points": [
             {
+              "date": "2019-01-01",
+              "value": 0.6
+            },
+            {
+              "date": "2019-02-01",
+              "value": 1.4
+            },
+            {
+              "date": "2019-03-01",
+              "value": 0.6
+            },
+            {
+              "date": "2019-04-01",
+              "value": 1.8
+            },
+            {
+              "date": "2019-05-01",
+              "value": 0.3
+            },
+            {
+              "date": "2019-06-01",
+              "value": 1
+            },
+            {
+              "date": "2019-07-01",
+              "value": 1.8
+            },
+            {
+              "date": "2019-08-01",
+              "value": 1.7
+            },
+            {
+              "date": "2019-09-01",
+              "value": 1.9
+            },
+            {
+              "date": "2019-10-01",
+              "value": 2.5
+            },
+            {
+              "date": "2019-11-01",
+              "value": 1.9
+            },
+            {
+              "date": "2019-12-01",
+              "value": 2.4
+            },
+            {
+              "date": "2020-01-01",
+              "value": 1.6
+            },
+            {
+              "date": "2020-02-01",
+              "value": 2.6
+            },
+            {
+              "date": "2020-03-01",
+              "value": 0.8
+            },
+            {
+              "date": "2020-04-01",
+              "value": -9.5
+            },
+            {
+              "date": "2020-05-01",
+              "value": -8.9
+            },
+            {
+              "date": "2020-06-01",
+              "value": -5.9
+            },
+            {
+              "date": "2020-07-01",
+              "value": -4.2
+            },
+            {
+              "date": "2020-08-01",
+              "value": -3.1
+            },
+            {
+              "date": "2020-09-01",
+              "value": -2.8
+            },
+            {
+              "date": "2020-10-01",
+              "value": -4.5
+            },
+            {
+              "date": "2020-11-01",
+              "value": -3.7
+            },
+            {
+              "date": "2020-12-01",
+              "value": -3.8
+            },
+            {
+              "date": "2021-01-01",
+              "value": -1.6
+            },
+            {
+              "date": "2021-02-01",
+              "value": -2
+            },
+            {
+              "date": "2021-03-01",
+              "value": 1.2
+            },
+            {
+              "date": "2021-04-01",
+              "value": 11.2
+            },
+            {
+              "date": "2021-05-01",
+              "value": 11.6
+            },
+            {
+              "date": "2021-06-01",
+              "value": 8.9
+            },
+            {
+              "date": "2021-07-01",
+              "value": 4.9
+            },
+            {
+              "date": "2021-08-01",
+              "value": 3.7
+            },
+            {
+              "date": "2021-09-01",
+              "value": 3.7
+            },
+            {
+              "date": "2021-10-01",
+              "value": 4.9
+            },
+            {
+              "date": "2021-11-01",
+              "value": 5.3
+            },
+            {
+              "date": "2021-12-01",
+              "value": 4.3
+            },
+            {
               "date": "2022-01-01",
               "value": 4.1
             },
@@ -33171,11 +33471,11 @@
             },
             {
               "date": "2026-01-01",
-              "value": -1.7
+              "value": -1.6
             },
             {
               "date": "2026-02-01",
-              "value": -1
+              "value": -0.9
             },
             {
               "date": "2026-03-01",
@@ -33183,11 +33483,11 @@
             },
             {
               "date": "2026-04-01",
-              "value": 1.3
+              "value": 1.6
             },
             {
               "date": "2026-05-01",
-              "value": 0.3
+              "value": 0.5
             },
             {
               "date": "2026-06-01",
@@ -33213,13 +33513,14 @@
           "showMA": true,
           "refY": null,
           "refLabel": null,
-          "maIncomplete": true,
-          "span": 56,
+          "maIncomplete": false,
+          "span": 92,
           "tone": "warn",
           "toneLabel": "наблюдение",
           "toneWord": null,
           "padRight": true,
-          "sourceUrl": "https://www.economy.gov.ru/"
+          "sourceUrl": "https://www.economy.gov.ru/",
+          "releaseNote": "Предварительная оценка Росстата за 3 кв. 2026 составила +1,0% г/г, оценку за 9 месяцев Минэкономразвития повысило до +0,8% г/г. Выпуск помесячных данных за октябрь перенесён Росстатом с 2 на 30 декабря 2026 года (приказ № 684), карточка обновляется раз в месяц сразу после выхода доклада Минэкономразвития."
         },
         {
           "id": "emiss_57783",
