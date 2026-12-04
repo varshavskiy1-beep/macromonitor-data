@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "fetchedAt": "2026-12-03T01:12:16.233Z",
+  "fetchedAt": "2026-12-04T01:12:58.880Z",
   "keyRate": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "value": 14
   },
   "keyRateError": null,
@@ -488,13 +488,13 @@
       "value": 14
     },
     {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "value": 14
     }
   ],
   "usdRub": {
-    "value": 83.0426,
-    "date": "2026-12-03",
+    "value": 82.838,
+    "date": "2026-12-04",
     "source": "www.cbr.ru XML_daily R01235",
     "usedCache": false,
     "error": null
@@ -981,8 +981,8 @@
       "value": 82.2732
     },
     {
-      "date": "2026-12-03",
-      "value": 83.0426
+      "date": "2026-12-04",
+      "value": 82.838
     }
   ],
   "cnyHistory": [
@@ -1467,8 +1467,8 @@
       "value": 12.327
     },
     {
-      "date": "2026-12-03",
-      "value": 12.4308
+      "date": "2026-12-04",
+      "value": 12.4213
     }
   ],
   "cpi": {
@@ -3574,13 +3574,13 @@
     }
   ],
   "cpiDual": {
-    "ok": true,
+    "ok": false,
     "month": "2026-10",
     "rosstat": 6.87,
-    "cbr": 6.87,
-    "gapPp": 0,
+    "cbr": null,
+    "gapPp": null,
     "warn": false,
-    "note": "сверка: таблица ЦБ hd_base/infl за 2026-10 подтверждает 6,87% г/г (разрыв 0,00 п.п. — округление м/м-индексов); среднее не считаем"
+    "note": "таблица ЦБ hd_base/infl за общий месяц недоступна — публикуем один длинный ряд Росстата, среднее не считаем"
   },
   "cpiError": null,
   "m2Yoy": {
@@ -7768,8 +7768,8 @@
         "value": 14.15
       },
       {
-        "date": "2026-12-01",
-        "value": 14.09
+        "date": "2026-12-02",
+        "value": 13.93
       }
     ]
   },
@@ -8255,8 +8255,8 @@
       "value": 14.15
     },
     {
-      "date": "2026-12-01",
-      "value": 14.09
+      "date": "2026-12-02",
+      "value": 13.93
     }
   ],
   "ruoniaError": null,
@@ -8591,12 +8591,12 @@
     "source": "sbercib.ru/publication/prognoz-klyuchevoi-stavki-na-2026-god",
     "fetchedAt": "2026-10-26T02:55:39.298Z",
     "error": "SberCIB forecast: не разобрали таблицу месяц→ставка",
-    "lastAttempt": "2026-12-03T01:12:15.928Z"
+    "lastAttempt": "2026-12-04T01:12:58.608Z"
   },
   "depositMax": {
-    "value": null,
-    "date": null,
-    "source": null
+    "source": "https://cbr.ru/vfs/statistics/bank_sector/ibudv/szmdv_202610.xls",
+    "date": "2026-10-01",
+    "value": 23.5
   },
   "sources": {
     "keyRate": "www.cbr.ru SOAP KeyRate",

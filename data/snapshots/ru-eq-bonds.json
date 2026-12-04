@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-03T01:59:23.469Z",
+  "fetchedAt": "2026-12-04T02:12:04.461Z",
   "status": "ok",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "transitionDate": "2023-06-01",
   "usedCache": false,
   "points": [
@@ -1851,35 +1851,35 @@
       "corp_modern": 16.04
     },
     {
-      "date": "2026-12-02",
-      "mcftr": 6649.76,
-      "equity_1y": -5.638213787534996,
-      "equity_5y": -2.3292543933856047,
-      "equity_10y": 8.344199193987567,
-      "base_1y_date": "2025-12-02",
-      "base_5y_date": "2021-12-02",
+      "date": "2026-12-03",
+      "mcftr": 6649.67,
+      "equity_1y": -5.088236637473309,
+      "equity_5y": -2.1579887103031825,
+      "equity_10y": 8.344052556555305,
+      "base_1y_date": "2025-12-03",
+      "base_5y_date": "2021-12-03",
       "base_10y_date": "2016-12-02",
-      "corp_yield": 15.94,
-      "gov_yield": 16.89,
+      "corp_yield": 15.79,
+      "gov_yield": 16.9,
       "corp_source": "RUCBTR3A5YNS",
       "corp_legacy": null,
-      "corp_modern": 15.94
+      "corp_modern": 15.79
     }
   ],
   "latest": {
-    "date": "2026-12-02",
-    "mcftr": 6649.76,
-    "equity_1y": -5.638213787534996,
-    "equity_5y": -2.3292543933856047,
-    "equity_10y": 8.344199193987567,
-    "base_1y_date": "2025-12-02",
-    "base_5y_date": "2021-12-02",
+    "date": "2026-12-03",
+    "mcftr": 6649.67,
+    "equity_1y": -5.088236637473309,
+    "equity_5y": -2.1579887103031825,
+    "equity_10y": 8.344052556555305,
+    "base_1y_date": "2025-12-03",
+    "base_5y_date": "2021-12-03",
     "base_10y_date": "2016-12-02",
-    "corp_yield": 15.94,
-    "gov_yield": 16.89,
+    "corp_yield": 15.79,
+    "gov_yield": 16.9,
     "corp_source": "RUCBTR3A5YNS",
     "corp_legacy": null,
-    "corp_modern": 15.94
+    "corp_modern": 15.79
   },
   "sources": {
     "mcftr": "MOEX ISS history MCFTR RTSI limit=100",

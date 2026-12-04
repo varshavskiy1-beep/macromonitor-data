@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T01:12:25.559Z",
+  "fetchedAt": "2026-12-04T01:13:08.210Z",
   "status": "ok",
   "caption": "Это таймер режима рынка, а не сигнал купить бумагу. Атака только когда оба якоря выше своей средней. Нет котировки по любому якорю — оборона.",
   "usa": {
@@ -8,11 +8,11 @@
     "anchorsLabel": "JPM ∧ BTC",
     "regime": "defense",
     "regimeWord": "ОБОРОНА",
-    "asOf": "2026-12-02",
+    "asOf": "2026-12-03",
     "stale": false,
     "staleNote": null,
     "lastSwitch": "2026-11-05",
-    "daysInRegime": 18,
+    "daysInRegime": 19,
     "anchors": [
       {
         "id": "jpm",
@@ -21,10 +21,10 @@
         "source": "JPM, закрытие · Yahoo Finance, закрытые дневные свечи",
         "note": "по закрытию дня",
         "hasData": true,
-        "asOf": "2026-12-01",
-        "close": 324.1099853515625,
-        "ema100": 334.9737986104338,
-        "gapPct": -3.24318299041223,
+        "asOf": "2026-12-02",
+        "close": 325.1000061035156,
+        "ema100": 334.7782779667324,
+        "gapPct": -2.8909497718900723,
         "above": false,
         "warning": null
       },
@@ -35,10 +35,10 @@
         "source": "Binance BTCUSDT daily klines, закрытые сутки UTC, закрытие USDT",
         "note": "по закрытию суток UTC",
         "hasData": true,
-        "asOf": "2026-12-02",
-        "close": 58934.83,
-        "ema100": 72102.15110014877,
-        "gapPct": -18.262036429203842,
+        "asOf": "2026-12-03",
+        "close": 52853.16,
+        "ema100": 71720.98295955175,
+        "gapPct": -26.30725651123964,
         "above": false,
         "warning": null
       }
@@ -1471,10 +1471,10 @@
             "jpmFill": 0
           },
           {
-            "date": "2026-12-01",
-            "jpmClose": 324.1099853515625,
-            "jpmEma": 334.9737986104338,
-            "jpmFillBase": 334.9737986104338,
+            "date": "2026-12-02",
+            "jpmClose": 325.1000061035156,
+            "jpmEma": 334.7782779667324,
+            "jpmFillBase": 334.7782779667324,
             "jpmFill": 0
           }
         ]
@@ -2269,10 +2269,10 @@
             "btcFill": 0
           },
           {
-            "date": "2026-12-02",
-            "btcClose": 58934.83,
-            "btcEma": 72102.15110014877,
-            "btcFillBase": 72102.15110014877,
+            "date": "2026-12-03",
+            "btcClose": 52853.16,
+            "btcEma": 71720.98295955175,
+            "btcFillBase": 71720.98295955175,
             "btcFill": 0
           }
         ]
@@ -2286,11 +2286,11 @@
     "anchorsLabel": "ROSN ∧ HG",
     "regime": "defense",
     "regimeWord": "ОБОРОНА",
-    "asOf": "2026-12-02",
+    "asOf": "2026-12-03",
     "stale": false,
     "staleNote": null,
     "lastSwitch": "2026-11-03",
-    "daysInRegime": 19,
+    "daysInRegime": 20,
     "anchors": [
       {
         "id": "rosn",
@@ -2299,10 +2299,10 @@
         "source": "MOEX ISS daily ROSN TQBR",
         "note": null,
         "hasData": true,
-        "asOf": "2026-12-02",
-        "close": 320.5,
-        "ema100": 355.02431063508845,
-        "gapPct": -9.72449198572608,
+        "asOf": "2026-12-03",
+        "close": 321.15,
+        "ema100": 354.3535322066709,
+        "gapPct": -9.37017108307121,
         "above": false,
         "warning": null
       },
@@ -2313,10 +2313,10 @@
         "source": "медь COMEX, фьючерс · Yahoo Finance, закрытые дневные свечи",
         "note": "медь — по закрытию дня",
         "hasData": true,
-        "asOf": "2026-12-01",
-        "close": 5.504000186920166,
-        "ema100": 6.251046393955699,
-        "gapPct": -11.950738483686052,
+        "asOf": "2026-12-02",
+        "close": 5.589000225067139,
+        "ema100": 6.237936568829193,
+        "gapPct": -10.40306095776562,
         "above": false,
         "warning": null
       }
@@ -3378,10 +3378,10 @@
             "rosnFill": 0
           },
           {
-            "date": "2026-12-02",
-            "rosnClose": 320.5,
-            "rosnEma": 355.02431063508845,
-            "rosnFillBase": 355.02431063508845,
+            "date": "2026-12-03",
+            "rosnClose": 321.15,
+            "rosnEma": 354.3535322066709,
+            "rosnFillBase": 354.3535322066709,
             "rosnFill": 0
           }
         ]
@@ -4813,10 +4813,10 @@
             "hgFill": 0
           },
           {
-            "date": "2026-12-01",
-            "hgClose": 5.504000186920166,
-            "hgEma": 6.251046393955699,
-            "hgFillBase": 6.251046393955699,
+            "date": "2026-12-02",
+            "hgClose": 5.589000225067139,
+            "hgEma": 6.237936568829193,
+            "hgFillBase": 6.237936568829193,
             "hgFill": 0
           }
         ]

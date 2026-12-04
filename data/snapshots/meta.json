@@ -1,15 +1,15 @@
 {
-  "fetchedAt": "2026-12-03T01:12:16.233Z",
+  "fetchedAt": "2026-12-04T01:12:58.880Z",
   "asOf": {
-    "sofr": "2026-12-01",
-    "iorb": "2026-12-01",
-    "rrp": "2026-12-02",
-    "keyRate": "2026-12-02",
+    "sofr": "2026-12-02",
+    "iorb": "2026-12-02",
+    "rrp": "2026-12-03",
+    "keyRate": "2026-12-03",
     "gpr": "2026-12-01"
   },
   "status": "ok",
   "errors": [
-    "Deposit: ibudv HTTP 403",
+    "CPI: cbr infl HTTP 403",
     "ZCYC hist: zcyc history empty",
     "Rosstat: ind_baza: на странице нет ссылок ind_baza_BBBB_MM-YYYY.xlsx",
     "Rosstat: пресс-релиз ИПП: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
@@ -17,9 +17,10 @@
     "rf-macro consumer: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
     "rf-macro ports: нет новостей «Грузооборот морских портов…» (страницы без ссылок)",
     "rf-macro rzhd: https://www.rzd.ru/ru/9402: curl: таймаут соединения (код 28); www.rzd.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://company.rzd.ru/ru/9397: curl: таймаут соединения (код 28); company.rzd.ru: сетевой таймаут или блокировка TLS; https://press.rzd.ru/: curl: таймаут соединения (код 28); press.rzd.ru: сетевой таймаут или блокир…",
-    "rf-macro autostat: не найден свежайший id новости (https://m.autostat.ru/news/: curl: таймаут соединения (код 28); m.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://www.autostat.ru/news/: curl: таймаут соединения (код 28); www.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://m.autostat.ru/news/themes-6/: curl: таймаут соединения (код 28); m.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://www.autostat.ru/news/themes-6/: curl: таймаут соединения (код 28); www.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://m.autostat.ru/news/themes-7/: curl: таймаут соединения (код 28); m.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://www.autostat.ru/news/themes-7/: curl: таймаут соединения (код 28); www.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://m.autostat.ru/press-releases/: curl: таймаут соединения (код 28); m.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://www.autostat.ru/press-releases/: curl: таймаут соединения (код 28); www.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28))",
-    "rf-trucks: скан autostat не удался: не найден свежайший id новости (https://m.autostat.ru/news/: curl: таймаут соединения (код 28); m.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://www.autostat.ru/news/: curl: таймаут соединения (код 28); www.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://m.autostat.ru/news/themes-6/: curl: таймаут соединения (код 28); m.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://www.autostat.ru/news/themes-6/: curl: таймаут соединения (код 28); www.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://m.autostat.ru/news/themes-7/: curl: таймаут соединения (код 28); m.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://www.autostat.ru/news/themes-7/: curl: таймаут соединения (код 28); www.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://m.autostat.ru/press-releases/: curl: таймаут соединения (код 28); m.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://www.autostat.ru/press-releases/: curl: таймаут соединения (код 28); www.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28))",
-    "early-warning: fred is not defined"
+    "rf-macro autostat: /news/63610/: HTTP 404",
+    "rf-macro autostat: /press-releases/63610/: HTTP 404",
+    "rf-macro autostat: /news/63609/: HTTP 404",
+    "rf-macro autostat: /press-releases/63609/: HTTP 404"
   ],
   "fredIdsFilled": [
     "IORB",
