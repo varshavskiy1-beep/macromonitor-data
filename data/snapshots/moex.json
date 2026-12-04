@@ -11373,9 +11373,628 @@
     }
   },
   "lqdtFlow": {
-    "value": null,
-    "source": "https://iss.moex.com/iss/engines/stock/markets/shares/boards/TQBR/securities/LQDT.json?iss.meta=off",
-    "error": "ISS отдаёт только текущую капитализацию LQDT, нет месячного ряда СЧА"
+    "value": 45.04,
+    "source": "Банк России (отчётность ПИФ), УК ВИМ Инвестиции и Мосбиржа (LQDT)",
+    "lqdtMeta": {
+      "secid": "LQDT",
+      "board": "TQTF",
+      "isin": "RU000A1014L8",
+      "cbrRulesNumber": "3915",
+      "asOf": "2026-12-03",
+      "unitPriceRub": 2.15,
+      "navBnRub": 939.56,
+      "allMmfNavBnRub": 2092.8
+    },
+    "quarterlyRotation": [
+      {
+        "quarter": "2020-Q2",
+        "date": "2020-06-01",
+        "equityFlow": 15.95,
+        "bondFlow": 10.55,
+        "mmfFlow": 0.67,
+        "lqdtFlow": 0.61,
+        "equityNav": 216.6,
+        "bondNav": 292.8,
+        "mmfNav": 9.4
+      },
+      {
+        "quarter": "2020-Q3",
+        "date": "2020-09-01",
+        "equityFlow": 9.28,
+        "bondFlow": 26.56,
+        "mmfFlow": 0.67,
+        "lqdtFlow": 0.3,
+        "equityNav": 242.9,
+        "bondNav": 328.7,
+        "mmfNav": 10.5
+      },
+      {
+        "quarter": "2020-Q4",
+        "date": "2020-12-01",
+        "equityFlow": 22.13,
+        "bondFlow": 42.03,
+        "mmfFlow": 1.77,
+        "lqdtFlow": 1.02,
+        "equityNav": 282.7,
+        "bondNav": 375.3,
+        "mmfNav": 12.6
+      },
+      {
+        "quarter": "2021-Q1",
+        "date": "2021-03-01",
+        "equityFlow": 57.2,
+        "bondFlow": 11.03,
+        "mmfFlow": 1.49,
+        "lqdtFlow": 1.28,
+        "equityNav": 362.7,
+        "bondNav": 386.8,
+        "mmfNav": 14.4
+      },
+      {
+        "quarter": "2021-Q2",
+        "date": "2021-06-01",
+        "equityFlow": 74.7,
+        "bondFlow": -17.61,
+        "mmfFlow": -0.05,
+        "lqdtFlow": -0.37,
+        "equityNav": 458.9,
+        "bondNav": 368.1,
+        "mmfNav": 14.7
+      },
+      {
+        "quarter": "2021-Q3",
+        "date": "2021-09-01",
+        "equityFlow": 69.64,
+        "bondFlow": -18.7,
+        "mmfFlow": 0.82,
+        "lqdtFlow": 1.4,
+        "equityNav": 548.1,
+        "bondNav": 352.7,
+        "mmfNav": 16.2
+      },
+      {
+        "quarter": "2021-Q4",
+        "date": "2021-12-01",
+        "equityFlow": 79.18,
+        "bondFlow": -33.16,
+        "mmfFlow": 2.83,
+        "lqdtFlow": 3.24,
+        "equityNav": 614.3,
+        "bondNav": 315.9,
+        "mmfNav": 19.8
+      },
+      {
+        "quarter": "2022-Q1",
+        "date": "2022-03-01",
+        "equityFlow": 12.91,
+        "bondFlow": -8.74,
+        "mmfFlow": 0.71,
+        "lqdtFlow": 0.64,
+        "equityNav": 353.2,
+        "bondNav": 135.5,
+        "mmfNav": 14.1
+      },
+      {
+        "quarter": "2022-Q2",
+        "date": "2022-06-01",
+        "equityFlow": -18.32,
+        "bondFlow": -17.9,
+        "mmfFlow": -3.17,
+        "lqdtFlow": -2.59,
+        "equityNav": 339.9,
+        "bondNav": 242.2,
+        "mmfNav": 14.5
+      },
+      {
+        "quarter": "2022-Q3",
+        "date": "2022-09-01",
+        "equityFlow": 1.94,
+        "bondFlow": 7.43,
+        "mmfFlow": -0.95,
+        "lqdtFlow": -0.79,
+        "equityNav": 309.1,
+        "bondNav": 245.1,
+        "mmfNav": 14.3
+      },
+      {
+        "quarter": "2022-Q4",
+        "date": "2022-12-01",
+        "equityFlow": -2.4,
+        "bondFlow": -10.17,
+        "mmfFlow": 7.49,
+        "lqdtFlow": 3.88,
+        "equityNav": 357.6,
+        "bondNav": 250.3,
+        "mmfNav": 22.7
+      },
+      {
+        "quarter": "2023-Q1",
+        "date": "2023-03-01",
+        "equityFlow": 7.17,
+        "bondFlow": -8.77,
+        "mmfFlow": 3.3,
+        "lqdtFlow": 1.9,
+        "equityNav": 404.7,
+        "bondNav": 250,
+        "mmfNav": 26
+      },
+      {
+        "quarter": "2023-Q2",
+        "date": "2023-06-01",
+        "equityFlow": 11.86,
+        "bondFlow": 4.58,
+        "mmfFlow": 6.96,
+        "lqdtFlow": 5.08,
+        "equityNav": 478.3,
+        "bondNav": 264.8,
+        "mmfNav": 33.7
+      },
+      {
+        "quarter": "2023-Q3",
+        "date": "2023-09-01",
+        "equityFlow": 0.53,
+        "bondFlow": -6.31,
+        "mmfFlow": 46.34,
+        "lqdtFlow": 29.9,
+        "equityNav": 537.8,
+        "bondNav": 266.1,
+        "mmfNav": 81
+      },
+      {
+        "quarter": "2023-Q4",
+        "date": "2023-12-01",
+        "equityFlow": -7.04,
+        "bondFlow": 0.29,
+        "mmfFlow": 152.19,
+        "lqdtFlow": 73.98,
+        "equityNav": 541.3,
+        "bondNav": 272.5,
+        "mmfNav": 238.2
+      },
+      {
+        "quarter": "2024-Q1",
+        "date": "2024-03-01",
+        "equityFlow": -0.89,
+        "bondFlow": 10.63,
+        "mmfFlow": 27.73,
+        "lqdtFlow": 20.48,
+        "equityNav": 583.8,
+        "bondNav": 292.2,
+        "mmfNav": 275.4
+      },
+      {
+        "quarter": "2024-Q2",
+        "date": "2024-06-01",
+        "equityFlow": 39.78,
+        "bondFlow": -1.84,
+        "mmfFlow": 53.26,
+        "lqdtFlow": 22.75,
+        "equityNav": 603.3,
+        "bondNav": 283.5,
+        "mmfNav": 340
+      },
+      {
+        "quarter": "2024-Q3",
+        "date": "2024-09-01",
+        "equityFlow": -34.58,
+        "bondFlow": 4.13,
+        "mmfFlow": 185.19,
+        "lqdtFlow": 57.09,
+        "equityNav": 521.5,
+        "bondNav": 290.7,
+        "mmfNav": 544.1
+      },
+      {
+        "quarter": "2024-Q4",
+        "date": "2024-12-01",
+        "equityFlow": -31.61,
+        "bondFlow": 33.2,
+        "mmfFlow": 462.74,
+        "lqdtFlow": 118.86,
+        "equityNav": 478.3,
+        "bondNav": 335,
+        "mmfNav": 1042.8
+      },
+      {
+        "quarter": "2025-Q1",
+        "date": "2025-03-01",
+        "equityFlow": -11.4,
+        "bondFlow": 83.72,
+        "mmfFlow": -24.43,
+        "lqdtFlow": -38.59,
+        "equityNav": 501.5,
+        "bondNav": 428,
+        "mmfNav": 1072
+      },
+      {
+        "quarter": "2025-Q2",
+        "date": "2025-06-01",
+        "equityFlow": -18.32,
+        "bondFlow": 185.1,
+        "mmfFlow": 60.64,
+        "lqdtFlow": -7.64,
+        "equityNav": 459.5,
+        "bondNav": 631.7,
+        "mmfNav": 1188.5
+      },
+      {
+        "quarter": "2025-Q3",
+        "date": "2025-09-01",
+        "equityFlow": -32.24,
+        "bondFlow": 373.88,
+        "mmfFlow": 55.08,
+        "lqdtFlow": 36.47,
+        "equityNav": 416.5,
+        "bondNav": 1036.7,
+        "mmfNav": 1298.3
+      },
+      {
+        "quarter": "2025-Q4",
+        "date": "2025-12-01",
+        "equityFlow": -13.84,
+        "bondFlow": 180.1,
+        "mmfFlow": 235.17,
+        "lqdtFlow": 70.21,
+        "equityNav": 414.9,
+        "bondNav": 1238.9,
+        "mmfNav": 1588.9
+      },
+      {
+        "quarter": "2026-Q1",
+        "date": "2026-03-01",
+        "equityFlow": -15.4,
+        "bondFlow": 269.79,
+        "mmfFlow": 88.43,
+        "lqdtFlow": 53.34,
+        "equityNav": 399.1,
+        "bondNav": 1559.1,
+        "mmfNav": 1739.4
+      },
+      {
+        "quarter": "2026-Q2",
+        "date": "2026-06-01",
+        "equityFlow": -20.53,
+        "bondFlow": 356.87,
+        "mmfFlow": 58.13,
+        "lqdtFlow": 63.92,
+        "equityNav": 326.4,
+        "bondNav": 1934.5,
+        "mmfNav": 1858.6
+      },
+      {
+        "quarter": "2026-Q3",
+        "date": "2026-09-01",
+        "equityFlow": -14.91,
+        "bondFlow": -42.71,
+        "mmfFlow": 166.74,
+        "lqdtFlow": 92.05,
+        "equityNav": 305.8,
+        "bondNav": 1951.6,
+        "mmfNav": 2092.8
+      }
+    ],
+    "error": null
   },
-  "lqdtFlowHistory": []
+  "lqdtFlowHistory": [
+    {
+      "date": "2020-04-01",
+      "value": 0.2
+    },
+    {
+      "date": "2020-05-01",
+      "value": 0.2
+    },
+    {
+      "date": "2020-06-01",
+      "value": 0.2
+    },
+    {
+      "date": "2020-07-01",
+      "value": 0.1
+    },
+    {
+      "date": "2020-08-01",
+      "value": 0.1
+    },
+    {
+      "date": "2020-09-01",
+      "value": 0.1
+    },
+    {
+      "date": "2020-10-01",
+      "value": 0.34
+    },
+    {
+      "date": "2020-11-01",
+      "value": 0.34
+    },
+    {
+      "date": "2020-12-01",
+      "value": 0.34
+    },
+    {
+      "date": "2021-01-01",
+      "value": 0.43
+    },
+    {
+      "date": "2021-02-01",
+      "value": 0.43
+    },
+    {
+      "date": "2021-03-01",
+      "value": 0.43
+    },
+    {
+      "date": "2021-04-01",
+      "value": -0.12
+    },
+    {
+      "date": "2021-05-01",
+      "value": -0.12
+    },
+    {
+      "date": "2021-06-01",
+      "value": -0.12
+    },
+    {
+      "date": "2021-07-01",
+      "value": 0.47
+    },
+    {
+      "date": "2021-08-01",
+      "value": 0.47
+    },
+    {
+      "date": "2021-09-01",
+      "value": 0.47
+    },
+    {
+      "date": "2021-10-01",
+      "value": 1.08
+    },
+    {
+      "date": "2021-11-01",
+      "value": 1.08
+    },
+    {
+      "date": "2021-12-01",
+      "value": 1.08
+    },
+    {
+      "date": "2022-01-01",
+      "value": 0.21
+    },
+    {
+      "date": "2022-02-01",
+      "value": 0.21
+    },
+    {
+      "date": "2022-03-01",
+      "value": 0.21
+    },
+    {
+      "date": "2022-04-01",
+      "value": -0.86
+    },
+    {
+      "date": "2022-05-01",
+      "value": -0.86
+    },
+    {
+      "date": "2022-06-01",
+      "value": -0.86
+    },
+    {
+      "date": "2022-07-01",
+      "value": -0.26
+    },
+    {
+      "date": "2022-08-01",
+      "value": -0.26
+    },
+    {
+      "date": "2022-09-01",
+      "value": -0.26
+    },
+    {
+      "date": "2022-10-01",
+      "value": 1.29
+    },
+    {
+      "date": "2022-11-01",
+      "value": 1.29
+    },
+    {
+      "date": "2022-12-01",
+      "value": 1.29
+    },
+    {
+      "date": "2023-01-01",
+      "value": 0.63
+    },
+    {
+      "date": "2023-02-01",
+      "value": 0.63
+    },
+    {
+      "date": "2023-03-01",
+      "value": 0.63
+    },
+    {
+      "date": "2023-04-01",
+      "value": 1.69
+    },
+    {
+      "date": "2023-05-01",
+      "value": 1.69
+    },
+    {
+      "date": "2023-06-01",
+      "value": 1.69
+    },
+    {
+      "date": "2023-07-01",
+      "value": 7.81
+    },
+    {
+      "date": "2023-08-01",
+      "value": 7.81
+    },
+    {
+      "date": "2023-09-01",
+      "value": 14.27
+    },
+    {
+      "date": "2023-10-01",
+      "value": 20.13
+    },
+    {
+      "date": "2023-11-01",
+      "value": 19.34
+    },
+    {
+      "date": "2023-12-01",
+      "value": 34.51
+    },
+    {
+      "date": "2024-01-01",
+      "value": 5
+    },
+    {
+      "date": "2024-02-01",
+      "value": 4.81
+    },
+    {
+      "date": "2024-03-01",
+      "value": 10.67
+    },
+    {
+      "date": "2024-04-01",
+      "value": 7.32
+    },
+    {
+      "date": "2024-05-01",
+      "value": 5.57
+    },
+    {
+      "date": "2024-06-01",
+      "value": 9.86
+    },
+    {
+      "date": "2024-07-01",
+      "value": 30.63
+    },
+    {
+      "date": "2024-08-01",
+      "value": 15.66
+    },
+    {
+      "date": "2024-09-01",
+      "value": 10.8
+    },
+    {
+      "date": "2024-10-01",
+      "value": 60.72
+    },
+    {
+      "date": "2024-11-01",
+      "value": -1.14
+    },
+    {
+      "date": "2024-12-01",
+      "value": 59.28
+    },
+    {
+      "date": "2025-01-01",
+      "value": 15.48
+    },
+    {
+      "date": "2025-02-01",
+      "value": -32.7
+    },
+    {
+      "date": "2025-03-01",
+      "value": -21.37
+    },
+    {
+      "date": "2025-04-01",
+      "value": -12.18
+    },
+    {
+      "date": "2025-05-01",
+      "value": -0.39
+    },
+    {
+      "date": "2025-06-01",
+      "value": 4.93
+    },
+    {
+      "date": "2025-07-01",
+      "value": 1.24
+    },
+    {
+      "date": "2025-08-01",
+      "value": 18.05
+    },
+    {
+      "date": "2025-09-01",
+      "value": 17.18
+    },
+    {
+      "date": "2025-10-01",
+      "value": 23.75
+    },
+    {
+      "date": "2025-11-01",
+      "value": 18.75
+    },
+    {
+      "date": "2025-12-01",
+      "value": 27.71
+    },
+    {
+      "date": "2026-01-01",
+      "value": 18.6
+    },
+    {
+      "date": "2026-02-01",
+      "value": 20.84
+    },
+    {
+      "date": "2026-03-01",
+      "value": 13.9
+    },
+    {
+      "date": "2026-04-01",
+      "value": 34.12
+    },
+    {
+      "date": "2026-05-01",
+      "value": 16.95
+    },
+    {
+      "date": "2026-06-01",
+      "value": 12.85
+    },
+    {
+      "date": "2026-07-01",
+      "value": 35.35
+    },
+    {
+      "date": "2026-08-01",
+      "value": 35.9
+    },
+    {
+      "date": "2026-09-01",
+      "value": 20.8
+    },
+    {
+      "date": "2026-10-01",
+      "value": 68.39
+    },
+    {
+      "date": "2026-11-01",
+      "value": 45.04
+    }
+  ]
 }

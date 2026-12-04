@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "fetchedAt": "2026-12-04T01:42:12.256Z",
+  "fetchedAt": "2026-12-04T13:48:34.664Z",
   "source": "autostat.ru HTML-релизы HCV >16т (АО «ППК»), не API и не ряд АЕБ",
   "note": "Живые месяцы — публичные HTML-новости autostat.ru (HCV полной массой от 16 т, данные АО «ППК»). Отдельного ряда АЕБ по HCV >16т нет. Помесячная детализация 2015–2024 — реконструкция лендинга из квартальных/годовых сводок ±10%; годовые суммы сходятся с публикациями. Доли ОЕМ — только когда месячный релиз называет марки.",
   "series": {
@@ -719,14 +719,19 @@
           "date": "2026-10-01",
           "label": "окт'26",
           "value": 3990
+        },
+        {
+          "date": "2026-11-01",
+          "label": "ноя'26",
+          "value": 3685
         }
       ],
       "error": null,
-      "lastAttempt": "2026-12-04T01:42:12.256Z",
+      "lastAttempt": "2026-12-04T13:48:34.664Z",
       "live": {
         "source": "https://www.autostat.ru/news/ (HCV >16т: «Рынок крупнотоннажных…» / «Продажи новых крупнотоннажных|тяжёлых…», штуки из описания релиза)",
-        "fetchedAt": "2026-12-04T01:42:12.256Z",
-        "appended": 0,
+        "fetchedAt": "2026-12-04T13:48:34.664Z",
+        "appended": 1,
         "revised": 0
       }
     },
@@ -1713,51 +1718,51 @@
     }
   },
   "release": {
-    "month": "2026-10-01",
-    "label": "окт'26",
-    "monthUnits": 3990,
-    "monthYoy": -20,
-    "ytdUnits": 31800,
-    "ytdYoy": -16,
+    "month": "2026-11-01",
+    "label": "ноя'26",
+    "monthUnits": 3685,
+    "monthYoy": -7.2,
+    "ytdUnits": 35500,
+    "ytdYoy": -15.2,
     "ytdRounded": true,
-    "ytdReported": "≈31,8 тыс.",
-    "source": "https://www.autostat.ru/news/63442/"
+    "ytdReported": "≈35,5 тыс.",
+    "source": "https://zen.ati.su/news/2026/12/04/na-rynke-tjazhelyh-gruzovikov-smenilsja-lider-148051/"
   },
   "oem": {
-    "asOf": "2026-10-01",
+    "asOf": "2026-11-01",
     "producers": [
       {
         "brand": "KAMAZ",
         "flag": null,
-        "share": 35.2,
-        "monthSales": 1406,
+        "share": 33,
+        "monthSales": 1217,
         "ytdSales": null,
-        "trend": "up",
-        "note": "+7.7% г/г (релиз Autostat)"
+        "trend": "flat",
+        "note": "штуки из релиза Autostat"
       },
       {
         "brand": "FAW",
         "flag": null,
-        "share": 10.6,
-        "monthSales": 421,
+        "share": 13.9,
+        "monthSales": 511,
         "ytdSales": null,
-        "trend": "down",
-        "note": "−23.9% г/г (релиз Autostat)"
+        "trend": "flat",
+        "note": "штуки из релиза Autostat"
       },
       {
         "brand": "SITRAK",
         "flag": null,
-        "share": 9.8,
-        "monthSales": 393,
+        "share": 8.8,
+        "monthSales": 323,
         "ytdSales": null,
-        "trend": "down",
-        "note": "−66.4% г/г (релиз Autostat)"
+        "trend": "flat",
+        "note": "штуки из релиза Autostat"
       },
       {
         "brand": "Dongfeng",
         "flag": null,
-        "share": 9.4,
-        "monthSales": 377,
+        "share": 8.5,
+        "monthSales": 315,
         "ytdSales": null,
         "trend": "flat",
         "note": "штуки из релиза Autostat"
@@ -1765,17 +1770,17 @@
       {
         "brand": "Shacman",
         "flag": null,
-        "share": 6.8,
-        "monthSales": 270,
+        "share": 6,
+        "monthSales": 222,
         "ytdSales": null,
-        "trend": "down",
-        "note": "−44.0% г/г (релиз Autostat)"
+        "trend": "flat",
+        "note": "штуки из релиза Autostat"
       },
       {
         "brand": "Прочие",
         "flag": "—",
-        "share": 28.1,
-        "monthSales": 1123,
+        "share": 29.8,
+        "monthSales": 1097,
         "ytdSales": null,
         "trend": "flat",
         "note": "остаток: релиз называет только топ-5, поимённые доли вне топ-5 не выдумываем"
@@ -1783,36 +1788,36 @@
     ],
     "models": [
       {
-        "model": "Dongfeng 4180",
-        "share": 9.4,
-        "note": "375 ед. за месяц (релиз Autostat)"
-      },
-      {
-        "model": "KAMAZ 43118",
-        "share": 8.6,
-        "note": "344 ед. за месяц, +39.3% г/г (релиз Autostat)"
-      },
-      {
-        "model": "KAMAZ 54901",
-        "share": 8.5,
-        "note": "340 ед. за месяц, +15.3% г/г (релиз Autostat)"
-      },
-      {
         "model": "FAW J7",
-        "share": 5.8,
-        "note": "230 ед. за месяц (релиз Autostat)"
+        "share": 9.6,
+        "note": "355 ед. за месяц (релиз Autostat)"
       },
       {
         "model": "SITRAK C7H",
-        "share": 9.8,
-        "note": "393 ед. за месяц (релиз Autostat)"
+        "share": 8.8,
+        "note": "323 ед. за месяц (релиз Autostat)"
+      },
+      {
+        "model": "Dongfeng 4180",
+        "share": 8.4,
+        "note": "309 ед. за месяц (релиз Autostat)"
+      },
+      {
+        "model": "KAMAZ 54901",
+        "share": 7.8,
+        "note": "289 ед. за месяц (релиз Autostat)"
+      },
+      {
+        "model": "KAMAZ 43118",
+        "share": 6.6,
+        "note": "243 ед. за месяц (релиз Autostat)"
       }
     ],
-    "note": "Доли — по релизу Автостат за окт'26 (3 990 ед.). YTD ≈31,8 тыс. (−16.0% г/г) — не сумма точных месяцев. Доли = штуки марки / итог месяца; «Прочие» — остаток.",
-    "source": "https://www.autostat.ru/news/63442/",
+    "note": "Доли — по релизу Автостат за ноя'26 (3 685 ед.). YTD ≈35,5 тыс. (−15.2% г/г) — не сумма точных месяцев. Доли = штуки марки / итог месяца; «Прочие» — остаток.",
+    "source": "https://zen.ati.su/news/2026/12/04/na-rynke-tjazhelyh-gruzovikov-smenilsja-lider-148051/",
     "modelsNote": null,
     "error": null,
-    "lastAttempt": "2026-11-12T05:40:56.439Z"
+    "lastAttempt": "2026-12-04T13:48:34.664Z"
   },
   "aeb": {
     "month": "2026-10-01",
@@ -1850,6 +1855,13 @@
       "yoy": -20,
       "source": "https://www.autostat.ru/news/63442/",
       "fetchedAt": "2026-11-12T05:40:56.439Z"
+    },
+    {
+      "period": "2026-11-01",
+      "units": 3685,
+      "yoy": -7.2,
+      "source": "https://zen.ati.su/news/2026/12/04/na-rynke-tjazhelyh-gruzovikov-smenilsja-lider-148051/",
+      "fetchedAt": "2026-12-04T13:48:34.664Z"
     }
   ]
 }
