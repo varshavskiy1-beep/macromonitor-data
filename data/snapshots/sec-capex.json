@@ -5,7 +5,7 @@
   "companies": [
     {
       "ticker": "MSFT",
-      "name": "Microsoft Corporation",
+      "name": "MICROSOFT CORP",
       "cik": "0000789019",
       "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
       "ink": "#00a4ef",
@@ -298,9 +298,13 @@
         {
           "date": "2026-06-30",
           "value": 35802000000
+        },
+        {
+          "date": "2026-09-30",
+          "value": 39367000000
         }
       ],
-      "lastFiled": "2026-07-29",
+      "lastFiled": "2026-10-28",
       "error": null
     },
     {
@@ -498,14 +502,18 @@
         {
           "date": "2026-06-30",
           "value": 44924000000
+        },
+        {
+          "date": "2026-09-30",
+          "value": 51355000000
         }
       ],
-      "lastFiled": "2026-07-23",
+      "lastFiled": "2026-10-29",
       "error": null
     },
     {
       "ticker": "AMZN",
-      "name": "AMAZON COM INC",
+      "name": "AMAZON.COM, INC.",
       "cik": "0001018724",
       "tag": "PaymentsToAcquireProductiveAssets",
       "ink": "#ff9900",
@@ -654,9 +662,13 @@
         {
           "date": "2026-06-30",
           "value": 54208000000
+        },
+        {
+          "date": "2026-09-30",
+          "value": 77259000000
         }
       ],
-      "lastFiled": "2026-07-31",
+      "lastFiled": "2026-10-30",
       "error": null
     },
     {

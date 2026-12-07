@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-04T02:12:04.461Z",
+  "fetchedAt": "2026-12-07T05:07:21.339Z",
   "status": "ok",
   "asOf": "2026-12-03",
   "transitionDate": "2023-06-01",
-  "usedCache": false,
+  "usedCache": true,
   "points": [
     {
       "date": "2016-09-30",
@@ -1887,7 +1887,9 @@
     "corpModern": "MOEX ISS history RUCBTR3A5YNS RTSI YIELD limit=100",
     "gov": "MOEX ISS history RUGBITR5+ RTSI YIELD limit=100"
   },
-  "errors": [],
+  "errors": [
+    "MCFTR: fetch retry failed https://iss.moex.com/iss/history/engines/stock/markets/index/boards/RTSI/securities/MCFTR.json?iss.meta=off&from=2006-09-01&start=3700&limit=100 HTTP 0; нет рядов: mcftr"
+  ],
   "qa": {
     "date": "2026-09-29",
     "found": false

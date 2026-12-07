@@ -1,8 +1,10 @@
 {
-  "fetchedAt": "2026-10-26T02:56:28.081Z",
-  "asOf": "2026-08-01",
+  "fetchedAt": "2026-12-07T04:06:54.161Z",
+  "asOf": "2026-12-01",
+  "terminalAsOf": "2026-08-01",
+  "seamDate": "2026-08-05",
   "status": "ok",
-  "caption": "Форвардная доходность S&P 500 (E/P = 100 / forward P/E) минус доходность 10-летних трежерис. Это оценка относительной привлекательности акций, не рекомендация к сделке.",
+  "caption": "Показывает, сколько дополнительной ожидаемой доходности дают акции S&P 500 (ожидаемая прибыль на вложенный доллар E/P = 100 / прогнозный P/E) сверх безрисковой ставки 10-летних гособлигаций США. Чем выше премия (исторический комфорт +2…+4 п.п.), тем больше запас прочности у рынка акций; сжатие к нулю или в минус означает, что облигации платят сопоставимо без риска просадки капитала.",
   "points": [
     {
       "date": "1997-01-01",
@@ -10,7 +12,10 @@
       "dgs10": 6.579047619047619,
       "forwardPe": null,
       "forwardEp": null,
-      "erp": null
+      "erp": null,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "1997-02-01",
@@ -18,7 +23,10 @@
       "dgs10": 6.419473684210526,
       "forwardPe": null,
       "forwardEp": null,
-      "erp": null
+      "erp": null,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "1997-03-01",
@@ -26,7 +34,10 @@
       "dgs10": 6.6945,
       "forwardPe": 16.47,
       "forwardEp": 6.071645415907711,
-      "erp": -0.6228545840922886
+      "erp": -0.6228545840922886,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "1997-04-01",
@@ -34,7 +45,10 @@
       "dgs10": 6.885454545454547,
       "forwardPe": null,
       "forwardEp": null,
-      "erp": null
+      "erp": null,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "1997-05-01",
@@ -42,7 +56,10 @@
       "dgs10": 6.71095238095238,
       "forwardPe": null,
       "forwardEp": null,
-      "erp": null
+      "erp": null,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "1997-06-01",
@@ -50,7 +67,10 @@
       "dgs10": 6.493809523809525,
       "forwardPe": 19.03,
       "forwardEp": 5.254860746190226,
-      "erp": -1.2389487776192993
+      "erp": -1.2389487776192993,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "1997-07-01",
@@ -58,7 +78,10 @@
       "dgs10": 6.220454545454545,
       "forwardPe": null,
       "forwardEp": null,
-      "erp": null
+      "erp": null,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "1997-08-01",
@@ -66,7 +89,10 @@
       "dgs10": 6.298571428571426,
       "forwardPe": null,
       "forwardEp": null,
-      "erp": null
+      "erp": null,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "1997-09-01",
@@ -74,7 +100,10 @@
       "dgs10": 6.208571428571428,
       "forwardPe": 19.49,
       "forwardEp": 5.130836326321191,
-      "erp": -1.0777351022502373
+      "erp": -1.0777351022502373,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "1997-10-01",
@@ -82,7 +111,10 @@
       "dgs10": 6.029545454545456,
       "forwardPe": null,
       "forwardEp": null,
-      "erp": null
+      "erp": null,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "1997-11-01",
@@ -90,7 +122,10 @@
       "dgs10": 5.874999999999999,
       "forwardPe": null,
       "forwardEp": null,
-      "erp": null
+      "erp": null,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "1997-12-01",
@@ -98,7 +133,10 @@
       "dgs10": 5.8086363636363645,
       "forwardPe": 19.93,
       "forwardEp": 5.017561465127948,
-      "erp": -0.7910748985084162
+      "erp": -0.7910748985084162,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "1998-01-01",
@@ -106,7 +144,10 @@
       "dgs10": 5.544500000000001,
       "forwardPe": null,
       "forwardEp": null,
-      "erp": null
+      "erp": null,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "1998-02-01",
@@ -114,7 +155,10 @@
       "dgs10": 5.574736842105264,
       "forwardPe": null,
       "forwardEp": null,
-      "erp": null
+      "erp": null,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "1998-03-01",
@@ -122,7 +166,10 @@
       "dgs10": 5.647272727272727,
       "forwardPe": 22.32,
       "forwardEp": 4.480286738351254,
-      "erp": -1.166985988921473
+      "erp": -1.166985988921473,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "1998-04-01",
@@ -130,7 +177,10 @@
       "dgs10": 5.637619047619048,
       "forwardPe": null,
       "forwardEp": null,
-      "erp": null
+      "erp": null,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "1998-05-01",
@@ -138,7 +188,10 @@
       "dgs10": 5.652500000000002,
       "forwardPe": null,
       "forwardEp": null,
-      "erp": null
+      "erp": null,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "1998-06-01",
@@ -146,7 +199,10 @@
       "dgs10": 5.496363636363635,
       "forwardPe": 22.94,
       "forwardEp": 4.3591979075850045,
-      "erp": -1.1371657287786308
+      "erp": -1.1371657287786308,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "1998-07-01",
@@ -154,7 +210,10 @@
       "dgs10": 5.461363636363637,
       "forwardPe": null,
       "forwardEp": null,
-      "erp": null
+      "erp": null,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "1998-08-01",
@@ -162,7 +221,10 @@
       "dgs10": 5.341904761904762,
       "forwardPe": 20.74,
       "forwardEp": 4.821600771456124,
-      "erp": -0.520303990448638
+      "erp": -0.520303990448638,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "1998-09-01",
@@ -170,7 +232,10 @@
       "dgs10": 4.806666666666667,
       "forwardPe": 20.9,
       "forwardEp": 4.784688995215311,
-      "erp": -0.02197767145135554
+      "erp": -0.02197767145135554,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "1998-10-01",
@@ -178,7 +243,10 @@
       "dgs10": 4.529999999999999,
       "forwardPe": 21.93,
       "forwardEp": 4.559963520291838,
-      "erp": 0.029963520291838464
+      "erp": 0.029963520291838464,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "1998-11-01",
@@ -186,7 +254,10 @@
       "dgs10": 4.827368421052632,
       "forwardPe": 23.55,
       "forwardEp": 4.246284501061571,
-      "erp": -0.5810839199910607
+      "erp": -0.5810839199910607,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "1998-12-01",
@@ -194,7 +265,10 @@
       "dgs10": 4.6450000000000005,
       "forwardPe": 24.22,
       "forwardEp": 4.128819157720892,
-      "erp": -0.5161808422791081
+      "erp": -0.5161808422791081,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "1999-01-01",
@@ -202,7 +276,10 @@
       "dgs10": 4.7221052631578955,
       "forwardPe": 24.84,
       "forwardEp": 4.025764895330113,
-      "erp": -0.6963403678277826
+      "erp": -0.6963403678277826,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "1999-02-01",
@@ -210,7 +287,10 @@
       "dgs10": 4.998947368421053,
       "forwardPe": 23.95,
       "forwardEp": 4.175365344467641,
-      "erp": -0.8235820239534117
+      "erp": -0.8235820239534117,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "1999-03-01",
@@ -218,7 +298,10 @@
       "dgs10": 5.232608695652173,
       "forwardPe": 24.28,
       "forwardEp": 4.118616144975288,
-      "erp": -1.113992550676885
+      "erp": -1.113992550676885,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "1999-04-01",
@@ -226,7 +309,10 @@
       "dgs10": 5.184545454545454,
       "forwardPe": 24.68,
       "forwardEp": 4.051863857374392,
-      "erp": -1.1326815971710618
+      "erp": -1.1326815971710618,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "1999-05-01",
@@ -234,7 +320,10 @@
       "dgs10": 5.539499999999999,
       "forwardPe": 23.12,
       "forwardEp": 4.325259515570934,
-      "erp": -1.214240484429065
+      "erp": -1.214240484429065,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "1999-06-01",
@@ -242,7 +331,10 @@
       "dgs10": 5.899545454545454,
       "forwardPe": 23.32,
       "forwardEp": 4.288164665523156,
-      "erp": -1.6113807890222986
+      "erp": -1.6113807890222986,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "1999-07-01",
@@ -250,7 +342,10 @@
       "dgs10": 5.791904761904762,
       "forwardPe": 23.15,
       "forwardEp": 4.319654427645789,
-      "erp": -1.4722503342589732
+      "erp": -1.4722503342589732,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "1999-08-01",
@@ -258,7 +353,10 @@
       "dgs10": 5.9390909090909085,
       "forwardPe": 23.31,
       "forwardEp": 4.2900042900042905,
-      "erp": -1.649086619086618
+      "erp": -1.649086619086618,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "1999-09-01",
@@ -266,7 +364,10 @@
       "dgs10": 5.915238095238096,
       "forwardPe": 22.77,
       "forwardEp": 4.391743522178305,
-      "erp": -1.523494573059791
+      "erp": -1.523494573059791,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "1999-10-01",
@@ -274,7 +375,10 @@
       "dgs10": 6.111999999999999,
       "forwardPe": 24.02,
       "forwardEp": 4.163197335553705,
-      "erp": -1.9488026644462941
+      "erp": -1.9488026644462941,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "1999-11-01",
@@ -282,7 +386,10 @@
       "dgs10": 6.034000000000001,
       "forwardPe": 23.85,
       "forwardEp": 4.192872117400419,
-      "erp": -1.841127882599582
+      "erp": -1.841127882599582,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "1999-12-01",
@@ -290,7 +397,10 @@
       "dgs10": 6.2754545454545445,
       "forwardPe": 25.12,
       "forwardEp": 3.9808917197452227,
-      "erp": -2.294562825709322
+      "erp": -2.294562825709322,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2000-01-01",
@@ -298,7 +408,10 @@
       "dgs10": 6.661000000000001,
       "forwardPe": 23.12,
       "forwardEp": 4.325259515570934,
-      "erp": -2.335740484429067
+      "erp": -2.335740484429067,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2000-02-01",
@@ -306,7 +419,10 @@
       "dgs10": 6.519499999999999,
       "forwardPe": 22.33,
       "forwardEp": 4.478280340349306,
-      "erp": -2.041219659650693
+      "erp": -2.041219659650693,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2000-03-01",
@@ -314,7 +430,10 @@
       "dgs10": 6.256521739130435,
       "forwardPe": 24.75,
       "forwardEp": 4.040404040404041,
-      "erp": -2.2161176987263946
+      "erp": -2.2161176987263946,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2000-04-01",
@@ -322,7 +441,10 @@
       "dgs10": 5.990526315789474,
       "forwardPe": 23.78,
       "forwardEp": 4.205214465937763,
-      "erp": -1.7853118498517109
+      "erp": -1.7853118498517109,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2000-05-01",
@@ -330,7 +452,10 @@
       "dgs10": 6.440454545454545,
       "forwardPe": 22.66,
       "forwardEp": 4.41306266548985,
-      "erp": -2.0273918799646955
+      "erp": -2.0273918799646955,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2000-06-01",
@@ -338,7 +463,10 @@
       "dgs10": 6.097272727272727,
       "forwardPe": 23.06,
       "forwardEp": 4.3365134431916745,
-      "erp": -1.7607592840810522
+      "erp": -1.7607592840810522,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2000-07-01",
@@ -346,7 +474,10 @@
       "dgs10": 6.054000000000001,
       "forwardPe": 22.29,
       "forwardEp": 4.486316733961418,
-      "erp": -1.5676832660385829
+      "erp": -1.5676832660385829,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2000-08-01",
@@ -354,7 +485,10 @@
       "dgs10": 5.826086956521739,
       "forwardPe": 22.79,
       "forwardEp": 4.3878894251864855,
-      "erp": -1.4381975313352537
+      "erp": -1.4381975313352537,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2000-09-01",
@@ -362,7 +496,10 @@
       "dgs10": 5.799,
       "forwardPe": 22.29,
       "forwardEp": 4.486316733961418,
-      "erp": -1.312683266038582
+      "erp": -1.312683266038582,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2000-10-01",
@@ -370,7 +507,10 @@
       "dgs10": 5.738571428571428,
       "forwardPe": 21.61,
       "forwardEp": 4.6274872744099955,
-      "erp": -1.111084154161433
+      "erp": -1.111084154161433,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2000-11-01",
@@ -378,7 +518,10 @@
       "dgs10": 5.717142857142857,
       "forwardPe": 21.38,
       "forwardEp": 4.677268475210477,
-      "erp": -1.0398743819323801
+      "erp": -1.0398743819323801,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2000-12-01",
@@ -386,7 +529,10 @@
       "dgs10": 5.2405,
       "forwardPe": 21.64,
       "forwardEp": 4.621072088724584,
-      "erp": -0.619427911275416
+      "erp": -0.619427911275416,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2001-01-01",
@@ -394,7 +540,10 @@
       "dgs10": 5.160952380952382,
       "forwardPe": 22,
       "forwardEp": 4.545454545454546,
-      "erp": -0.6154978354978358
+      "erp": -0.6154978354978358,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2001-02-01",
@@ -402,7 +551,10 @@
       "dgs10": 5.098947368421053,
       "forwardPe": 20.61,
       "forwardEp": 4.85201358563804,
-      "erp": -0.24693378278301292
+      "erp": -0.24693378278301292,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2001-03-01",
@@ -410,7 +562,10 @@
       "dgs10": 4.885454545454545,
       "forwardPe": 19.51,
       "forwardEp": 5.125576627370579,
-      "erp": 0.24012208191603435
+      "erp": 0.24012208191603435,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2001-04-01",
@@ -418,7 +573,10 @@
       "dgs10": 5.141,
       "forwardPe": 21.29,
       "forwardEp": 4.697040864255519,
-      "erp": -0.443959135744481
+      "erp": -0.443959135744481,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2001-05-01",
@@ -426,7 +584,10 @@
       "dgs10": 5.391363636363636,
       "forwardPe": 21.82,
       "forwardEp": 4.582951420714941,
-      "erp": -0.808412215648695
+      "erp": -0.808412215648695,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2001-06-01",
@@ -434,7 +595,10 @@
       "dgs10": 5.284285714285714,
       "forwardPe": 21.02,
       "forwardEp": 4.757373929590866,
-      "erp": -0.5269117846948479
+      "erp": -0.5269117846948479,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2001-07-01",
@@ -442,7 +606,10 @@
       "dgs10": 5.236190476190475,
       "forwardPe": 21.04,
       "forwardEp": 4.752851711026616,
-      "erp": -0.4833387651638592
+      "erp": -0.4833387651638592,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2001-08-01",
@@ -450,7 +617,10 @@
       "dgs10": 4.971304347826086,
       "forwardPe": 19.92,
       "forwardEp": 5.02008032128514,
-      "erp": 0.04877597345905382
+      "erp": 0.04877597345905382,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2001-09-01",
@@ -458,7 +628,10 @@
       "dgs10": 4.731764705882353,
       "forwardPe": 18.68,
       "forwardEp": 5.353319057815846,
-      "erp": 0.6215543519334936
+      "erp": 0.6215543519334936,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2001-10-01",
@@ -466,7 +639,10 @@
       "dgs10": 4.566818181818181,
       "forwardPe": 20.16,
       "forwardEp": 4.9603174603174605,
-      "erp": 0.393499278499279
+      "erp": 0.393499278499279,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2001-11-01",
@@ -474,7 +650,10 @@
       "dgs10": 4.6515,
       "forwardPe": 20.89,
       "forwardEp": 4.786979415988511,
-      "erp": 0.13547941598851043
+      "erp": 0.13547941598851043,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2001-12-01",
@@ -482,7 +661,10 @@
       "dgs10": 5.0875,
       "forwardPe": 21.27,
       "forwardEp": 4.701457451810061,
-      "erp": -0.38604254818993944
+      "erp": -0.38604254818993944,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2002-01-01",
@@ -490,7 +672,10 @@
       "dgs10": 5.035714285714285,
       "forwardPe": 20.55,
       "forwardEp": 4.866180048661801,
-      "erp": -0.16953423705248394
+      "erp": -0.16953423705248394,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2002-02-01",
@@ -498,7 +683,10 @@
       "dgs10": 4.911578947368421,
       "forwardPe": 19.66,
       "forwardEp": 5.08646998982706,
-      "erp": 0.17489104245863896
+      "erp": 0.17489104245863896,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2002-03-01",
@@ -506,7 +694,10 @@
       "dgs10": 5.284,
       "forwardPe": 20.35,
       "forwardEp": 4.914004914004914,
-      "erp": -0.369995085995086
+      "erp": -0.369995085995086,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2002-04-01",
@@ -514,7 +705,10 @@
       "dgs10": 5.21090909090909,
       "forwardPe": 19.17,
       "forwardEp": 5.216484089723526,
-      "erp": 0.005574998814435794
+      "erp": 0.005574998814435794,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2002-05-01",
@@ -522,7 +716,10 @@
       "dgs10": 5.164545454545453,
       "forwardPe": 18.67,
       "forwardEp": 5.356186395286556,
-      "erp": 0.19164094074110238
+      "erp": 0.19164094074110238,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2002-06-01",
@@ -530,7 +727,10 @@
       "dgs10": 4.9265,
       "forwardPe": 17.29,
       "forwardEp": 5.78368999421631,
-      "erp": 0.8571899942163101
+      "erp": 0.8571899942163101,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2002-07-01",
@@ -538,7 +738,10 @@
       "dgs10": 4.653181818181819,
       "forwardPe": 15.23,
       "forwardEp": 6.5659881812212735,
-      "erp": 1.9128063630394543
+      "erp": 1.9128063630394543,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2002-08-01",
@@ -546,7 +749,10 @@
       "dgs10": 4.257272727272727,
       "forwardPe": 16.12,
       "forwardEp": 6.203473945409429,
-      "erp": 1.9462012181367019
+      "erp": 1.9462012181367019,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2002-09-01",
@@ -554,7 +760,10 @@
       "dgs10": 3.8699999999999997,
       "forwardPe": 14.66,
       "forwardEp": 6.8212824010914055,
-      "erp": 2.951282401091406
+      "erp": 2.951282401091406,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2002-10-01",
@@ -562,7 +771,10 @@
       "dgs10": 3.940909090909091,
       "forwardPe": 16.09,
       "forwardEp": 6.215040397762586,
-      "erp": 2.2741313068534947
+      "erp": 2.2741313068534947,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2002-11-01",
@@ -570,7 +782,10 @@
       "dgs10": 4.048421052631579,
       "forwardPe": 16.8,
       "forwardEp": 5.9523809523809526,
-      "erp": 1.9039598997493732
+      "erp": 1.9039598997493732,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2002-12-01",
@@ -578,7 +793,10 @@
       "dgs10": 4.032380952380952,
       "forwardPe": 15.62,
       "forwardEp": 6.402048655569783,
-      "erp": 2.3696677031888314
+      "erp": 2.3696677031888314,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2003-01-01",
@@ -586,7 +804,10 @@
       "dgs10": 4.048571428571429,
       "forwardPe": 15.26,
       "forwardEp": 6.553079947575361,
-      "erp": 2.504508519003932
+      "erp": 2.504508519003932,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2003-02-01",
@@ -594,7 +815,10 @@
       "dgs10": 3.902631578947368,
       "forwardPe": 14.87,
       "forwardEp": 6.724949562878279,
-      "erp": 2.822317983930911
+      "erp": 2.822317983930911,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2003-03-01",
@@ -602,7 +826,10 @@
       "dgs10": 3.8071428571428574,
       "forwardPe": 15.22,
       "forwardEp": 6.570302233902759,
-      "erp": 2.763159376759902
+      "erp": 2.763159376759902,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2003-04-01",
@@ -610,7 +837,10 @@
       "dgs10": 3.958571428571428,
       "forwardPe": 15.74,
       "forwardEp": 6.353240152477763,
-      "erp": 2.394668723906335
+      "erp": 2.394668723906335,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2003-05-01",
@@ -618,7 +848,10 @@
       "dgs10": 3.5690476190476197,
       "forwardPe": 16.6,
       "forwardEp": 6.024096385542168,
-      "erp": 2.4550487664945484
+      "erp": 2.4550487664945484,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2003-06-01",
@@ -626,7 +859,10 @@
       "dgs10": 3.334285714285715,
       "forwardPe": 16.74,
       "forwardEp": 5.973715651135007,
-      "erp": 2.6394299368492917
+      "erp": 2.6394299368492917,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2003-07-01",
@@ -634,7 +870,10 @@
       "dgs10": 3.975454545454545,
       "forwardPe": 16.83,
       "forwardEp": 5.9417706476530014,
-      "erp": 1.9663161021984563
+      "erp": 1.9663161021984563,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2003-08-01",
@@ -642,7 +881,10 @@
       "dgs10": 4.445238095238095,
       "forwardPe": 16.85,
       "forwardEp": 5.9347181008902075,
-      "erp": 1.489480005652112
+      "erp": 1.489480005652112,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2003-09-01",
@@ -650,7 +892,10 @@
       "dgs10": 4.274285714285715,
       "forwardPe": 16.56,
       "forwardEp": 6.038647342995169,
-      "erp": 1.7643616287094543
+      "erp": 1.7643616287094543,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2003-10-01",
@@ -658,7 +903,10 @@
       "dgs10": 4.290454545454545,
       "forwardPe": 17.19,
       "forwardEp": 5.817335660267597,
-      "erp": 1.5268811148130519
+      "erp": 1.5268811148130519,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2003-11-01",
@@ -666,7 +914,10 @@
       "dgs10": 4.300000000000001,
       "forwardPe": 17.14,
       "forwardEp": 5.834305717619603,
-      "erp": 1.5343057176196027
+      "erp": 1.5343057176196027,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2003-12-01",
@@ -674,7 +925,10 @@
       "dgs10": 4.267727272727273,
       "forwardPe": 17.48,
       "forwardEp": 5.720823798627002,
-      "erp": 1.4530965258997295
+      "erp": 1.4530965258997295,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2004-01-01",
@@ -682,7 +936,10 @@
       "dgs10": 4.150499999999999,
       "forwardPe": 17.62,
       "forwardEp": 5.675368898978434,
-      "erp": 1.5248688989784345
+      "erp": 1.5248688989784345,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2004-02-01",
@@ -690,7 +947,10 @@
       "dgs10": 4.084210526315789,
       "forwardPe": 17.54,
       "forwardEp": 5.701254275940707,
-      "erp": 1.6170437496249184
+      "erp": 1.6170437496249184,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2004-03-01",
@@ -698,7 +958,10 @@
       "dgs10": 3.826521739130435,
       "forwardPe": 16.63,
       "forwardEp": 6.013229104028864,
-      "erp": 2.1867073648984285
+      "erp": 2.1867073648984285,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2004-04-01",
@@ -706,7 +969,10 @@
       "dgs10": 4.347619047619047,
       "forwardPe": 16.11,
       "forwardEp": 6.207324643078834,
-      "erp": 1.8597055954597863
+      "erp": 1.8597055954597863,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2004-05-01",
@@ -714,7 +980,10 @@
       "dgs10": 4.7155000000000005,
       "forwardPe": 15.97,
       "forwardEp": 6.261740763932373,
-      "erp": 1.5462407639323725
+      "erp": 1.5462407639323725,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2004-06-01",
@@ -722,7 +991,10 @@
       "dgs10": 4.733809523809525,
       "forwardPe": 15.88,
       "forwardEp": 6.297229219143577,
-      "erp": 1.5634196953340522
+      "erp": 1.5634196953340522,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2004-07-01",
@@ -730,7 +1002,10 @@
       "dgs10": 4.498095238095239,
       "forwardPe": 15.19,
       "forwardEp": 6.583278472679394,
-      "erp": 2.0851832345841554
+      "erp": 2.0851832345841554,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2004-08-01",
@@ -738,7 +1013,10 @@
       "dgs10": 4.281363636363636,
       "forwardPe": 15.17,
       "forwardEp": 6.591957811470007,
-      "erp": 2.3105941751063703
+      "erp": 2.3105941751063703,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2004-09-01",
@@ -746,7 +1024,10 @@
       "dgs10": 4.1257142857142854,
       "forwardPe": 15.07,
       "forwardEp": 6.635700066357001,
-      "erp": 2.5099857806427153
+      "erp": 2.5099857806427153,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2004-10-01",
@@ -754,7 +1035,10 @@
       "dgs10": 4.0969999999999995,
       "forwardPe": 15.1,
       "forwardEp": 6.622516556291391,
-      "erp": 2.5255165562913913
+      "erp": 2.5255165562913913,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2004-11-01",
@@ -762,7 +1046,10 @@
       "dgs10": 4.194000000000001,
       "forwardPe": 15.57,
       "forwardEp": 6.422607578676943,
-      "erp": 2.228607578676942
+      "erp": 2.228607578676942,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2004-12-01",
@@ -770,7 +1057,10 @@
       "dgs10": 4.2309090909090905,
       "forwardPe": 15.79,
       "forwardEp": 6.3331222292590255,
-      "erp": 2.102213138349935
+      "erp": 2.102213138349935,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2005-01-01",
@@ -778,7 +1068,10 @@
       "dgs10": 4.221500000000001,
       "forwardPe": 15.26,
       "forwardEp": 6.553079947575361,
-      "erp": 2.33157994757536
+      "erp": 2.33157994757536,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2005-02-01",
@@ -786,7 +1079,10 @@
       "dgs10": 4.165263157894737,
       "forwardPe": 15.78,
       "forwardEp": 6.337135614702155,
-      "erp": 2.171872456807418
+      "erp": 2.171872456807418,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2005-03-01",
@@ -794,7 +1090,10 @@
       "dgs10": 4.497727272727271,
       "forwardPe": 15.26,
       "forwardEp": 6.553079947575361,
-      "erp": 2.0553526748480895
+      "erp": 2.0553526748480895,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2005-04-01",
@@ -802,7 +1101,10 @@
       "dgs10": 4.3409523809523805,
       "forwardPe": 14.91,
       "forwardEp": 6.70690811535882,
-      "erp": 2.3659557344064392
+      "erp": 2.3659557344064392,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2005-05-01",
@@ -810,7 +1112,10 @@
       "dgs10": 4.144285714285714,
       "forwardPe": 15.36,
       "forwardEp": 6.510416666666667,
-      "erp": 2.366130952380953
+      "erp": 2.366130952380953,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2005-06-01",
@@ -818,7 +1123,10 @@
       "dgs10": 3.9981818181818185,
       "forwardPe": 15.1,
       "forwardEp": 6.622516556291391,
-      "erp": 2.6243347381095723
+      "erp": 2.6243347381095723,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2005-07-01",
@@ -826,7 +1134,10 @@
       "dgs10": 4.1775,
       "forwardPe": 15.39,
       "forwardEp": 6.49772579597141,
-      "erp": 2.3202257959714094
+      "erp": 2.3202257959714094,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2005-08-01",
@@ -834,7 +1145,10 @@
       "dgs10": 4.262608695652174,
       "forwardPe": 14.72,
       "forwardEp": 6.7934782608695645,
-      "erp": 2.5308695652173903
+      "erp": 2.5308695652173903,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2005-09-01",
@@ -842,7 +1156,10 @@
       "dgs10": 4.19904761904762,
       "forwardPe": 14.7,
       "forwardEp": 6.802721088435375,
-      "erp": 2.603673469387755
+      "erp": 2.603673469387755,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2005-10-01",
@@ -850,7 +1167,10 @@
       "dgs10": 4.463500000000001,
       "forwardPe": 14.1,
       "forwardEp": 7.092198581560284,
-      "erp": 2.6286985815602835
+      "erp": 2.6286985815602835,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2005-11-01",
@@ -858,7 +1178,10 @@
       "dgs10": 4.534999999999999,
       "forwardPe": 14.88,
       "forwardEp": 6.720430107526881,
-      "erp": 2.185430107526882
+      "erp": 2.185430107526882,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2005-12-01",
@@ -866,7 +1189,10 @@
       "dgs10": 4.467142857142857,
       "forwardPe": 14.51,
       "forwardEp": 6.891798759476224,
-      "erp": 2.4246559023333667
+      "erp": 2.4246559023333667,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2006-01-01",
@@ -874,7 +1200,10 @@
       "dgs10": 4.416,
       "forwardPe": 14.75,
       "forwardEp": 6.779661016949152,
-      "erp": 2.363661016949152
+      "erp": 2.363661016949152,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2006-02-01",
@@ -882,7 +1211,10 @@
       "dgs10": 4.568947368421052,
       "forwardPe": 14.72,
       "forwardEp": 6.7934782608695645,
-      "erp": 2.224530892448512
+      "erp": 2.224530892448512,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2006-03-01",
@@ -890,7 +1222,10 @@
       "dgs10": 4.7239130434782615,
       "forwardPe": 14.65,
       "forwardEp": 6.8259385665529,
-      "erp": 2.102025523074639
+      "erp": 2.102025523074639,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2006-04-01",
@@ -898,7 +1233,10 @@
       "dgs10": 4.990526315789474,
       "forwardPe": 14.76,
       "forwardEp": 6.775067750677507,
-      "erp": 1.784541434888033
+      "erp": 1.784541434888033,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2006-05-01",
@@ -906,7 +1244,10 @@
       "dgs10": 5.11,
       "forwardPe": 14.32,
       "forwardEp": 6.983240223463687,
-      "erp": 1.8732402234636867
+      "erp": 1.8732402234636867,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2006-06-01",
@@ -914,7 +1255,10 @@
       "dgs10": 5.106363636363636,
       "forwardPe": 13.99,
       "forwardEp": 7.147962830593281,
-      "erp": 2.0415991942296445
+      "erp": 2.0415991942296445,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2006-07-01",
@@ -922,7 +1266,10 @@
       "dgs10": 5.0875,
       "forwardPe": 13.99,
       "forwardEp": 7.147962830593281,
-      "erp": 2.0604628305932806
+      "erp": 2.0604628305932806,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2006-08-01",
@@ -930,7 +1277,10 @@
       "dgs10": 4.876521739130435,
       "forwardPe": 14.09,
       "forwardEp": 7.097232079488999,
-      "erp": 2.220710340358564
+      "erp": 2.220710340358564,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2006-09-01",
@@ -938,7 +1288,10 @@
       "dgs10": 4.719,
       "forwardPe": 14.3,
       "forwardEp": 6.9930069930069925,
-      "erp": 2.274006993006992
+      "erp": 2.274006993006992,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2006-10-01",
@@ -946,7 +1299,10 @@
       "dgs10": 4.72904761904762,
       "forwardPe": 14.67,
       "forwardEp": 6.81663258350375,
-      "erp": 2.0875849644561297
+      "erp": 2.0875849644561297,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2006-11-01",
@@ -954,7 +1310,10 @@
       "dgs10": 4.595238095238095,
       "forwardPe": 14.81,
       "forwardEp": 6.7521944632005395,
-      "erp": 2.1569563679624446
+      "erp": 2.1569563679624446,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2006-12-01",
@@ -962,7 +1321,10 @@
       "dgs10": 4.5645,
       "forwardPe": 14.89,
       "forwardEp": 6.715916722632639,
-      "erp": 2.1514167226326393
+      "erp": 2.1514167226326393,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2007-01-01",
@@ -970,7 +1332,10 @@
       "dgs10": 4.7595238095238095,
       "forwardPe": 14.99,
       "forwardEp": 6.6711140760507,
-      "erp": 1.9115902665268907
+      "erp": 1.9115902665268907,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2007-02-01",
@@ -978,7 +1343,10 @@
       "dgs10": 4.722631578947369,
       "forwardPe": 15.26,
       "forwardEp": 6.553079947575361,
-      "erp": 1.8304483686279918
+      "erp": 1.8304483686279918,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2007-03-01",
@@ -986,7 +1354,10 @@
       "dgs10": 4.5645454545454545,
       "forwardPe": 14.8,
       "forwardEp": 6.756756756756756,
-      "erp": 2.1922113022113017
+      "erp": 2.1922113022113017,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2007-04-01",
@@ -994,7 +1365,10 @@
       "dgs10": 4.693809523809523,
       "forwardPe": 15.35,
       "forwardEp": 6.514657980456026,
-      "erp": 1.8208484566465035
+      "erp": 1.8208484566465035,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2007-05-01",
@@ -1002,7 +1376,10 @@
       "dgs10": 4.746363636363636,
       "forwardPe": 15.41,
       "forwardEp": 6.489292667099286,
-      "erp": 1.7429290307356498
+      "erp": 1.7429290307356498,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2007-06-01",
@@ -1010,7 +1387,10 @@
       "dgs10": 5.102857142857142,
       "forwardPe": 15.07,
       "forwardEp": 6.635700066357001,
-      "erp": 1.5328429234998584
+      "erp": 1.5328429234998584,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2007-07-01",
@@ -1018,7 +1398,10 @@
       "dgs10": 5.0042857142857144,
       "forwardPe": 14.44,
       "forwardEp": 6.9252077562326875,
-      "erp": 1.920922041946973
+      "erp": 1.920922041946973,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2007-08-01",
@@ -1026,7 +1409,10 @@
       "dgs10": 4.6747826086956525,
       "forwardPe": 14.45,
       "forwardEp": 6.920415224913495,
-      "erp": 2.2456326162178426
+      "erp": 2.2456326162178426,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2007-09-01",
@@ -1034,7 +1420,10 @@
       "dgs10": 4.52157894736842,
       "forwardPe": 14.78,
       "forwardEp": 6.765899864682003,
-      "erp": 2.2443209173135834
+      "erp": 2.2443209173135834,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2007-10-01",
@@ -1042,7 +1431,10 @@
       "dgs10": 4.527727272727272,
       "forwardPe": 14.94,
       "forwardEp": 6.693440428380188,
-      "erp": 2.1657131556529157
+      "erp": 2.1657131556529157,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2007-11-01",
@@ -1050,7 +1442,10 @@
       "dgs10": 4.1485,
       "forwardPe": 14.52,
       "forwardEp": 6.887052341597796,
-      "erp": 2.7385523415977957
+      "erp": 2.7385523415977957,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2007-12-01",
@@ -1058,7 +1453,10 @@
       "dgs10": 4.0975,
       "forwardPe": 14.5,
       "forwardEp": 6.896551724137931,
-      "erp": 2.7990517241379305
+      "erp": 2.7990517241379305,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2008-01-01",
@@ -1066,7 +1464,10 @@
       "dgs10": 3.7442857142857147,
       "forwardPe": 13.18,
       "forwardEp": 7.587253414264037,
-      "erp": 3.842967699978322
+      "erp": 3.842967699978322,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2008-02-01",
@@ -1074,7 +1475,10 @@
       "dgs10": 3.7375,
       "forwardPe": 13.42,
       "forwardEp": 7.451564828614009,
-      "erp": 3.714064828614009
+      "erp": 3.714064828614009,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2008-03-01",
@@ -1082,7 +1486,10 @@
       "dgs10": 3.5100000000000002,
       "forwardPe": 13.24,
       "forwardEp": 7.552870090634441,
-      "erp": 4.042870090634441
+      "erp": 4.042870090634441,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2008-04-01",
@@ -1090,7 +1497,10 @@
       "dgs10": 3.675,
       "forwardPe": 14.22,
       "forwardEp": 7.032348804500703,
-      "erp": 3.3573488045007034
+      "erp": 3.3573488045007034,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2008-05-01",
@@ -1098,7 +1508,10 @@
       "dgs10": 3.880000000000001,
       "forwardPe": 14.13,
       "forwardEp": 7.077140835102618,
-      "erp": 3.1971408351026174
+      "erp": 3.1971408351026174,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2008-06-01",
@@ -1106,7 +1519,10 @@
       "dgs10": 4.0995238095238085,
       "forwardPe": 12.83,
       "forwardEp": 7.79423226812159,
-      "erp": 3.6947084585977814
+      "erp": 3.6947084585977814,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2008-07-01",
@@ -1114,7 +1530,10 @@
       "dgs10": 4.007727272727273,
       "forwardPe": 12.87,
       "forwardEp": 7.77000777000777,
-      "erp": 3.7622804972804973
+      "erp": 3.7622804972804973,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2008-08-01",
@@ -1122,7 +1541,10 @@
       "dgs10": 3.885714285714286,
       "forwardPe": 13.22,
       "forwardEp": 7.5642965204236,
-      "erp": 3.678582234709314
+      "erp": 3.678582234709314,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2008-09-01",
@@ -1130,7 +1552,10 @@
       "dgs10": 3.6861904761904754,
       "forwardPe": 12.5,
       "forwardEp": 8,
-      "erp": 4.313809523809525
+      "erp": 4.313809523809525,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2008-10-01",
@@ -1138,7 +1563,10 @@
       "dgs10": 3.8140909090909094,
       "forwardPe": 11.01,
       "forwardEp": 9.082652134423252,
-      "erp": 5.268561225332343
+      "erp": 5.268561225332343,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2008-11-01",
@@ -1146,7 +1574,10 @@
       "dgs10": 3.5266666666666673,
       "forwardPe": 10.88,
       "forwardEp": 9.191176470588236,
-      "erp": 5.664509803921568
+      "erp": 5.664509803921568,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2008-12-01",
@@ -1154,7 +1585,10 @@
       "dgs10": 2.4163636363636374,
       "forwardPe": 11.28,
       "forwardEp": 8.865248226950355,
-      "erp": 6.448884590586717
+      "erp": 6.448884590586717,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2009-01-01",
@@ -1162,7 +1596,10 @@
       "dgs10": 2.517499999999999,
       "forwardPe": 11.82,
       "forwardEp": 8.460236886632826,
-      "erp": 5.942736886632827
+      "erp": 5.942736886632827,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2009-02-01",
@@ -1170,7 +1607,10 @@
       "dgs10": 2.8700000000000006,
       "forwardPe": 11.1,
       "forwardEp": 9.00900900900901,
-      "erp": 6.139009009009008
+      "erp": 6.139009009009008,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2009-03-01",
@@ -1178,7 +1618,10 @@
       "dgs10": 2.819545454545455,
       "forwardPe": 12.55,
       "forwardEp": 7.96812749003984,
-      "erp": 5.148582035494385
+      "erp": 5.148582035494385,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2009-04-01",
@@ -1186,7 +1629,10 @@
       "dgs10": 2.927142857142857,
       "forwardPe": 13.4,
       "forwardEp": 7.462686567164179,
-      "erp": 4.535543710021322
+      "erp": 4.535543710021322,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2009-05-01",
@@ -1194,7 +1640,10 @@
       "dgs10": 3.2930000000000006,
       "forwardPe": 14.18,
       "forwardEp": 7.052186177715092,
-      "erp": 3.7591861777150917
+      "erp": 3.7591861777150917,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2009-06-01",
@@ -1202,7 +1651,10 @@
       "dgs10": 3.7218181818181817,
       "forwardPe": 13.58,
       "forwardEp": 7.363770250368188,
-      "erp": 3.6419520685500064
+      "erp": 3.6419520685500064,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2009-07-01",
@@ -1210,7 +1662,10 @@
       "dgs10": 3.5622727272727275,
       "forwardPe": 14.12,
       "forwardEp": 7.0821529745042495,
-      "erp": 3.519880247231522
+      "erp": 3.519880247231522,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2009-08-01",
@@ -1218,7 +1673,10 @@
       "dgs10": 3.587142857142857,
       "forwardPe": 14.44,
       "forwardEp": 6.9252077562326875,
-      "erp": 3.3380648990898303
+      "erp": 3.3380648990898303,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2009-09-01",
@@ -1226,7 +1684,10 @@
       "dgs10": 3.401904761904762,
       "forwardPe": 14.38,
       "forwardEp": 6.954102920723226,
-      "erp": 3.5521981588184643
+      "erp": 3.5521981588184643,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2009-10-01",
@@ -1234,7 +1695,10 @@
       "dgs10": 3.3876190476190478,
       "forwardPe": 13.71,
       "forwardEp": 7.293946024799416,
-      "erp": 3.906326977180368
+      "erp": 3.906326977180368,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2009-11-01",
@@ -1242,7 +1706,10 @@
       "dgs10": 3.402631578947368,
       "forwardPe": 14.12,
       "forwardEp": 7.0821529745042495,
-      "erp": 3.6795213955568817
+      "erp": 3.6795213955568817,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2009-12-01",
@@ -1250,7 +1717,10 @@
       "dgs10": 3.589999999999999,
       "forwardPe": 14.39,
       "forwardEp": 6.949270326615705,
-      "erp": 3.3592703266157065
+      "erp": 3.3592703266157065,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2010-01-01",
@@ -1258,7 +1728,10 @@
       "dgs10": 3.7331578947368427,
       "forwardPe": 13.26,
       "forwardEp": 7.541478129713424,
-      "erp": 3.808320234976581
+      "erp": 3.808320234976581,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2010-02-01",
@@ -1266,7 +1739,10 @@
       "dgs10": 3.691052631578947,
       "forwardPe": 13.44,
       "forwardEp": 7.440476190476191,
-      "erp": 3.7494235588972438
+      "erp": 3.7494235588972438,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2010-03-01",
@@ -1274,7 +1750,10 @@
       "dgs10": 3.7273913043478255,
       "forwardPe": 13.99,
       "forwardEp": 7.147962830593281,
-      "erp": 3.4205715262454555
+      "erp": 3.4205715262454555,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2010-04-01",
@@ -1282,7 +1761,10 @@
       "dgs10": 3.8468181818181817,
       "forwardPe": 13.6,
       "forwardEp": 7.352941176470589,
-      "erp": 3.506122994652407
+      "erp": 3.506122994652407,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2010-05-01",
@@ -1290,7 +1772,10 @@
       "dgs10": 3.4199999999999995,
       "forwardPe": 12.25,
       "forwardEp": 8.16326530612245,
-      "erp": 4.743265306122449
+      "erp": 4.743265306122449,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2010-06-01",
@@ -1298,7 +1783,10 @@
       "dgs10": 3.2040909090909095,
       "forwardPe": 12.01,
       "forwardEp": 8.32639467110741,
-      "erp": 5.1223037620165
+      "erp": 5.1223037620165,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2010-07-01",
@@ -1306,7 +1794,10 @@
       "dgs10": 3.0114285714285716,
       "forwardPe": 12.08,
       "forwardEp": 8.278145695364238,
-      "erp": 5.266717123935666
+      "erp": 5.266717123935666,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2010-08-01",
@@ -1314,7 +1805,10 @@
       "dgs10": 2.6986363636363637,
       "forwardPe": 11.58,
       "forwardEp": 8.635578583765112,
-      "erp": 5.936942220128747
+      "erp": 5.936942220128747,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2010-09-01",
@@ -1322,7 +1816,10 @@
       "dgs10": 2.6476190476190475,
       "forwardPe": 12.39,
       "forwardEp": 8.071025020177562,
-      "erp": 5.423405972558514
+      "erp": 5.423405972558514,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2010-10-01",
@@ -1330,7 +1827,10 @@
       "dgs10": 2.54,
       "forwardPe": 12.61,
       "forwardEp": 7.930214115781126,
-      "erp": 5.390214115781126
+      "erp": 5.390214115781126,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2010-11-01",
@@ -1338,7 +1838,10 @@
       "dgs10": 2.7630000000000003,
       "forwardPe": 12.59,
       "forwardEp": 7.942811755361398,
-      "erp": 5.179811755361397
+      "erp": 5.179811755361397,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2010-12-01",
@@ -1346,7 +1849,10 @@
       "dgs10": 3.2909090909090906,
       "forwardPe": 13.09,
       "forwardEp": 7.639419404125286,
-      "erp": 4.348510313216195
+      "erp": 4.348510313216195,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2011-01-01",
@@ -1354,7 +1860,10 @@
       "dgs10": 3.3940000000000006,
       "forwardPe": 13.01,
       "forwardEp": 7.686395080707149,
-      "erp": 4.2923950807071485
+      "erp": 4.2923950807071485,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2011-02-01",
@@ -1362,7 +1871,10 @@
       "dgs10": 3.5763157894736834,
       "forwardPe": 13.31,
       "forwardEp": 7.513148009015778,
-      "erp": 3.936832219542094
+      "erp": 3.936832219542094,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2011-03-01",
@@ -1370,7 +1882,10 @@
       "dgs10": 3.414347826086956,
       "forwardPe": 12.96,
       "forwardEp": 7.716049382716049,
-      "erp": 4.301701556629093
+      "erp": 4.301701556629093,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2011-04-01",
@@ -1378,7 +1893,10 @@
       "dgs10": 3.4549999999999996,
       "forwardPe": 13.1,
       "forwardEp": 7.633587786259542,
-      "erp": 4.178587786259543
+      "erp": 4.178587786259543,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2011-05-01",
@@ -1386,7 +1904,10 @@
       "dgs10": 3.168571428571429,
       "forwardPe": 12.64,
       "forwardEp": 7.911392405063291,
-      "erp": 4.742820976491862
+      "erp": 4.742820976491862,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2011-06-01",
@@ -1394,7 +1915,10 @@
       "dgs10": 3.002272727272727,
       "forwardPe": 11.93,
       "forwardEp": 8.382229673093043,
-      "erp": 5.379956945820316
+      "erp": 5.379956945820316,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2011-07-01",
@@ -1402,7 +1926,10 @@
       "dgs10": 3.003,
       "forwardPe": 12,
       "forwardEp": 8.333333333333334,
-      "erp": 5.330333333333334
+      "erp": 5.330333333333334,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2011-08-01",
@@ -1410,7 +1937,10 @@
       "dgs10": 2.303043478260869,
       "forwardPe": 10.92,
       "forwardEp": 9.157509157509157,
-      "erp": 6.854465679248288
+      "erp": 6.854465679248288,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2011-09-01",
@@ -1418,7 +1948,10 @@
       "dgs10": 1.9752380952380955,
       "forwardPe": 10.49,
       "forwardEp": 9.532888465204957,
-      "erp": 7.557650369966861
+      "erp": 7.557650369966861,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2011-10-01",
@@ -1426,7 +1959,10 @@
       "dgs10": 2.1519999999999997,
       "forwardPe": 12.14,
       "forwardEp": 8.237232289950576,
-      "erp": 6.085232289950577
+      "erp": 6.085232289950577,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2011-11-01",
@@ -1434,7 +1970,10 @@
       "dgs10": 2.0134999999999996,
       "forwardPe": 10.96,
       "forwardEp": 9.124087591240874,
-      "erp": 7.110587591240875
+      "erp": 7.110587591240875,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2011-12-01",
@@ -1442,7 +1981,10 @@
       "dgs10": 1.9780952380952384,
       "forwardPe": 11.81,
       "forwardEp": 8.46740050804403,
-      "erp": 6.489305269948791
+      "erp": 6.489305269948791,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2012-01-01",
@@ -1450,7 +1992,10 @@
       "dgs10": 1.9664999999999995,
       "forwardPe": 12.33,
       "forwardEp": 8.110300081103,
-      "erp": 6.1438000811030005
+      "erp": 6.1438000811030005,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2012-02-01",
@@ -1458,7 +2003,10 @@
       "dgs10": 1.9674999999999998,
       "forwardPe": 12.75,
       "forwardEp": 7.8431372549019605,
-      "erp": 5.87563725490196
+      "erp": 5.87563725490196,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2012-03-01",
@@ -1466,7 +2014,10 @@
       "dgs10": 2.1727272727272724,
       "forwardPe": 13.04,
       "forwardEp": 7.668711656441718,
-      "erp": 5.495984383714445
+      "erp": 5.495984383714445,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2012-04-01",
@@ -1474,7 +2025,10 @@
       "dgs10": 2.0528571428571425,
       "forwardPe": 12.75,
       "forwardEp": 7.8431372549019605,
-      "erp": 5.790280112044818
+      "erp": 5.790280112044818,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2012-05-01",
@@ -1482,7 +2036,10 @@
       "dgs10": 1.8031818181818189,
       "forwardPe": 11.9,
       "forwardEp": 8.403361344537815,
-      "erp": 6.600179526355997
+      "erp": 6.600179526355997,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2012-06-01",
@@ -1490,7 +2047,10 @@
       "dgs10": 1.6223809523809525,
       "forwardPe": 12.22,
       "forwardEp": 8.183306055646481,
-      "erp": 6.560925103265529
+      "erp": 6.560925103265529,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2012-07-01",
@@ -1498,7 +2058,10 @@
       "dgs10": 1.5266666666666664,
       "forwardPe": 12.65,
       "forwardEp": 7.905138339920948,
-      "erp": 6.378471673254282
+      "erp": 6.378471673254282,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2012-08-01",
@@ -1506,7 +2069,10 @@
       "dgs10": 1.6782608695652175,
       "forwardPe": 12.67,
       "forwardEp": 7.892659826361484,
-      "erp": 6.214398956796266
+      "erp": 6.214398956796266,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2012-09-01",
@@ -1514,7 +2080,10 @@
       "dgs10": 1.7231578947368422,
       "forwardPe": 12.9,
       "forwardEp": 7.751937984496124,
-      "erp": 6.028780089759281
+      "erp": 6.028780089759281,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2012-10-01",
@@ -1522,7 +2091,10 @@
       "dgs10": 1.7461904761904758,
       "forwardPe": 12.67,
       "forwardEp": 7.892659826361484,
-      "erp": 6.146469350171008
+      "erp": 6.146469350171008,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2012-11-01",
@@ -1530,7 +2102,10 @@
       "dgs10": 1.654,
       "forwardPe": 12.65,
       "forwardEp": 7.905138339920948,
-      "erp": 6.251138339920948
+      "erp": 6.251138339920948,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2012-12-01",
@@ -1538,7 +2113,10 @@
       "dgs10": 1.7189999999999999,
       "forwardPe": 12.41,
       "forwardEp": 8.058017727639001,
-      "erp": 6.339017727639002
+      "erp": 6.339017727639002,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2013-01-01",
@@ -1546,7 +2124,10 @@
       "dgs10": 1.9147619047619049,
       "forwardPe": 13.32,
       "forwardEp": 7.5075075075075075,
-      "erp": 5.592745602745603
+      "erp": 5.592745602745603,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2013-02-01",
@@ -1554,7 +2135,10 @@
       "dgs10": 1.9842105263157896,
       "forwardPe": 13.36,
       "forwardEp": 7.485029940119761,
-      "erp": 5.5008194138039705
+      "erp": 5.5008194138039705,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2013-03-01",
@@ -1562,7 +2146,10 @@
       "dgs10": 1.9575,
       "forwardPe": 13.69,
       "forwardEp": 7.304601899196494,
-      "erp": 5.347101899196494
+      "erp": 5.347101899196494,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2013-04-01",
@@ -1570,7 +2157,10 @@
       "dgs10": 1.7590909090909093,
       "forwardPe": 13.79,
       "forwardEp": 7.251631617113851,
-      "erp": 5.492540708022942
+      "erp": 5.492540708022942,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2013-05-01",
@@ -1578,7 +2168,10 @@
       "dgs10": 1.9281818181818182,
       "forwardPe": 14.13,
       "forwardEp": 7.077140835102618,
-      "erp": 5.1489590169208
+      "erp": 5.1489590169208,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2013-06-01",
@@ -1586,7 +2179,10 @@
       "dgs10": 2.3000000000000003,
       "forwardPe": 13.79,
       "forwardEp": 7.251631617113851,
-      "erp": 4.951631617113851
+      "erp": 4.951631617113851,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2013-07-01",
@@ -1594,7 +2190,10 @@
       "dgs10": 2.5822727272727275,
       "forwardPe": 14.48,
       "forwardEp": 6.906077348066298,
-      "erp": 4.32380462079357
+      "erp": 4.32380462079357,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2013-08-01",
@@ -1602,7 +2201,10 @@
       "dgs10": 2.7372727272727273,
       "forwardPe": 13.89,
       "forwardEp": 7.199424046076314,
-      "erp": 4.462151318803587
+      "erp": 4.462151318803587,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2013-09-01",
@@ -1610,7 +2212,10 @@
       "dgs10": 2.8095,
       "forwardPe": 14.2,
       "forwardEp": 7.042253521126761,
-      "erp": 4.232753521126761
+      "erp": 4.232753521126761,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2013-10-01",
@@ -1618,7 +2223,10 @@
       "dgs10": 2.615909090909091,
       "forwardPe": 14.75,
       "forwardEp": 6.779661016949152,
-      "erp": 4.163751926040061
+      "erp": 4.163751926040061,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2013-11-01",
@@ -1626,7 +2234,10 @@
       "dgs10": 2.7184210526315793,
       "forwardPe": 15.1,
       "forwardEp": 6.622516556291391,
-      "erp": 3.9040955036598115
+      "erp": 3.9040955036598115,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2013-12-01",
@@ -1634,7 +2245,10 @@
       "dgs10": 2.901904761904762,
       "forwardPe": 15.32,
       "forwardEp": 6.527415143603133,
-      "erp": 3.6255103816983714
+      "erp": 3.6255103816983714,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2014-01-01",
@@ -1642,7 +2256,10 @@
       "dgs10": 2.858095238095238,
       "forwardPe": 14.83,
       "forwardEp": 6.743088334457181,
-      "erp": 3.8849930963619435
+      "erp": 3.8849930963619435,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2014-02-01",
@@ -1650,7 +2267,10 @@
       "dgs10": 2.7094736842105265,
       "forwardPe": 15.49,
       "forwardEp": 6.455777921239509,
-      "erp": 3.7463042370289825
+      "erp": 3.7463042370289825,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2014-03-01",
@@ -1658,7 +2278,10 @@
       "dgs10": 2.7233333333333327,
       "forwardPe": 15.33,
       "forwardEp": 6.523157208088715,
-      "erp": 3.799823874755382
+      "erp": 3.799823874755382,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2014-04-01",
@@ -1666,7 +2289,10 @@
       "dgs10": 2.705238095238095,
       "forwardPe": 15.1,
       "forwardEp": 6.622516556291391,
-      "erp": 3.9172784610532956
+      "erp": 3.9172784610532956,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2014-05-01",
@@ -1674,7 +2300,10 @@
       "dgs10": 2.559047619047619,
       "forwardPe": 15.46,
       "forwardEp": 6.468305304010349,
-      "erp": 3.9092576849627303
+      "erp": 3.9092576849627303,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2014-06-01",
@@ -1682,7 +2311,10 @@
       "dgs10": 2.5985714285714288,
       "forwardPe": 15.7,
       "forwardEp": 6.369426751592357,
-      "erp": 3.7708553230209283
+      "erp": 3.7708553230209283,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2014-07-01",
@@ -1690,7 +2322,10 @@
       "dgs10": 2.542272727272727,
       "forwardPe": 15.62,
       "forwardEp": 6.402048655569783,
-      "erp": 3.859775928297056
+      "erp": 3.859775928297056,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2014-08-01",
@@ -1698,7 +2333,10 @@
       "dgs10": 2.42,
       "forwardPe": 15.75,
       "forwardEp": 6.349206349206349,
-      "erp": 3.929206349206349
+      "erp": 3.929206349206349,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2014-09-01",
@@ -1706,7 +2344,10 @@
       "dgs10": 2.5342857142857147,
       "forwardPe": 15.45,
       "forwardEp": 6.472491909385114,
-      "erp": 3.938206195099399
+      "erp": 3.938206195099399,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2014-10-01",
@@ -1714,7 +2355,10 @@
       "dgs10": 2.304090909090909,
       "forwardPe": 15.87,
       "forwardEp": 6.30119722747322,
-      "erp": 3.997106318382311
+      "erp": 3.997106318382311,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2014-11-01",
@@ -1722,7 +2366,10 @@
       "dgs10": 2.325555555555556,
       "forwardPe": 16.3,
       "forwardEp": 6.134969325153374,
-      "erp": 3.8094137695978185
+      "erp": 3.8094137695978185,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2014-12-01",
@@ -1730,7 +2377,10 @@
       "dgs10": 2.2072727272727275,
       "forwardPe": 16.61,
       "forwardEp": 6.020469596628537,
-      "erp": 3.8131968693558096
+      "erp": 3.8131968693558096,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2015-01-01",
@@ -1738,7 +2388,10 @@
       "dgs10": 1.8814999999999997,
       "forwardPe": 16.36,
       "forwardEp": 6.112469437652812,
-      "erp": 4.230969437652812
+      "erp": 4.230969437652812,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2015-02-01",
@@ -1746,7 +2399,10 @@
       "dgs10": 1.9752631578947366,
       "forwardPe": 17.37,
       "forwardEp": 5.757052389176741,
-      "erp": 3.781789231282005
+      "erp": 3.781789231282005,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2015-03-01",
@@ -1754,7 +2410,10 @@
       "dgs10": 2.042727272727273,
       "forwardPe": 16.82,
       "forwardEp": 5.945303210463734,
-      "erp": 3.9025759377364606
+      "erp": 3.9025759377364606,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2015-04-01",
@@ -1762,7 +2421,10 @@
       "dgs10": 1.9349999999999996,
       "forwardPe": 17.38,
       "forwardEp": 5.753739930955121,
-      "erp": 3.8187399309551218
+      "erp": 3.8187399309551218,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2015-05-01",
@@ -1770,7 +2432,10 @@
       "dgs10": 2.1975000000000002,
       "forwardPe": 17.03,
       "forwardEp": 5.871990604815032,
-      "erp": 3.674490604815032
+      "erp": 3.674490604815032,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2015-06-01",
@@ -1778,7 +2443,10 @@
       "dgs10": 2.3636363636363638,
       "forwardPe": 16.9,
       "forwardEp": 5.91715976331361,
-      "erp": 3.5535233996772466
+      "erp": 3.5535233996772466,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2015-07-01",
@@ -1786,7 +2454,10 @@
       "dgs10": 2.3245454545454547,
       "forwardPe": 16.84,
       "forwardEp": 5.938242280285036,
-      "erp": 3.613696825739581
+      "erp": 3.613696825739581,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2015-08-01",
@@ -1794,7 +2465,10 @@
       "dgs10": 2.167142857142857,
       "forwardPe": 15.89,
       "forwardEp": 6.293266205160478,
-      "erp": 4.126123348017622
+      "erp": 4.126123348017622,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2015-09-01",
@@ -1802,7 +2476,10 @@
       "dgs10": 2.1728571428571435,
       "forwardPe": 15.38,
       "forwardEp": 6.501950585175552,
-      "erp": 4.329093442318409
+      "erp": 4.329093442318409,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2015-10-01",
@@ -1810,7 +2487,10 @@
       "dgs10": 2.0699999999999994,
       "forwardPe": 16.74,
       "forwardEp": 5.973715651135007,
-      "erp": 3.9037156511350073
+      "erp": 3.9037156511350073,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2015-11-01",
@@ -1818,7 +2498,10 @@
       "dgs10": 2.2631578947368416,
       "forwardPe": 16.75,
       "forwardEp": 5.970149253731344,
-      "erp": 3.706991358994502
+      "erp": 3.706991358994502,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2015-12-01",
@@ -1826,7 +2509,10 @@
       "dgs10": 2.2427272727272736,
       "forwardPe": 16.44,
       "forwardEp": 6.08272506082725,
-      "erp": 3.8399977880999763
+      "erp": 3.8399977880999763,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2016-01-01",
@@ -1834,7 +2520,10 @@
       "dgs10": 2.085263157894737,
       "forwardPe": 15.84,
       "forwardEp": 6.313131313131313,
-      "erp": 4.227868155236576
+      "erp": 4.227868155236576,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2016-02-01",
@@ -1842,7 +2531,10 @@
       "dgs10": 1.7794999999999999,
       "forwardPe": 16.04,
       "forwardEp": 6.234413965087282,
-      "erp": 4.454913965087282
+      "erp": 4.454913965087282,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2016-03-01",
@@ -1850,7 +2542,10 @@
       "dgs10": 1.889090909090909,
       "forwardPe": 16.75,
       "forwardEp": 5.970149253731344,
-      "erp": 4.081058344640435
+      "erp": 4.081058344640435,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2016-04-01",
@@ -1858,7 +2553,10 @@
       "dgs10": 1.8052380952380953,
       "forwardPe": 17.01,
       "forwardEp": 5.878894767783656,
-      "erp": 4.07365667254556
+      "erp": 4.07365667254556,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2016-05-01",
@@ -1866,7 +2564,10 @@
       "dgs10": 1.8061904761904766,
       "forwardPe": 17.13,
       "forwardEp": 5.837711617046118,
-      "erp": 4.0315211408556415
+      "erp": 4.0315211408556415,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2016-06-01",
@@ -1874,7 +2575,10 @@
       "dgs10": 1.6440909090909095,
       "forwardPe": 16.46,
       "forwardEp": 6.075334143377885,
-      "erp": 4.431243234286976
+      "erp": 4.431243234286976,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2016-07-01",
@@ -1882,7 +2586,10 @@
       "dgs10": 1.504,
       "forwardPe": 17.44,
       "forwardEp": 5.7339449541284395,
-      "erp": 4.22994495412844
+      "erp": 4.22994495412844,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2016-08-01",
@@ -1890,7 +2597,10 @@
       "dgs10": 1.5565217391304347,
       "forwardPe": 17.35,
       "forwardEp": 5.763688760806916,
-      "erp": 4.207167021676481
+      "erp": 4.207167021676481,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2016-09-01",
@@ -1898,7 +2608,10 @@
       "dgs10": 1.6304761904761906,
       "forwardPe": 17.19,
       "forwardEp": 5.817335660267597,
-      "erp": 4.186859469791406
+      "erp": 4.186859469791406,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2016-10-01",
@@ -1906,7 +2619,10 @@
       "dgs10": 1.7645000000000004,
       "forwardPe": 16.74,
       "forwardEp": 5.973715651135007,
-      "erp": 4.209215651135006
+      "erp": 4.209215651135006,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2016-11-01",
@@ -1914,7 +2630,10 @@
       "dgs10": 2.142,
       "forwardPe": 17.32,
       "forwardEp": 5.773672055427252,
-      "erp": 3.6316720554272517
+      "erp": 3.6316720554272517,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2016-12-01",
@@ -1922,7 +2641,10 @@
       "dgs10": 2.491904761904762,
       "forwardPe": 17.16,
       "forwardEp": 5.827505827505828,
-      "erp": 3.335601065601066
+      "erp": 3.335601065601066,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2017-01-01",
@@ -1930,7 +2652,10 @@
       "dgs10": 2.4325,
       "forwardPe": 17.46,
       "forwardEp": 5.72737686139748,
-      "erp": 3.29487686139748
+      "erp": 3.29487686139748,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2017-02-01",
@@ -1938,7 +2663,10 @@
       "dgs10": 2.4189473684210525,
       "forwardPe": 17.96,
       "forwardEp": 5.567928730512249,
-      "erp": 3.1489813620911966
+      "erp": 3.1489813620911966,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2017-03-01",
@@ -1946,7 +2674,10 @@
       "dgs10": 2.4817391304347827,
       "forwardPe": 17.7,
       "forwardEp": 5.649717514124294,
-      "erp": 3.1679783836895115
+      "erp": 3.1679783836895115,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2017-04-01",
@@ -1954,7 +2685,10 @@
       "dgs10": 2.297368421052632,
       "forwardPe": 17.68,
       "forwardEp": 5.656108597285068,
-      "erp": 3.3587401762324363
+      "erp": 3.3587401762324363,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2017-05-01",
@@ -1962,7 +2696,10 @@
       "dgs10": 2.3036363636363633,
       "forwardPe": 17.78,
       "forwardEp": 5.624296962879639,
-      "erp": 3.320660599243276
+      "erp": 3.320660599243276,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2017-06-01",
@@ -1970,7 +2707,10 @@
       "dgs10": 2.186818181818182,
       "forwardPe": 17.64,
       "forwardEp": 5.668934240362812,
-      "erp": 3.4821160585446296
+      "erp": 3.4821160585446296,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2017-07-01",
@@ -1978,7 +2718,10 @@
       "dgs10": 2.3179999999999996,
       "forwardPe": 17.84,
       "forwardEp": 5.605381165919282,
-      "erp": 3.2873811659192826
+      "erp": 3.2873811659192826,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2017-08-01",
@@ -1986,7 +2729,10 @@
       "dgs10": 2.209130434782609,
       "forwardPe": 17.51,
       "forwardEp": 5.711022272986864,
-      "erp": 3.501891838204255
+      "erp": 3.501891838204255,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2017-09-01",
@@ -1994,7 +2740,10 @@
       "dgs10": 2.2020000000000004,
       "forwardPe": 17.91,
       "forwardEp": 5.583472920156337,
-      "erp": 3.381472920156337
+      "erp": 3.381472920156337,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2017-10-01",
@@ -2002,7 +2751,10 @@
       "dgs10": 2.3600000000000003,
       "forwardPe": 18.16,
       "forwardEp": 5.506607929515418,
-      "erp": 3.146607929515418
+      "erp": 3.146607929515418,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2017-11-01",
@@ -2010,7 +2762,10 @@
       "dgs10": 2.353333333333333,
       "forwardPe": 18.12,
       "forwardEp": 5.518763796909492,
-      "erp": 3.165430463576159
+      "erp": 3.165430463576159,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2017-12-01",
@@ -2018,7 +2773,10 @@
       "dgs10": 2.4025,
       "forwardPe": 18.23,
       "forwardEp": 5.4854635216675804,
-      "erp": 3.0829635216675806
+      "erp": 3.0829635216675806,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2018-01-01",
@@ -2026,7 +2784,10 @@
       "dgs10": 2.5838095238095242,
       "forwardPe": 18.42,
       "forwardEp": 5.4288816503800215,
-      "erp": 2.8450721265704972
+      "erp": 2.8450721265704972,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2018-02-01",
@@ -2034,7 +2795,10 @@
       "dgs10": 2.8589473684210525,
       "forwardPe": 17.25,
       "forwardEp": 5.797101449275362,
-      "erp": 2.93815408085431
+      "erp": 2.93815408085431,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2018-03-01",
@@ -2042,7 +2806,10 @@
       "dgs10": 2.8423809523809527,
       "forwardPe": 16.38,
       "forwardEp": 6.1050061050061055,
-      "erp": 3.262625152625153
+      "erp": 3.262625152625153,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2018-04-01",
@@ -2050,7 +2817,10 @@
       "dgs10": 2.869047619047619,
       "forwardPe": 16.33,
       "forwardEp": 6.123698714023271,
-      "erp": 3.2546510949756517
+      "erp": 3.2546510949756517,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2018-05-01",
@@ -2058,7 +2828,10 @@
       "dgs10": 2.977727272727273,
       "forwardPe": 16.47,
       "forwardEp": 6.071645415907711,
-      "erp": 3.093918143180438
+      "erp": 3.093918143180438,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2018-06-01",
@@ -2066,7 +2839,10 @@
       "dgs10": 2.9123809523809525,
       "forwardPe": 16.25,
       "forwardEp": 6.153846153846154,
-      "erp": 3.2414652014652017
+      "erp": 3.2414652014652017,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2018-07-01",
@@ -2074,7 +2850,10 @@
       "dgs10": 2.8890476190476195,
       "forwardPe": 16.68,
       "forwardEp": 5.995203836930456,
-      "erp": 3.106156217882836
+      "erp": 3.106156217882836,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2018-08-01",
@@ -2082,7 +2861,10 @@
       "dgs10": 2.889130434782609,
       "forwardPe": 17.03,
       "forwardEp": 5.871990604815032,
-      "erp": 2.9828601700324233
+      "erp": 2.9828601700324233,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2018-09-01",
@@ -2090,7 +2872,10 @@
       "dgs10": 3.004210526315789,
       "forwardPe": 16.91,
       "forwardEp": 5.913660555884092,
-      "erp": 2.9094500295683026
+      "erp": 2.9094500295683026,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2018-10-01",
@@ -2098,7 +2883,10 @@
       "dgs10": 3.152272727272728,
       "forwardPe": 15.33,
       "forwardEp": 6.523157208088715,
-      "erp": 3.370884480815987
+      "erp": 3.370884480815987,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2018-11-01",
@@ -2106,7 +2894,10 @@
       "dgs10": 3.1170000000000004,
       "forwardPe": 15.99,
       "forwardEp": 6.253908692933083,
-      "erp": 3.136908692933083
+      "erp": 3.136908692933083,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2018-12-01",
@@ -2114,7 +2905,10 @@
       "dgs10": 2.832631578947369,
       "forwardPe": 14.47,
       "forwardEp": 6.91085003455425,
-      "erp": 4.078218455606882
+      "erp": 4.078218455606882,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2019-01-01",
@@ -2122,7 +2916,10 @@
       "dgs10": 2.713809523809524,
       "forwardPe": 15.71,
       "forwardEp": 6.365372374283895,
-      "erp": 3.651562850474371
+      "erp": 3.651562850474371,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2019-02-01",
@@ -2130,7 +2927,10 @@
       "dgs10": 2.676315789473684,
       "forwardPe": 16.62,
       "forwardEp": 6.016847172081829,
-      "erp": 3.340531382608145
+      "erp": 3.340531382608145,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2019-03-01",
@@ -2138,7 +2938,10 @@
       "dgs10": 2.570952380952381,
       "forwardPe": 16.63,
       "forwardEp": 6.013229104028864,
-      "erp": 3.442276723076483
+      "erp": 3.442276723076483,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2019-04-01",
@@ -2146,7 +2949,10 @@
       "dgs10": 2.532380952380952,
       "forwardPe": 17.11,
       "forwardEp": 5.844535359438924,
-      "erp": 3.3121544070579723
+      "erp": 3.3121544070579723,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2019-05-01",
@@ -2154,7 +2960,10 @@
       "dgs10": 2.395,
       "forwardPe": 15.94,
       "forwardEp": 6.273525721455458,
-      "erp": 3.8785257214554583
+      "erp": 3.8785257214554583,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2019-06-01",
@@ -2162,7 +2971,10 @@
       "dgs10": 2.074,
       "forwardPe": 16.99,
       "forwardEp": 5.885815185403179,
-      "erp": 3.811815185403179
+      "erp": 3.811815185403179,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2019-07-01",
@@ -2170,7 +2982,10 @@
       "dgs10": 2.059090909090909,
       "forwardPe": 17.45,
       "forwardEp": 5.730659025787966,
-      "erp": 3.6715681166970566
+      "erp": 3.6715681166970566,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2019-08-01",
@@ -2178,7 +2993,10 @@
       "dgs10": 1.6263636363636365,
       "forwardPe": 16.8,
       "forwardEp": 5.9523809523809526,
-      "erp": 4.326017316017316
+      "erp": 4.326017316017316,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2019-09-01",
@@ -2186,7 +3004,10 @@
       "dgs10": 1.6994999999999998,
       "forwardPe": 16.86,
       "forwardEp": 5.931198102016608,
-      "erp": 4.231698102016608
+      "erp": 4.231698102016608,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2019-10-01",
@@ -2194,7 +3015,10 @@
       "dgs10": 1.706818181818182,
       "forwardPe": 17.3,
       "forwardEp": 5.780346820809248,
-      "erp": 4.073528638991066
+      "erp": 4.073528638991066,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2019-11-01",
@@ -2202,7 +3026,10 @@
       "dgs10": 1.8121052631578947,
       "forwardPe": 18.01,
       "forwardEp": 5.5524708495280395,
-      "erp": 3.740365586370145
+      "erp": 3.740365586370145,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2019-12-01",
@@ -2210,7 +3037,10 @@
       "dgs10": 1.862857142857143,
       "forwardPe": 18.5,
       "forwardEp": 5.405405405405405,
-      "erp": 3.5425482625482623
+      "erp": 3.5425482625482623,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2020-01-01",
@@ -2218,7 +3048,10 @@
       "dgs10": 1.7576190476190474,
       "forwardPe": 18.29,
       "forwardEp": 5.467468562055768,
-      "erp": 3.709849514436721
+      "erp": 3.709849514436721,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2020-02-01",
@@ -2226,7 +3059,10 @@
       "dgs10": 1.5042105263157894,
       "forwardPe": 16.85,
       "forwardEp": 5.9347181008902075,
-      "erp": 4.430507574574418
+      "erp": 4.430507574574418,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2020-03-01",
@@ -2234,7 +3070,10 @@
       "dgs10": 0.8699999999999997,
       "forwardPe": 15.86,
       "forwardEp": 6.305170239596469,
-      "erp": 5.43517023959647
+      "erp": 5.43517023959647,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2020-04-01",
@@ -2242,7 +3081,10 @@
       "dgs10": 0.6576190476190478,
       "forwardPe": 20.12,
       "forwardEp": 4.970178926441352,
-      "erp": 4.312559878822304
+      "erp": 4.312559878822304,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2020-05-01",
@@ -2250,7 +3092,10 @@
       "dgs10": 0.6739999999999998,
       "forwardPe": 21.99,
       "forwardEp": 4.547521600727603,
-      "erp": 3.8735216007276034
+      "erp": 3.8735216007276034,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2020-06-01",
@@ -2258,7 +3103,10 @@
       "dgs10": 0.7286363636363636,
       "forwardPe": 21.17,
       "forwardEp": 4.7236655644780345,
-      "erp": 3.995029200841671
+      "erp": 3.995029200841671,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2020-07-01",
@@ -2266,7 +3114,10 @@
       "dgs10": 0.6236363636363635,
       "forwardPe": 22,
       "forwardEp": 4.545454545454546,
-      "erp": 3.9218181818181823
+      "erp": 3.9218181818181823,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2020-08-01",
@@ -2274,7 +3125,10 @@
       "dgs10": 0.65,
       "forwardPe": 23.02,
       "forwardEp": 4.344048653344918,
-      "erp": 3.6940486533449177
+      "erp": 3.6940486533449177,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2020-09-01",
@@ -2282,7 +3136,10 @@
       "dgs10": 0.6795238095238093,
       "forwardPe": 21.19,
       "forwardEp": 4.719207173194903,
-      "erp": 4.039683363671093
+      "erp": 4.039683363671093,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2020-10-01",
@@ -2290,7 +3147,10 @@
       "dgs10": 0.787142857142857,
       "forwardPe": 20.4,
       "forwardEp": 4.901960784313726,
-      "erp": 4.1148179271708685
+      "erp": 4.1148179271708685,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2020-11-01",
@@ -2298,7 +3158,10 @@
       "dgs10": 0.8700000000000001,
       "forwardPe": 22.09,
       "forwardEp": 4.526935264825713,
-      "erp": 3.656935264825713
+      "erp": 3.656935264825713,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2020-12-01",
@@ -2306,7 +3169,10 @@
       "dgs10": 0.9336363636363636,
       "forwardPe": 22.35,
       "forwardEp": 4.47427293064877,
-      "erp": 3.540636567012406
+      "erp": 3.540636567012406,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2021-01-01",
@@ -2314,7 +3180,10 @@
       "dgs10": 1.081052631578947,
       "forwardPe": 21.46,
       "forwardEp": 4.659832246039143,
-      "erp": 3.5787796144601955
+      "erp": 3.5787796144601955,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2021-02-01",
@@ -2322,7 +3191,10 @@
       "dgs10": 1.2578947368421052,
       "forwardPe": 21.49,
       "forwardEp": 4.653327128897161,
-      "erp": 3.3954323920550564
+      "erp": 3.3954323920550564,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2021-03-01",
@@ -2330,7 +3202,10 @@
       "dgs10": 1.6108695652173912,
       "forwardPe": 22,
       "forwardEp": 4.545454545454546,
-      "erp": 2.9345849802371546
+      "erp": 2.9345849802371546,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2021-04-01",
@@ -2338,7 +3213,10 @@
       "dgs10": 1.6349999999999996,
       "forwardPe": 21.67,
       "forwardEp": 4.614674665436087,
-      "erp": 2.979674665436087
+      "erp": 2.979674665436087,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2021-05-01",
@@ -2346,7 +3224,10 @@
       "dgs10": 1.6209999999999998,
       "forwardPe": 21.24,
       "forwardEp": 4.708097928436912,
-      "erp": 3.087097928436912
+      "erp": 3.087097928436912,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2021-06-01",
@@ -2354,7 +3235,10 @@
       "dgs10": 1.5190909090909088,
       "forwardPe": 21.32,
       "forwardEp": 4.690431519699812,
-      "erp": 3.1713406106089037
+      "erp": 3.1713406106089037,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2021-07-01",
@@ -2362,7 +3246,10 @@
       "dgs10": 1.3185714285714287,
       "forwardPe": 21.02,
       "forwardEp": 4.757373929590866,
-      "erp": 3.4388025010194374
+      "erp": 3.4388025010194374,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2021-08-01",
@@ -2370,7 +3257,10 @@
       "dgs10": 1.283181818181818,
       "forwardPe": 21.17,
       "forwardEp": 4.7236655644780345,
-      "erp": 3.4404837462962163
+      "erp": 3.4404837462962163,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2021-09-01",
@@ -2378,7 +3268,10 @@
       "dgs10": 1.3747619047619046,
       "forwardPe": 20.86,
       "forwardEp": 4.793863854266539,
-      "erp": 3.4191019495046344
+      "erp": 3.4191019495046344,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2021-10-01",
@@ -2386,7 +3279,10 @@
       "dgs10": 1.5825,
       "forwardPe": 21.34,
       "forwardEp": 4.686035613870666,
-      "erp": 3.103535613870666
+      "erp": 3.103535613870666,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2021-11-01",
@@ -2394,7 +3290,10 @@
       "dgs10": 1.5594999999999999,
       "forwardPe": 20.99,
       "forwardEp": 4.76417341591234,
-      "erp": 3.20467341591234
+      "erp": 3.20467341591234,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2021-12-01",
@@ -2402,7 +3301,10 @@
       "dgs10": 1.465,
       "forwardPe": 21.43,
       "forwardEp": 4.666355576294913,
-      "erp": 3.2013555762949135
+      "erp": 3.2013555762949135,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2022-01-01",
@@ -2410,7 +3312,10 @@
       "dgs10": 1.7639999999999998,
       "forwardPe": 19.73,
       "forwardEp": 5.06842372022301,
-      "erp": 3.3044237202230105
+      "erp": 3.3044237202230105,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2022-02-01",
@@ -2418,7 +3323,10 @@
       "dgs10": 1.9342105263157894,
       "forwardPe": 19.38,
       "forwardEp": 5.159958720330238,
-      "erp": 3.2257481940144483
+      "erp": 3.2257481940144483,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2022-03-01",
@@ -2426,7 +3334,10 @@
       "dgs10": 2.1278260869565218,
       "forwardPe": 19.75,
       "forwardEp": 5.063291139240507,
-      "erp": 2.935465052283985
+      "erp": 2.935465052283985,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2022-04-01",
@@ -2434,7 +3345,10 @@
       "dgs10": 2.7475000000000005,
       "forwardPe": 17.74,
       "forwardEp": 5.636978579481399,
-      "erp": 2.8894785794813984
+      "erp": 2.8894785794813984,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2022-05-01",
@@ -2442,7 +3356,10 @@
       "dgs10": 2.8980952380952383,
       "forwardPe": 17.71,
       "forwardEp": 5.64652738565782,
-      "erp": 2.748432147562582
+      "erp": 2.748432147562582,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2022-06-01",
@@ -2450,7 +3367,10 @@
       "dgs10": 3.1433333333333344,
       "forwardPe": 16.49,
       "forwardEp": 6.064281382656156,
-      "erp": 2.9209480493228215
+      "erp": 2.9209480493228215,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2022-07-01",
@@ -2458,7 +3378,10 @@
       "dgs10": 2.896,
       "forwardPe": 17.62,
       "forwardEp": 5.675368898978434,
-      "erp": 2.7793688989784338
+      "erp": 2.7793688989784338,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2022-08-01",
@@ -2466,7 +3389,10 @@
       "dgs10": 2.8978260869565213,
       "forwardPe": 17.32,
       "forwardEp": 5.773672055427252,
-      "erp": 2.8758459684707303
+      "erp": 2.8758459684707303,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2022-09-01",
@@ -2474,7 +3400,10 @@
       "dgs10": 3.5190476190476194,
       "forwardPe": 15.28,
       "forwardEp": 6.544502617801047,
-      "erp": 3.025454998753428
+      "erp": 3.025454998753428,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2022-10-01",
@@ -2482,7 +3411,10 @@
       "dgs10": 3.9834999999999994,
       "forwardPe": 16.96,
       "forwardEp": 5.89622641509434,
-      "erp": 1.9127264150943404
+      "erp": 1.9127264150943404,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2022-11-01",
@@ -2490,7 +3422,10 @@
       "dgs10": 3.8910000000000005,
       "forwardPe": 17.61,
       "forwardEp": 5.6785917092561045,
-      "erp": 1.787591709256104
+      "erp": 1.787591709256104,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2022-12-01",
@@ -2498,7 +3433,10 @@
       "dgs10": 3.6161904761904755,
       "forwardPe": 16.78,
       "forwardEp": 5.959475566150179,
-      "erp": 2.343285089959703
+      "erp": 2.343285089959703,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2023-01-01",
@@ -2506,7 +3444,10 @@
       "dgs10": 3.5315000000000003,
       "forwardPe": 18.03,
       "forwardEp": 5.546311702717692,
-      "erp": 2.014811702717692
+      "erp": 2.014811702717692,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2023-02-01",
@@ -2514,7 +3455,10 @@
       "dgs10": 3.7468421052631586,
       "forwardPe": 17.69,
       "forwardEp": 5.6529112492933855,
-      "erp": 1.9060691440302269
+      "erp": 1.9060691440302269,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2023-03-01",
@@ -2522,7 +3466,10 @@
       "dgs10": 3.6630434782608687,
       "forwardPe": 18.22,
       "forwardEp": 5.488474204171241,
-      "erp": 1.8254307259103721
+      "erp": 1.8254307259103721,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2023-04-01",
@@ -2530,7 +3477,10 @@
       "dgs10": 3.46,
       "forwardPe": 18.41,
       "forwardEp": 5.431830526887561,
-      "erp": 1.9718305268875609
+      "erp": 1.9718305268875609,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2023-05-01",
@@ -2538,7 +3488,10 @@
       "dgs10": 3.5736363636363637,
       "forwardPe": 18.46,
       "forwardEp": 5.417118093174431,
-      "erp": 1.8434817295380674
+      "erp": 1.8434817295380674,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2023-06-01",
@@ -2546,7 +3499,10 @@
       "dgs10": 3.748095238095238,
       "forwardPe": 19.39,
       "forwardEp": 5.157297576070139,
-      "erp": 1.409202337974901
+      "erp": 1.409202337974901,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2023-07-01",
@@ -2554,7 +3510,10 @@
       "dgs10": 3.8994999999999997,
       "forwardPe": 19.88,
       "forwardEp": 5.030181086519115,
-      "erp": 1.1306810865191155
+      "erp": 1.1306810865191155,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2023-08-01",
@@ -2562,7 +3521,10 @@
       "dgs10": 4.167826086956523,
       "forwardPe": 18.73,
       "forwardEp": 5.339028296849973,
-      "erp": 1.1712022098934503
+      "erp": 1.1712022098934503,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2023-09-01",
@@ -2570,7 +3532,10 @@
       "dgs10": 4.3790000000000004,
       "forwardPe": 18.06,
       "forwardEp": 5.537098560354375,
-      "erp": 1.1580985603543743
+      "erp": 1.1580985603543743,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2023-10-01",
@@ -2578,7 +3543,10 @@
       "dgs10": 4.798095238095238,
       "forwardPe": 17.28,
       "forwardEp": 5.787037037037036,
-      "erp": 0.9889417989417986
+      "erp": 0.9889417989417986,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2023-11-01",
@@ -2586,7 +3554,10 @@
       "dgs10": 4.502857142857143,
       "forwardPe": 18.99,
       "forwardEp": 5.265929436545551,
-      "erp": 0.763072293688408
+      "erp": 0.763072293688408,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2023-12-01",
@@ -2594,7 +3565,10 @@
       "dgs10": 4.0200000000000005,
       "forwardPe": 19.73,
       "forwardEp": 5.06842372022301,
-      "erp": 1.0484237202230098
+      "erp": 1.0484237202230098,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2024-01-01",
@@ -2602,7 +3576,10 @@
       "dgs10": 4.058095238095238,
       "forwardPe": 20.23,
       "forwardEp": 4.9431537320810675,
-      "erp": 0.885058493985829
+      "erp": 0.885058493985829,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2024-02-01",
@@ -2610,7 +3587,10 @@
       "dgs10": 4.2075000000000005,
       "forwardPe": 20.72,
       "forwardEp": 4.826254826254827,
-      "erp": 0.6187548262548264
+      "erp": 0.6187548262548264,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2024-03-01",
@@ -2618,7 +3598,10 @@
       "dgs10": 4.208499999999999,
       "forwardPe": 21.12,
       "forwardEp": 4.734848484848484,
-      "erp": 0.5263484848484854
+      "erp": 0.5263484848484854,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2024-04-01",
@@ -2626,7 +3609,10 @@
       "dgs10": 4.53909090909091,
       "forwardPe": 20.28,
       "forwardEp": 4.930966469428007,
-      "erp": 0.39187556033709736
+      "erp": 0.39187556033709736,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2024-05-01",
@@ -2634,7 +3620,10 @@
       "dgs10": 4.482272727272727,
       "forwardPe": 20.67,
       "forwardEp": 4.837929366231252,
-      "erp": 0.35565663895852495
+      "erp": 0.35565663895852495,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2024-06-01",
@@ -2642,7 +3631,10 @@
       "dgs10": 4.305263157894737,
       "forwardPe": 21.15,
       "forwardEp": 4.728132387706856,
-      "erp": 0.42286922981211905
+      "erp": 0.42286922981211905,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2024-07-01",
@@ -2650,7 +3642,10 @@
       "dgs10": 4.248636363636365,
       "forwardPe": 20.96,
       "forwardEp": 4.770992366412213,
-      "erp": 0.5223560027758483
+      "erp": 0.5223560027758483,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2024-08-01",
@@ -2658,7 +3653,10 @@
       "dgs10": 3.8709090909090906,
       "forwardPe": 21.41,
       "forwardEp": 4.670714619336758,
-      "erp": 0.7998055284276675
+      "erp": 0.7998055284276675,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2024-09-01",
@@ -2666,7 +3664,10 @@
       "dgs10": 3.7235,
       "forwardPe": 21.64,
       "forwardEp": 4.621072088724584,
-      "erp": 0.8975720887245839
+      "erp": 0.8975720887245839,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2024-10-01",
@@ -2674,7 +3675,10 @@
       "dgs10": 4.095454545454545,
       "forwardPe": 21.8,
       "forwardEp": 4.587155963302752,
-      "erp": 0.49170141784820753
+      "erp": 0.49170141784820753,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2024-11-01",
@@ -2682,7 +3686,10 @@
       "dgs10": 4.35578947368421,
       "forwardPe": 22.37,
       "forwardEp": 4.470272686633884,
-      "erp": 0.11448321294967467
+      "erp": 0.11448321294967467,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2024-12-01",
@@ -2690,7 +3697,10 @@
       "dgs10": 4.3914285714285715,
       "forwardPe": 21.92,
       "forwardEp": 4.562043795620437,
-      "erp": 0.1706152241918657
+      "erp": 0.1706152241918657,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2025-01-01",
@@ -2698,7 +3708,10 @@
       "dgs10": 4.629047619047618,
       "forwardPe": 22.03,
       "forwardEp": 4.539264639128461,
-      "erp": -0.08978297991915785
+      "erp": -0.08978297991915785,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2025-02-01",
@@ -2706,7 +3719,10 @@
       "dgs10": 4.451052631578947,
       "forwardPe": 21.62,
       "forwardEp": 4.6253469010175765,
-      "erp": 0.17429426943862936
+      "erp": 0.17429426943862936,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2025-03-01",
@@ -2714,7 +3730,10 @@
       "dgs10": 4.2804761904761905,
       "forwardPe": 20.14,
       "forwardEp": 4.965243296921549,
-      "erp": 0.6847671064453582
+      "erp": 0.6847671064453582,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2025-04-01",
@@ -2722,7 +3741,10 @@
       "dgs10": 4.279047619047619,
       "forwardPe": 20.15,
       "forwardEp": 4.962779156327544,
-      "erp": 0.6837315372799253
+      "erp": 0.6837315372799253,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2025-05-01",
@@ -2730,7 +3752,10 @@
       "dgs10": 4.423809523809526,
       "forwardPe": 21.36,
       "forwardEp": 4.681647940074907,
-      "erp": 0.25783841626538084
+      "erp": 0.25783841626538084,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2025-06-01",
@@ -2738,7 +3763,10 @@
       "dgs10": 4.3835,
       "forwardPe": 22.03,
       "forwardEp": 4.539264639128461,
-      "erp": 0.15576463912846084
+      "erp": 0.15576463912846084,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2025-07-01",
@@ -2746,7 +3774,10 @@
       "dgs10": 4.3918181818181825,
       "forwardPe": 22.53,
       "forwardEp": 4.438526409232135,
-      "erp": 0.04670822741395231
+      "erp": 0.04670822741395231,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2025-08-01",
@@ -2754,7 +3785,10 @@
       "dgs10": 4.2647619047619045,
       "forwardPe": 22.29,
       "forwardEp": 4.486316733961418,
-      "erp": 0.22155482919951375
+      "erp": 0.22155482919951375,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2025-09-01",
@@ -2762,7 +3796,10 @@
       "dgs10": 4.1204761904761895,
       "forwardPe": 22.64,
       "forwardEp": 4.41696113074205,
-      "erp": 0.29648494026586025
+      "erp": 0.29648494026586025,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2025-10-01",
@@ -2770,7 +3807,10 @@
       "dgs10": 4.0618181818181816,
       "forwardPe": 22.88,
       "forwardEp": 4.370629370629371,
-      "erp": 0.3088111888111893
+      "erp": 0.3088111888111893,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2025-11-01",
@@ -2778,7 +3818,10 @@
       "dgs10": 4.0938888888888885,
       "forwardPe": 22.48,
       "forwardEp": 4.448398576512456,
-      "erp": 0.35450968762356716
+      "erp": 0.35450968762356716,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2025-12-01",
@@ -2786,7 +3829,10 @@
       "dgs10": 4.1431818181818185,
       "forwardPe": 22.34,
       "forwardEp": 4.476275738585497,
-      "erp": 0.33309392040367847
+      "erp": 0.33309392040367847,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2026-01-01",
@@ -2794,7 +3840,10 @@
       "dgs10": 4.2135,
       "forwardPe": 21.9,
       "forwardEp": 4.566210045662101,
-      "erp": 0.35271004566210085
+      "erp": 0.35271004566210085,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2026-02-01",
@@ -2802,7 +3851,10 @@
       "dgs10": 4.12578947368421,
       "forwardPe": 21.35,
       "forwardEp": 4.68384074941452,
-      "erp": 0.5580512757303095
+      "erp": 0.5580512757303095,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2026-03-01",
@@ -2810,7 +3862,10 @@
       "dgs10": 4.245909090909091,
       "forwardPe": 18.99,
       "forwardEp": 5.265929436545551,
-      "erp": 1.0200203456364596
+      "erp": 1.0200203456364596,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2026-04-01",
@@ -2818,7 +3873,10 @@
       "dgs10": 4.319090909090909,
       "forwardPe": 20.88,
       "forwardEp": 4.789272030651341,
-      "erp": 0.4701811215604321
+      "erp": 0.4701811215604321,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2026-05-01",
@@ -2826,7 +3884,10 @@
       "dgs10": 4.484,
       "forwardPe": 21.08,
       "forwardEp": 4.743833017077799,
-      "erp": 0.25983301707779916
+      "erp": 0.25983301707779916,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2026-06-01",
@@ -2834,7 +3895,10 @@
       "dgs10": 4.47047619047619,
       "forwardPe": 19.94,
       "forwardEp": 5.015045135406218,
-      "erp": 0.5445689449300284
+      "erp": 0.5445689449300284,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2026-07-01",
@@ -2842,7 +3906,10 @@
       "dgs10": 4.599545454545455,
       "forwardPe": 19.52,
       "forwardEp": 5.122950819672131,
-      "erp": 0.5234053651266768
+      "erp": 0.5234053651266768,
+      "forwardPeOwn": null,
+      "forwardEpOwn": null,
+      "erpOwn": null
     },
     {
       "date": "2026-08-01",
@@ -2850,7 +3917,10 @@
       "dgs10": 4.684285714285714,
       "forwardPe": 20.12,
       "forwardEp": 4.970178926441352,
-      "erp": 0.2858932121556377
+      "erp": 0.2858932121556377,
+      "forwardPeOwn": 19.32,
+      "forwardEpOwn": 5.175983436853002,
+      "erpOwn": 0.49169772256728805
     },
     {
       "date": "2026-09-01",
@@ -2858,15 +3928,43 @@
       "dgs10": 4.989047619047618,
       "forwardPe": null,
       "forwardEp": null,
-      "erp": null
+      "erp": null,
+      "forwardPeOwn": 18.92,
+      "forwardEpOwn": 5.285412262156448,
+      "erpOwn": 0.2963646431088298
     },
     {
       "date": "2026-10-01",
-      "dgs2": 4.78,
-      "dgs10": 5.185999999999998,
+      "dgs2": 4.743333333333333,
+      "dgs10": 5.13095238095238,
       "forwardPe": null,
       "forwardEp": null,
-      "erp": null
+      "erp": null,
+      "forwardPeOwn": 18.19,
+      "forwardEpOwn": 5.497526113249037,
+      "erpOwn": 0.3665737322966578
+    },
+    {
+      "date": "2026-11-01",
+      "dgs2": 4.678947368421052,
+      "dgs10": 4.966842105263158,
+      "forwardPe": null,
+      "forwardEp": null,
+      "erp": null,
+      "forwardPeOwn": 17.36,
+      "forwardEpOwn": 5.760368663594471,
+      "erpOwn": 0.7935265583313127
+    },
+    {
+      "date": "2026-12-01",
+      "dgs2": 4.853333333333333,
+      "dgs10": 5.069999999999999,
+      "forwardPe": null,
+      "forwardEp": null,
+      "erp": null,
+      "forwardPeOwn": 17.05,
+      "forwardEpOwn": 5.865102639296188,
+      "erpOwn": 0.7951026392961884
     }
   ],
   "latest": {
@@ -2875,12 +3973,31 @@
     "dgs10": 4.684285714285714,
     "forwardPe": 20.12,
     "forwardEp": 4.970178926441352,
-    "erp": 0.2858932121556377
+    "erp": 0.2858932121556377,
+    "forwardPeOwn": 19.32,
+    "forwardEpOwn": 5.175983436853002,
+    "erpOwn": 0.49169772256728805
+  },
+  "latestOwn": {
+    "date": "2026-12-01",
+    "dgs2": 4.853333333333333,
+    "dgs10": 5.069999999999999,
+    "forwardPe": null,
+    "forwardEp": null,
+    "erp": null,
+    "forwardPeOwn": 17.05,
+    "forwardEpOwn": 5.865102639296188,
+    "erpOwn": 0.7951026392961884
+  },
+  "trailingLatest": {
+    "date": "2026-12-05",
+    "value": 24.22
   },
   "sources": {
     "forwardPe": "historyofmarket.com/api/sp500/forward-pe.json (12-мес. консенсус, недельный ряд → месячный)",
+    "forwardPeOwn": "historyofmarket.com/api/sp500/forward-pe.json · forwardOwn (дневной 12M FY1/FY2 консенсус с 08.2026, без склейки с терминальным рядом)",
     "forwardPeNote": "Trailing PE is cap-weighted Σ(w·P)/Σ(w·trailingEps) computed from the 500 constituents daily, seeded with a long-run monthly series back to 1871. Forward PE is terminal data — 12-month blended-forward consensus estimates back to June 1990, published as one point per week (the last reading of each week). Alongside it we publish a second forward series computed daily from consensus estimates and published ETF holdings. The two are never blended: different estimate vintage, different weighting, different cadence. They agree to within 3%, and where they do not, the gap is the measurement and not an error to be smoothed away.",
-    "forwardPeUpdated": "2026-10-24",
+    "forwardPeUpdated": "2026-12-05",
     "dgs2": "FRED DGS2 / DGS10 (среднемесячные)",
     "dgs10": "FRED DGS2 / DGS10 (среднемесячные)"
   }
