@@ -1,6 +1,6 @@
 {
   "status": "OK",
-  "fetchedAt": "2026-12-07T04:07:33.301Z",
+  "fetchedAt": "2026-12-08T01:15:39.617Z",
   "seamDate": "2026-07-09",
   "formula": "prem = USDT/RUB_spot − USDRUBF_last (₽)",
   "btcDaily": {
@@ -4780,35 +4780,39 @@
       },
       {
         "date": "2026-12-07",
-        "value": 47230.52
+        "value": 47428.06
+      },
+      {
+        "date": "2026-12-08",
+        "value": 47003.97
       }
     ]
   },
   "live": {
     "usdt": {
-      "value": 87.465,
+      "value": 87.595,
       "source": "Rapira api.rapira.net/open/market/rates USDT/RUB mid",
-      "asOf": "2026-12-07T04:06:57.883Z"
+      "asOf": "2026-12-08T01:15:26.364Z"
     },
     "usdrubf": {
-      "value": 82.88,
-      "source": "MOEX ISS USDRUBF RFUD (LAST in session, else SETTLEPRICE)",
-      "asOf": "2026-12-06T18:59:59+03:00",
+      "value": 83.43,
+      "source": "Finam Trade API v1 USDRUBF@RTSX quotes/latest",
+      "asOf": "2026-12-07T20:49:58.053Z",
       "inSession": true
     },
     "cbr": {
-      "value": 83.3782,
+      "value": 83.2502,
       "source": "www.cbr.ru XML_daily R01235",
-      "asOf": "2026-12-05",
+      "asOf": "2026-12-08",
       "usedCache": false
     },
-    "prem": 4.585000000000008,
-    "premPct": 5.5320945945946045,
-    "premCbr": 4.086799999999997,
-    "dprem1d": 0.09499999999999886,
-    "dprem5d": 1.115000000000009,
-    "premZ60d": 0.9915839149562168,
-    "daysAbove4": 4
+    "prem": 4.164999999999992,
+    "premPct": 4.992209037516471,
+    "premCbr": 4.344799999999992,
+    "dprem1d": -0.3550000000000182,
+    "dprem5d": 0.49499999999999034,
+    "premZ60d": 0.42113226430810985,
+    "daysAbove4": 5
   },
   "exmoHistory": {
     "points": [
@@ -11769,7 +11773,12 @@
       },
       {
         "date": "2026-12-07",
-        "value": 87.465,
+        "value": 87.6,
+        "source": "rapira"
+      },
+      {
+        "date": "2026-12-08",
+        "value": 87.595,
         "source": "rapira"
       }
     ],
@@ -15232,6 +15241,10 @@
       {
         "date": "2026-12-06",
         "value": 82.88
+      },
+      {
+        "date": "2026-12-07",
+        "value": 83.43
       }
     ],
     "source": "Finam Trade API v1 USDRUBF@RTSX (TIME_FRAME_D close)"
@@ -23176,14 +23189,19 @@
     },
     {
       "date": "2026-12-07",
-      "usdt": 87.465,
+      "usdt": 87.6,
+      "usdrubf": 83.43,
+      "prem": 4.1699999999999875,
+      "sourceUsdt": "rapira"
+    },
+    {
+      "date": "2026-12-08",
+      "usdt": 87.595,
       "prem": null,
       "sourceUsdt": "rapira"
     }
   ],
-  "errors": [
-    "USDRUBF history: This operation was aborted"
-  ],
+  "errors": [],
   "notes": [
     "EXMO только до 2026-07-09 и только при объёме ≥ 50 000; после этой даты — Rapira (market/history + live rates).",
     "Единого публичного USDT/RUB с многолетней историей нет: EXMO был ликвидным до 2026-07-09; Rapira API даёт daily с 2020, но цены расходятся с EXMO (ср. |Δ| ~2 ₽, до ~10 ₽ в июле 2026) — это разные площадки, не один рынок.",
