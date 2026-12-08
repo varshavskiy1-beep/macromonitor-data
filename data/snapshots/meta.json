@@ -1,31 +1,22 @@
 {
-  "fetchedAt": "2026-12-07T03:59:05.807Z",
+  "fetchedAt": "2026-12-08T03:15:02.627Z",
   "asOf": {
-    "sofr": "2026-12-03",
-    "iorb": "2026-12-03",
-    "rrp": "2026-12-04",
-    "keyRate": "2026-12-04",
-    "gpr": "2026-12-01",
-    "officeSignals": "2026-11"
+    "sofr": "2026-12-04",
+    "iorb": "2026-12-04",
+    "rrp": "2026-12-07",
+    "keyRate": "2026-12-07",
+    "gpr": "2026-12-07",
+    "officeSignals": "2026-11",
+    "btcSupplyLoss": "2026-12-07"
   },
   "status": "ok",
   "errors": [
-    "IMOEX hist: fetch retry failed https://iss.moex.com/iss/history/engines/stock/markets/index/boards/SNDX/securities/IMOEX.json?iss.meta=off&from=1999-01-01&start=1600&limit=100 HTTP 0",
-    "RVI hist: fetch retry failed https://iss.moex.com/iss/history/engines/stock/markets/index/boards/RTSI/securities/RVI.json?iss.meta=off&from=2016-01-01&start=1100&limit=100 HTTP 0",
-    "ZCYC hist: This operation was aborted",
+    "CPI: cbr infl HTTP 503",
     "Rosstat: ind_baza: на странице нет ссылок ind_baza_BBBB_MM-YYYY.xlsx",
-    "Rosstat: пресс-релиз ИПП: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
-    "RGBI: fetch retry failed https://iss.moex.com/iss/history/engines/stock/markets/index/boards/SNDX/securities/RGBI.json?iss.meta=off&from=2016-01-01&start=1500&limit=100 HTTP 0",
-    "MOEXFN: fetch retry failed https://iss.moex.com/iss/history/engines/stock/markets/index/boards/SNDX/securities/MOEXFN.json?iss.meta=off&from=2016-01-01&start=1300&limit=100 HTTP 0",
-    "MOEXOG: fetch retry failed https://iss.moex.com/iss/history/engines/stock/markets/index/boards/SNDX/securities/MOEXOG.json?iss.meta=off&from=2016-01-01&start=1000&limit=100 HTTP 0",
-    "RUCBHYTR: fetch retry failed https://iss.moex.com/iss/history/engines/stock/markets/index/boards/RTSI/securities/RUCBHYTR.json?iss.meta=off&from=2016-01-01&start=200&limit=100 HTTP 0",
-    "RUCBTRBBBNS: fetch retry failed https://iss.moex.com/iss/history/engines/stock/markets/index/boards/RTSI/securities/RUCBTRBBBNS.json?iss.meta=off&from=2016-01-01&start=1500&limit=100 HTTP 0",
+    "Rosstat: пресс-релиз ИПП: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса",
     "consensus: SberCIB forecast: не разобрали таблицу месяц→ставка",
-    "regime-timer Russia: fetch retry failed https://iss.moex.com/iss/history/engines/stock/markets/shares/boards/TQBR/securities/ROSN.json?iss.meta=off&from=2010-01-01&start=500&limit=100 HTTP 0",
-    "USDRUBF history: This operation was aborted",
-    "rf-macro autostat: не найден свежайший id новости (https://m.autostat.ru/news/: curl: обрыв TLS-соединения (код 35); m.autostat.ru: сетевой таймаут или блокировка TLS; обрыв TLS-соединения (код 35); https://www.autostat.ru/news/: curl: обрыв TLS-соединения (код 35); www.autostat.ru: сетевой таймаут или блокировка TLS; обрыв TLS-соединения (код 35); https://m.autostat.ru/news/themes-6/: HTTP 403; https://www.autostat.ru/news/themes-6/: HTTP 403; https://m.autostat.ru/news/themes-7/: curl: обрыв TLS-соединения (код 35); m.autostat.ru: сетевой таймаут или блокировка TLS; обрыв TLS-соединения (код 35); https://www.autostat.ru/news/themes-7/: HTTP 403; https://m.autostat.ru/press-releases/: curl: обрыв TLS-соединения (код 35); m.autostat.ru: сетевой таймаут или блокировка TLS; обрыв TLS-соединения (код 35); https://www.autostat.ru/press-releases/: HTTP 403)",
-    "rf-trucks: скан autostat не удался: не найден свежайший id новости (https://m.autostat.ru/news/: curl: обрыв TLS-соединения (код 35); m.autostat.ru: сетевой таймаут или блокировка TLS; обрыв TLS-соединения (код 35); https://www.autostat.ru/news/: curl: обрыв TLS-соединения (код 35); www.autostat.ru: сетевой таймаут или блокировка TLS; обрыв TLS-соединения (код 35); https://m.autostat.ru/news/themes-6/: HTTP 403; https://www.autostat.ru/news/themes-6/: HTTP 403; https://m.autostat.ru/news/themes-7/: curl: обрыв TLS-соединения (код 35); m.autostat.ru: сетевой таймаут или блокировка TLS; обрыв TLS-соединения (код 35); https://www.autostat.ru/news/themes-7/: HTTP 403; https://m.autostat.ru/press-releases/: curl: обрыв TLS-соединения (код 35); m.autostat.ru: сетевой таймаут или блокировка TLS; обрыв TLS-соединения (код 35); https://www.autostat.ru/press-releases/: HTTP 403)",
-    "ru-eq-bonds MCFTR: fetch retry failed https://iss.moex.com/iss/history/engines/stock/markets/index/boards/RTSI/securities/MCFTR.json?iss.meta=off&from=2006-09-01&start=3700&limit=100 HTTP 0; нет рядов: mcftr"
+    "rf-macro autostat: не найден свежайший id новости (https://m.autostat.ru/news/: HTTP 403; https://www.autostat.ru/news/: HTTP 403; https://m.autostat.ru/news/themes-6/: HTTP 403; https://www.autostat.ru/news/themes-6/: HTTP 403; https://m.autostat.ru/news/themes-7/: HTTP 403; https://www.autostat.ru/news/themes-7/: HTTP 403; https://m.autostat.ru/press-releases/: HTTP 403; https://www.autostat.ru/press-releases/: HTTP 403)",
+    "rf-trucks: скан autostat не удался: не найден свежайший id новости (https://m.autostat.ru/news/: HTTP 403; https://www.autostat.ru/news/: HTTP 403; https://m.autostat.ru/news/themes-6/: HTTP 403; https://www.autostat.ru/news/themes-6/: HTTP 403; https://m.autostat.ru/news/themes-7/: HTTP 403; https://www.autostat.ru/news/themes-7/: HTTP 403; https://m.autostat.ru/press-releases/: HTTP 403; https://www.autostat.ru/press-releases/: HTTP 403)"
   ],
   "fredIdsFilled": [
     "IORB",

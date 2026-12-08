@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-07T04:44:27.110Z",
-  "asOf": "2026-12-07",
+  "fetchedAt": "2026-12-08T03:20:44.225Z",
+  "asOf": "2026-12-08",
   "source": {
     "name": "Board of Governors calendar.json",
     "url": "https://www.federalreserve.gov/json/calendar.json",
@@ -12,7 +12,7 @@
     "startDate": "2026-12-08",
     "title": "FOMC Meeting",
     "time": "2:00 p.m.",
-    "daysUntil": 2
+    "daysUntil": 1
   },
   "upcoming": [
     {
@@ -22,7 +22,7 @@
       "time": "2:00 p.m.",
       "type": "FOMC",
       "kind": "meeting",
-      "daysUntil": 2
+      "daysUntil": 1
     },
     {
       "date": "2026-12-09",
@@ -31,6 +31,15 @@
       "time": "2:30 p.m.",
       "type": "FOMC",
       "kind": "press",
+      "daysUntil": 1
+    },
+    {
+      "date": "2026-12-10",
+      "startDate": null,
+      "title": "Open Board Meeting",
+      "time": "10:00 a.m.",
+      "type": "Board",
+      "kind": "meeting",
       "daysUntil": 2
     },
     {
@@ -40,7 +49,7 @@
       "time": "2:00 p.m.",
       "type": "FOMC",
       "kind": "minutes",
-      "daysUntil": 23
+      "daysUntil": 22
     }
   ],
   "past": [
@@ -51,7 +60,7 @@
       "time": "2:00 p.m.",
       "type": "FOMC",
       "kind": "meeting",
-      "daysUntil": -131
+      "daysUntil": -132
     },
     {
       "date": "2026-07-29",
@@ -60,7 +69,7 @@
       "time": "2:30 p.m.",
       "type": "FOMC",
       "kind": "press",
-      "daysUntil": -131
+      "daysUntil": -132
     },
     {
       "date": "2026-08-19",
@@ -69,7 +78,7 @@
       "time": "2:00 p.m.",
       "type": "FOMC",
       "kind": "minutes",
-      "daysUntil": -110
+      "daysUntil": -111
     },
     {
       "date": "2026-09-02",
@@ -78,7 +87,7 @@
       "time": "2:00 p.m.",
       "type": "Beige",
       "kind": "beige",
-      "daysUntil": -96
+      "daysUntil": -97
     },
     {
       "date": "2026-09-16",
@@ -87,7 +96,7 @@
       "time": "2:00 p.m.",
       "type": "FOMC",
       "kind": "meeting",
-      "daysUntil": -82
+      "daysUntil": -83
     },
     {
       "date": "2026-09-16",
@@ -96,7 +105,7 @@
       "time": "2:30 p.m.",
       "type": "FOMC",
       "kind": "press",
-      "daysUntil": -82
+      "daysUntil": -83
     },
     {
       "date": "2026-10-07",
@@ -105,7 +114,7 @@
       "time": "2:00 p.m.",
       "type": "FOMC",
       "kind": "minutes",
-      "daysUntil": -61
+      "daysUntil": -62
     },
     {
       "date": "2026-10-14",
@@ -114,7 +123,7 @@
       "time": "2:00 p.m.",
       "type": "Beige",
       "kind": "beige",
-      "daysUntil": -54
+      "daysUntil": -55
     },
     {
       "date": "2026-10-28",
@@ -123,7 +132,7 @@
       "time": "2:00 p.m.",
       "type": "FOMC",
       "kind": "meeting",
-      "daysUntil": -40
+      "daysUntil": -41
     },
     {
       "date": "2026-10-28",
@@ -132,7 +141,7 @@
       "time": "2:30 p.m.",
       "type": "FOMC",
       "kind": "press",
-      "daysUntil": -40
+      "daysUntil": -41
     },
     {
       "date": "2026-11-18",
@@ -141,7 +150,7 @@
       "time": "2:00 p.m.",
       "type": "FOMC",
       "kind": "minutes",
-      "daysUntil": -19
+      "daysUntil": -20
     },
     {
       "date": "2026-11-25",
@@ -150,7 +159,7 @@
       "time": "2:00 p.m.",
       "type": "Beige",
       "kind": "beige",
-      "daysUntil": -12
+      "daysUntil": -13
     }
   ],
   "error": null,

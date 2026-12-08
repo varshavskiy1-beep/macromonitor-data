@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T03:59:05.807Z",
+  "fetchedAt": "2026-12-08T03:15:02.627Z",
   "status": "ok",
   "source": "Росстат enterprise_industrial + statistics/accounts (ssl.rosstat.gov.ru → rosstat.gov.ru)",
   "attempted": {
@@ -1145,10 +1145,10 @@
     "file": null,
     "month": null,
     "value": null,
-    "error": "ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса"
+    "error": "ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса"
   },
   "errors": [
     "ind_baza: на странице нет ссылок ind_baza_BBBB_MM-YYYY.xlsx",
-    "пресс-релиз ИПП: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса"
+    "пресс-релиз ИПП: ssl.rosstat.gov.ru: curl HTTP 404; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: таймаут запроса"
   ]
 }
