@@ -1,59 +1,59 @@
 {
   "status": "ok",
-  "fetchedAt": "2026-12-08T03:34:24.500Z",
+  "fetchedAt": "2026-12-09T01:11:17.113Z",
   "source": "live",
   "today": {
-    "asof": "2026-12-08",
+    "asof": "2026-12-09",
     "provisional": true,
     "provisional_note": "Хотя бы один ряд отстаёт от asof: слои 3–4 по последнему известному дню и завтра пересчитаются.",
     "data_freshness": [
       {
         "source": "DXY (Yahoo DX-Y.NYB)",
-        "last": "2026-12-08",
+        "last": "2026-12-09",
         "lag_business_days": 0,
         "ok": true
       },
       {
         "source": "металлы (CPER, COPX, DBB)",
         "last": "2026-12-07",
-        "lag_business_days": 1,
+        "lag_business_days": 2,
         "ok": true
       },
       {
         "source": "нефть (USO, BNO, XLE, OIH)",
         "last": "2026-12-07",
-        "lag_business_days": 1,
+        "lag_business_days": 2,
         "ok": true
       },
       {
         "source": "DGS2",
-        "last": "2026-12-04",
+        "last": "2026-12-07",
         "lag_business_days": 2,
         "ok": true
       },
       {
         "source": "DGS10",
-        "last": "2026-12-04",
+        "last": "2026-12-07",
         "lag_business_days": 2,
         "ok": true
       },
       {
         "source": "T10YIE",
-        "last": "2026-12-07",
+        "last": "2026-12-08",
         "lag_business_days": 1,
         "ok": true
       }
     ],
     "missing": null,
     "layer1_dollar_now": {
-      "dxy": 104.71,
-      "dxy_63d_pct": 6.02,
+      "dxy": 104.76,
+      "dxy_63d_pct": 6.07,
       "metals_63d_pct": -23.23,
       "direction": "дорожает",
       "metals_confirm": true
     },
     "layer2_level": {
-      "pct5y": 0.752,
+      "pct5y": 0.756,
       "label": "средний",
       "color": "#758d99"
     },
@@ -64,15 +64,15 @@
       "label": "к укреплению доллара"
     },
     "layer4_fed_pressure": {
-      "value": -0.48,
-      "breakeven10": 2.12,
+      "value": -0.4,
+      "breakeven10": 2.13,
       "label": "нейтрально"
     },
     "layer5_dollar_trend": {
       "state": "up",
       "since": "2026-03-30",
       "sma200": 100.4,
-      "dev200_pct": 4.29,
+      "dev200_pct": 4.34,
       "title": "Тренд доллара вверх",
       "text": "DXY закрылся выше SMA200 × 1,02. Внутри полосы ±2% состояние не меняется. Средняя длина — 178 дней (медиана), 1,2 смены в год.",
       "evidence": "При восходящем тренде сырьё и EM исторически слабее (DBC −19,9 / −3,6% годовых). Разница состояний по z < 1,5 — фон, не отдельный сигнал."
@@ -114,7 +114,7 @@
       "raw_phase_today": "Q4",
       "point": {
         "x": -1.23,
-        "y": -0.482
+        "y": -0.404
       },
       "trail": [
         {
@@ -213,9 +213,9 @@
           "y": -0.423
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "x": -1.23,
-          "y": -0.482
+          "y": -0.404
         }
       ]
     },
@@ -4577,7 +4577,7 @@
       "pct5y": 0.761,
       "sma200": 99.285,
       "dxy63": -4.641,
-      "metals63": -3.638,
+      "metals63": -3.637,
       "dollarPressure": -0.774,
       "fedPressure": 0.216,
       "fedFunds": 1.04,
@@ -7037,7 +7037,7 @@
       "pct5y": 0.376,
       "sma200": 92.564,
       "dxy63": -1.894,
-      "metals63": -7.006,
+      "metals63": -7.005,
       "dollarPressure": -0.525,
       "fedPressure": -0.172,
       "fedFunds": 1.69,
@@ -8717,7 +8717,7 @@
       "pct5y": 0.715,
       "sma200": 92.897,
       "dxy63": 1.773,
-      "metals63": -8.9,
+      "metals63": -8.899,
       "dollarPressure": 0.269,
       "fedPressure": -0.873,
       "fedFunds": 2.19,
@@ -12389,7 +12389,7 @@
       "pct5y": 0.678,
       "sma200": 97.697,
       "dxy63": -1.097,
-      "metals63": 10.778,
+      "metals63": 10.777,
       "dollarPressure": 0.791,
       "fedPressure": 0.008,
       "fedFunds": 1.55,
@@ -13049,7 +13049,7 @@
       "pct5y": 0.925,
       "sma200": 98.017,
       "dxy63": 3.438,
-      "metals63": -29.305,
+      "metals63": -29.304,
       "dollarPressure": 4.542,
       "fedPressure": -4.801,
       "fedFunds": 0.05,
@@ -14405,7 +14405,7 @@
       "pct5y": 0.115,
       "sma200": 97.288,
       "dxy63": -3.734,
-      "metals63": 22.757,
+      "metals63": 22.758,
       "dollarPressure": 0.11,
       "fedPressure": 1.258,
       "fedFunds": 0.09,
@@ -16925,7 +16925,7 @@
       "pct5y": 0.215,
       "sma200": 91.482,
       "dxy63": 1.036,
-      "metals63": -1.208,
+      "metals63": -1.207,
       "dollarPressure": -2.038,
       "fedPressure": 1.696,
       "fedFunds": 0.1,
@@ -18065,7 +18065,7 @@
       "pct5y": 0.568,
       "sma200": 92.388,
       "dxy63": 3.983,
-      "metals63": -1.281,
+      "metals63": -1.282,
       "dollarPressure": -0.351,
       "fedPressure": 1.076,
       "fedFunds": 0.08,
@@ -18689,7 +18689,7 @@
       "pct5y": 0.572,
       "sma200": 93.542,
       "dxy63": 0.946,
-      "metals63": 7.748,
+      "metals63": 7.747,
       "dollarPressure": -3.31,
       "fedPressure": 1.518,
       "fedFunds": 0.08,
@@ -20141,7 +20141,7 @@
       "pct5y": 0.985,
       "sma200": 99.602,
       "dxy63": 2.682,
-      "metals63": -15.263,
+      "metals63": -15.264,
       "dollarPressure": -2.81,
       "fedPressure": 1.191,
       "fedFunds": 2.33,
@@ -21653,7 +21653,7 @@
       "pct5y": 0.875,
       "sma200": 106.381,
       "dxy63": -6.719,
-      "metals63": 15.743,
+      "metals63": 15.744,
       "dollarPressure": -1.144,
       "fedPressure": 0.019,
       "fedFunds": 4.57,
@@ -23045,7 +23045,7 @@
       "pct5y": 0.75,
       "sma200": 104.306,
       "dxy63": -0.952,
-      "metals63": 2.399,
+      "metals63": 2.398,
       "dollarPressure": -1.463,
       "fedPressure": 1.238,
       "fedFunds": 5.12,
@@ -24461,7 +24461,7 @@
       "pct5y": 0.727,
       "sma200": 103.399,
       "dxy63": -3.913,
-      "metals63": 4.707,
+      "metals63": 4.706,
       "dollarPressure": 0.488,
       "fedPressure": -1.184,
       "fedFunds": 5.33,
@@ -25253,7 +25253,7 @@
       "pct5y": 0.906,
       "sma200": 103.895,
       "dxy63": 2.521,
-      "metals63": 22.644,
+      "metals63": 22.643,
       "dollarPressure": -0.417,
       "fedPressure": 0.265,
       "fedFunds": 5.33,
@@ -25277,7 +25277,7 @@
       "pct5y": 0.902,
       "sma200": 103.923,
       "dxy63": 2.661,
-      "metals63": 23.552,
+      "metals63": 23.551,
       "dollarPressure": -0.198,
       "fedPressure": 0.299,
       "fedFunds": 5.33,
@@ -33216,14 +33216,14 @@
       "phase": "Q4"
     },
     {
-      "date": "2026-12-08",
-      "dxy": 104.712,
-      "pct5y": 0.752,
+      "date": "2026-12-09",
+      "dxy": 104.765,
+      "pct5y": 0.756,
       "sma200": 100.403,
-      "dxy63": 6.016,
+      "dxy63": 6.07,
       "metals63": -23.232,
       "dollarPressure": -1.23,
-      "fedPressure": -0.482,
+      "fedPressure": -0.404,
       "fedFunds": 3.88,
       "phase": "Q4"
     }
@@ -33231,28 +33231,28 @@
   "errors": [],
   "seriesLast": {
     "dxy": {
-      "date": "2026-12-08",
-      "value": 104.71199798583984
+      "date": "2026-12-09",
+      "value": 104.76499938964844
     },
     "metals": {
       "date": "2026-12-07",
-      "value": 146.11628973707684
+      "value": 146.1162653776664
     },
     "oil": {
       "date": "2026-12-07",
-      "value": 104.89543001978952
+      "value": 104.89541386477886
     },
     "dgs2": {
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "value": 4.79
     },
     "dgs10": {
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "value": 5.01
     },
     "t10yie": {
-      "date": "2026-12-07",
-      "value": 2.12
+      "date": "2026-12-08",
+      "value": 2.13
     }
   }
 }

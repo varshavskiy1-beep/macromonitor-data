@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T03:15:13.181Z",
+  "fetchedAt": "2026-12-09T00:59:04.033Z",
   "asOf": "2026-12-01",
   "terminalAsOf": "2026-08-01",
   "seamDate": "2026-08-05",
@@ -3957,14 +3957,14 @@
     },
     {
       "date": "2026-12-01",
-      "dgs2": 4.8374999999999995,
-      "dgs10": 5.055,
+      "dgs2": 4.827999999999999,
+      "dgs10": 5.045999999999999,
       "forwardPe": null,
       "forwardEp": null,
       "erp": null,
       "forwardPeOwn": 16.75,
       "forwardEpOwn": 5.970149253731344,
-      "erpOwn": 0.9151492537313439
+      "erpOwn": 0.9241492537313443
     }
   ],
   "latest": {
@@ -3980,18 +3980,18 @@
   },
   "latestOwn": {
     "date": "2026-12-01",
-    "dgs2": 4.8374999999999995,
-    "dgs10": 5.055,
+    "dgs2": 4.827999999999999,
+    "dgs10": 5.045999999999999,
     "forwardPe": null,
     "forwardEp": null,
     "erp": null,
     "forwardPeOwn": 16.75,
     "forwardEpOwn": 5.970149253731344,
-    "erpOwn": 0.9151492537313439
+    "erpOwn": 0.9241492537313443
   },
   "trailingLatest": {
     "date": "2026-12-08",
-    "value": 24.14
+    "value": 24.89
   },
   "sources": {
     "forwardPe": "historyofmarket.com/api/sp500/forward-pe.json (12-мес. консенсус, недельный ряд → месячный)",
