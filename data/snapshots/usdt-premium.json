@@ -1,6 +1,6 @@
 {
   "status": "OK",
-  "fetchedAt": "2026-12-10T01:10:20.099Z",
+  "fetchedAt": "2026-12-10T02:24:18.464Z",
   "seamDate": "2026-07-09",
   "formula": "prem = USDT/RUB_spot − USDRUBF_last (₽)",
   "btcDaily": {
@@ -4792,7 +4792,7 @@
       },
       {
         "date": "2026-12-10",
-        "value": 49751.87
+        "value": 48984.06
       }
     ]
   },
@@ -4800,7 +4800,7 @@
     "usdt": {
       "value": 86.935,
       "source": "Rapira api.rapira.net/open/market/rates USDT/RUB mid",
-      "asOf": "2026-12-10T01:09:53.942Z"
+      "asOf": "2026-12-10T02:24:11.560Z"
     },
     "usdrubf": {
       "value": 82.29,
@@ -15135,6 +15135,10 @@
       {
         "date": "2026-12-08",
         "value": 83.8
+      },
+      {
+        "date": "2026-12-09",
+        "value": 82.8
       }
     ],
     "source": "MOEX ISS history USDRUBF RFUD SETTLEPRICE"
@@ -23072,9 +23076,7 @@
       "sourceUsdt": "rapira"
     }
   ],
-  "errors": [
-    "USDRUBF history: MOEX ISS failed /iss/history/engines/futures/markets/forts/boards/RFUD/securities/USDRUBF.json?iss.meta=off&from=2023-09-01&start=200&limit=100 (iss.moex.com:AbortError, iss.moex.com:AbortError, iss.moex.com:TypeError, iss.moex.com:TypeError)"
-  ],
+  "errors": [],
   "notes": [
     "EXMO только до 2026-07-09 и только при объёме ≥ 50 000; после этой даты — Rapira (market/history + live rates).",
     "Единого публичного USDT/RUB с многолетней историей нет: EXMO был ликвидным до 2026-07-09; Rapira API даёт daily с 2020, но цены расходятся с EXMO (ср. |Δ| ~2 ₽, до ~10 ₽ в июле 2026) — это разные площадки, не один рынок.",
