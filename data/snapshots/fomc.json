@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-09T01:07:37.971Z",
-  "asOf": "2026-12-09",
+  "fetchedAt": "2026-12-10T01:25:00.501Z",
+  "asOf": "2026-12-10",
   "source": {
     "name": "Board of Governors calendar.json",
     "url": "https://www.federalreserve.gov/json/calendar.json",
@@ -8,31 +8,13 @@
     "note": "Календарь Board of Governors, json/calendar.json — первоисточник, не Investing.com."
   },
   "nextMeeting": {
-    "date": "2026-12-09",
-    "startDate": "2026-12-08",
-    "title": "FOMC Meeting",
-    "time": "2:00 p.m.",
+    "date": "2026-12-10",
+    "startDate": null,
+    "title": "Open Board Meeting",
+    "time": "10:00 a.m.",
     "daysUntil": 0
   },
   "upcoming": [
-    {
-      "date": "2026-12-09",
-      "startDate": "2026-12-08",
-      "title": "FOMC Meeting",
-      "time": "2:00 p.m.",
-      "type": "FOMC",
-      "kind": "meeting",
-      "daysUntil": 0
-    },
-    {
-      "date": "2026-12-09",
-      "startDate": null,
-      "title": "FOMC Press Conference",
-      "time": "2:30 p.m.",
-      "type": "FOMC",
-      "kind": "press",
-      "daysUntil": 0
-    },
     {
       "date": "2026-12-10",
       "startDate": null,
@@ -40,7 +22,7 @@
       "time": "10:00 a.m.",
       "type": "Board",
       "kind": "meeting",
-      "daysUntil": 1
+      "daysUntil": 0
     },
     {
       "date": "2026-12-30",
@@ -49,28 +31,10 @@
       "time": "2:00 p.m.",
       "type": "FOMC",
       "kind": "minutes",
-      "daysUntil": 21
+      "daysUntil": 20
     }
   ],
   "past": [
-    {
-      "date": "2026-07-29",
-      "startDate": "2026-07-28",
-      "title": "FOMC Meeting",
-      "time": "2:00 p.m.",
-      "type": "FOMC",
-      "kind": "meeting",
-      "daysUntil": -133
-    },
-    {
-      "date": "2026-07-29",
-      "startDate": null,
-      "title": "FOMC Press Conference",
-      "time": "2:30 p.m.",
-      "type": "FOMC",
-      "kind": "press",
-      "daysUntil": -133
-    },
     {
       "date": "2026-08-19",
       "startDate": "2026-07-28",
@@ -78,7 +42,7 @@
       "time": "2:00 p.m.",
       "type": "FOMC",
       "kind": "minutes",
-      "daysUntil": -112
+      "daysUntil": -113
     },
     {
       "date": "2026-09-02",
@@ -87,7 +51,7 @@
       "time": "2:00 p.m.",
       "type": "Beige",
       "kind": "beige",
-      "daysUntil": -98
+      "daysUntil": -99
     },
     {
       "date": "2026-09-16",
@@ -96,7 +60,7 @@
       "time": "2:00 p.m.",
       "type": "FOMC",
       "kind": "meeting",
-      "daysUntil": -84
+      "daysUntil": -85
     },
     {
       "date": "2026-09-16",
@@ -105,7 +69,7 @@
       "time": "2:30 p.m.",
       "type": "FOMC",
       "kind": "press",
-      "daysUntil": -84
+      "daysUntil": -85
     },
     {
       "date": "2026-10-07",
@@ -114,7 +78,7 @@
       "time": "2:00 p.m.",
       "type": "FOMC",
       "kind": "minutes",
-      "daysUntil": -63
+      "daysUntil": -64
     },
     {
       "date": "2026-10-14",
@@ -123,7 +87,7 @@
       "time": "2:00 p.m.",
       "type": "Beige",
       "kind": "beige",
-      "daysUntil": -56
+      "daysUntil": -57
     },
     {
       "date": "2026-10-28",
@@ -132,7 +96,7 @@
       "time": "2:00 p.m.",
       "type": "FOMC",
       "kind": "meeting",
-      "daysUntil": -42
+      "daysUntil": -43
     },
     {
       "date": "2026-10-28",
@@ -141,7 +105,7 @@
       "time": "2:30 p.m.",
       "type": "FOMC",
       "kind": "press",
-      "daysUntil": -42
+      "daysUntil": -43
     },
     {
       "date": "2026-11-18",
@@ -150,7 +114,7 @@
       "time": "2:00 p.m.",
       "type": "FOMC",
       "kind": "minutes",
-      "daysUntil": -21
+      "daysUntil": -22
     },
     {
       "date": "2026-11-25",
@@ -159,7 +123,25 @@
       "time": "2:00 p.m.",
       "type": "Beige",
       "kind": "beige",
-      "daysUntil": -14
+      "daysUntil": -15
+    },
+    {
+      "date": "2026-12-09",
+      "startDate": "2026-12-08",
+      "title": "FOMC Meeting",
+      "time": "2:00 p.m.",
+      "type": "FOMC",
+      "kind": "meeting",
+      "daysUntil": -1
+    },
+    {
+      "date": "2026-12-09",
+      "startDate": null,
+      "title": "FOMC Press Conference",
+      "time": "2:30 p.m.",
+      "type": "FOMC",
+      "kind": "press",
+      "daysUntil": -1
     }
   ],
   "error": null,

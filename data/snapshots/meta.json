@@ -1,22 +1,32 @@
 {
-  "fetchedAt": "2026-12-09T00:58:45.216Z",
+  "fetchedAt": "2026-12-10T01:08:17.159Z",
   "asOf": {
-    "sofr": "2026-12-07",
-    "iorb": "2026-12-07",
-    "rrp": "2026-12-08",
-    "keyRate": "2026-12-08",
+    "sofr": "2026-12-08",
+    "iorb": "2026-12-08",
+    "rrp": "2026-12-09",
+    "keyRate": "2026-12-09",
     "gpr": "2026-12-07",
     "officeSignals": "2026-11",
-    "btcSupplyLoss": "2026-12-08"
+    "btcSupplyLoss": "2026-12-09"
   },
   "status": "ok",
   "errors": [
+    "depo: fetch failed",
+    "M2 dataservice: fetch failed",
+    "MCFTR hist: MOEX ISS failed /iss/history/engines/stock/markets/index/boards/RTSI/securities/MCFTR.json?iss.meta=off&history.columns=TRADEDATE%2CCLOSE%2CLEGALCLOSEPRICE%2CCURRENTVALUE&from=2006-09-01&start=2300&limit=100 (iss.moex.com:AbortError, iss.moex.com:AbortError, iss.moex.com:TypeError, iss.moex.com:TypeError)",
+    "transfer HH: fetch failed",
+    "WB NY.GDP.MKTP.CD: This operation was aborted",
+    "WB NV.IND.TOTL.KD.ZG: This operation was aborted",
+    "WB NV.IND.MANF.KD.ZG: This operation was aborted",
     "Rosstat: ind_baza: на странице нет ссылок ind_baza_BBBB_MM-YYYY.xlsx",
-    "Rosstat: пресс-релиз ИПП: ssl.rosstat.gov.ru: curl HTTP 500; ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404",
+    "Rosstat: пресс-релиз ИПП: ssl.rosstat.gov.ru: пустой ответ сервера (код 52); ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404",
+    "MOEXFN: MOEX ISS failed /iss/history/engines/stock/markets/index/boards/SNDX/securities/MOEXFN.json?iss.meta=off&history.columns=TRADEDATE%2CCLOSE%2CLEGALCLOSEPRICE%2CCURRENTVALUE&from=2026-10-27&start=0&limit=100 (iss.moex.com:AbortError, iss.moex.com:AbortError, iss.moex.com:TypeError, iss.moex.com:TypeError)",
     "consensus: SberCIB forecast: не разобрали таблицу месяц→ставка",
+    "USDRUBF history: MOEX ISS failed /iss/history/engines/futures/markets/forts/boards/RFUD/securities/USDRUBF.json?iss.meta=off&from=2023-09-01&start=200&limit=100 (iss.moex.com:AbortError, iss.moex.com:AbortError, iss.moex.com:TypeError, iss.moex.com:TypeError)",
     "rf-macro rzhd: https://www.rzd.ru/ru/9402: curl: таймаут соединения (код 28); www.rzd.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://company.rzd.ru/ru/9397: curl: таймаут соединения (код 28); company.rzd.ru: сетевой таймаут или блокировка TLS; https://portnews.ru/search/?action=content&text=%D0%9F%D0%BE%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B0%2…",
-    "rf-macro autostat: не найден свежайший id новости (https://m.autostat.ru/news/: HTTP 403; https://www.autostat.ru/news/: HTTP 403; https://m.autostat.ru/news/themes-6/: HTTP 403; https://www.autostat.ru/news/themes-6/: curl: таймаут соединения (код 28); www.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://m.autostat.ru/news/themes-7/: curl: таймаут соединения (код 28); m.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://www.autostat.ru/news/themes-7/: HTTP 403; https://m.autostat.ru/press-releases/: HTTP 403; https://www.autostat.ru/press-releases/: HTTP 403)",
-    "rf-trucks: скан autostat не удался: не найден свежайший id новости (https://m.autostat.ru/news/: HTTP 403; https://www.autostat.ru/news/: HTTP 403; https://m.autostat.ru/news/themes-6/: HTTP 403; https://www.autostat.ru/news/themes-6/: curl: таймаут соединения (код 28); www.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://m.autostat.ru/news/themes-7/: curl: таймаут соединения (код 28); m.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://www.autostat.ru/news/themes-7/: HTTP 403; https://m.autostat.ru/press-releases/: HTTP 403; https://www.autostat.ru/press-releases/: HTTP 403)"
+    "rf-macro autostat: не найден свежайший id новости (https://m.autostat.ru/news/: curl: таймаут соединения (код 28); m.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://www.autostat.ru/news/: curl: таймаут соединения (код 28); www.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://m.autostat.ru/news/themes-6/: curl: таймаут соединения (код 28); m.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://www.autostat.ru/news/themes-6/: curl: таймаут соединения (код 28); www.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://m.autostat.ru/news/themes-7/: curl: таймаут соединения (код 28); m.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://www.autostat.ru/news/themes-7/: curl: таймаут соединения (код 28); www.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://m.autostat.ru/press-releases/: curl: таймаут соединения (код 28); m.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://www.autostat.ru/press-releases/: curl: таймаут соединения (код 28); www.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28))",
+    "rf-trucks: скан autostat не удался: не найден свежайший id новости (https://m.autostat.ru/news/: curl: таймаут соединения (код 28); m.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://www.autostat.ru/news/: curl: таймаут соединения (код 28); www.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://m.autostat.ru/news/themes-6/: curl: таймаут соединения (код 28); m.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://www.autostat.ru/news/themes-6/: curl: таймаут соединения (код 28); www.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://m.autostat.ru/news/themes-7/: curl: таймаут соединения (код 28); m.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://www.autostat.ru/news/themes-7/: curl: таймаут соединения (код 28); www.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://m.autostat.ru/press-releases/: curl: таймаут соединения (код 28); m.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://www.autostat.ru/press-releases/: curl: таймаут соединения (код 28); www.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28))",
+    "ru-eq-bonds MCFTR: MOEX ISS failed /iss/history/engines/stock/markets/index/boards/RTSI/securities/MCFTR.json?iss.meta=off&history.columns=TRADEDATE%2CCLOSE%2CLEGALCLOSEPRICE%2CCURRENTVALUE&from=2006-09-01&start=400&limit=100&till=2012-12-31 (iss.moex.com:AbortError, iss.moex.com:AbortError, iss.moex.com:TypeError, iss.moex.com:TypeError); RUCBITRBBB3+: MOEX ISS failed /iss/history/engines/stock/markets/index/boards/RTSI/securities/RUCBITRBBB3%2B.json?iss.meta=off&history.columns=TRADEDATE%2CYIELD&from=2016-09-01&start=1200&limit=100&till=2023-05-31 (iss.moex.com:AbortError, iss.moex.com:AbortError, iss.moex.com:TypeError, iss.moex.com:TypeError); RUGBITR5+: MOEX ISS failed /iss/history/engines/stock/markets/index/boards/RTSI/securities/RUGBITR5%2B.json?iss.meta=off&history.columns=TRADEDATE%2CYIELD&from=2016-09-01&start=900&limit=100 (iss.moex.com:AbortError, iss.moex.com:AbortError, iss.moex.com:TypeError, iss.moex.com:TypeError); нет рядов: mcftr, corpLegacy, gov"
   ],
   "fredIdsFilled": [
     "IORB",

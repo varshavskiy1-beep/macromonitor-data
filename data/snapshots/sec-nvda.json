@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "asOf": "2026-07-26",
+  "asOf": "2026-10-25",
   "source": "SEC XBRL company facts (data.sec.gov), CIK 0001045810, формы 10-Q/10-K, units USD",
   "ticker": "NVDA",
   "cik": "0001045810",
@@ -299,9 +299,13 @@
       {
         "date": "2026-07-26",
         "value": 96221000000
+      },
+      {
+        "date": "2026-10-25",
+        "value": 115844000000
       }
     ],
-    "lastFiled": "2026-08-26",
+    "lastFiled": "2026-12-09",
     "error": null
   },
   "grossProfit": {
@@ -602,9 +606,13 @@
       {
         "date": "2026-07-26",
         "value": 72142000000
+      },
+      {
+        "date": "2026-10-25",
+        "value": 86676000000
       }
     ],
-    "lastFiled": "2026-08-26",
+    "lastFiled": "2026-12-09",
     "error": null
   },
   "error": null

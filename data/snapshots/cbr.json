@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "fetchedAt": "2026-12-09T00:58:45.216Z",
+  "fetchedAt": "2026-12-10T01:08:17.159Z",
   "keyRate": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "value": 14
   },
   "keyRateError": null,
@@ -488,13 +488,13 @@
       "value": 14
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "value": 14
     }
   ],
   "usdRub": {
-    "value": 83.7995,
-    "date": "2026-12-09",
+    "value": 82.7961,
+    "date": "2026-12-10",
     "source": "www.cbr.ru XML_daily R01235",
     "usedCache": false,
     "error": null
@@ -981,8 +981,8 @@
       "value": 82.2732
     },
     {
-      "date": "2026-12-09",
-      "value": 83.7995
+      "date": "2026-12-10",
+      "value": 82.7961
     }
   ],
   "cnyHistory": [
@@ -1467,8 +1467,8 @@
       "value": 12.327
     },
     {
-      "date": "2026-12-09",
-      "value": 12.4939
+      "date": "2026-12-10",
+      "value": 12.3507
     }
   ],
   "cpi": {
@@ -6809,7 +6809,7 @@
       "value": 11.82
     }
   ],
-  "depoError": null,
+  "depoError": "fetch failed",
   "transferHistory": [
     {
       "date": "2017-02-01",
@@ -7768,8 +7768,8 @@
         "value": 14.15
       },
       {
-        "date": "2026-12-07",
-        "value": 13.81
+        "date": "2026-12-08",
+        "value": 13.72
       }
     ]
   },
@@ -8255,8 +8255,8 @@
       "value": 14.15
     },
     {
-      "date": "2026-12-07",
-      "value": 13.81
+      "date": "2026-12-08",
+      "value": 13.72
     }
   ],
   "ruoniaError": null,
@@ -8591,7 +8591,7 @@
     "source": "sbercib.ru/publication/prognoz-klyuchevoi-stavki-na-2026-god",
     "fetchedAt": "2026-10-26T02:55:39.298Z",
     "error": "SberCIB forecast: не разобрали таблицу месяц→ставка",
-    "lastAttempt": "2026-12-09T00:58:44.928Z"
+    "lastAttempt": "2026-12-10T01:08:16.893Z"
   },
   "depositMax": {
     "source": "https://cbr.ru/vfs/statistics/bank_sector/ibudv/szmdv_202610.xls",
@@ -8604,8 +8604,6 @@
     "m2": "https://cbr.ru/vfs/statistics/credit_statistics/monetary_agg.xlsx",
     "m0": "https://cbr.ru/vfs/statistics/credit_statistics/monetary_agg.xlsx",
     "usd": "www.cbr.ru XML_dynamic R01235",
-    "cny": "www.cbr.ru XML_dynamic R01375",
-    "deposit": "https://www.cbr.ru/dataservice/data?y1=2016&y2=2026&publicationId=18&datasetId=37&measureId=2",
-    "transfer": "https://www.cbr.ru/dataservice/data?y1=2016&y2=2026&publicationId=5&datasetId=6&measureId=-1 · переводные депозиты ДХ element_id=16, YoY"
+    "cny": "www.cbr.ru XML_dynamic R01375"
   }
 }

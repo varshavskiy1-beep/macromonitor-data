@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-09T01:11:52.759Z",
+  "fetchedAt": "2026-12-10T01:30:06.355Z",
   "status": "ok",
   "asOf": "2026-12-08",
   "transitionDate": "2023-06-01",
-  "usedCache": false,
+  "usedCache": true,
   "points": [
     {
       "date": "2016-09-30",
@@ -1888,7 +1888,9 @@
     "corpModern": "MOEX ISS history RUCBTR3A5YNS RTSI YIELD limit=100",
     "gov": "MOEX ISS history RUGBITR5+ RTSI YIELD limit=100"
   },
-  "errors": [],
+  "errors": [
+    "MCFTR: MOEX ISS failed /iss/history/engines/stock/markets/index/boards/RTSI/securities/MCFTR.json?iss.meta=off&history.columns=TRADEDATE%2CCLOSE%2CLEGALCLOSEPRICE%2CCURRENTVALUE&from=2006-09-01&start=400&limit=100&till=2012-12-31 (iss.moex.com:AbortError, iss.moex.com:AbortError, iss.moex.com:TypeError, iss.moex.com:TypeError); RUCBITRBBB3+: MOEX ISS failed /iss/history/engines/stock/markets/index/boards/RTSI/securities/RUCBITRBBB3%2B.json?iss.meta=off&history.columns=TRADEDATE%2CYIELD&from=2016-09-01&start=1200&limit=100&till=2023-05-31 (iss.moex.com:AbortError, iss.moex.com:AbortError, iss.moex.com:TypeError, iss.moex.com:TypeError); RUGBITR5+: MOEX ISS failed /iss/history/engines/stock/markets/index/boards/RTSI/securities/RUGBITR5%2B.json?iss.meta=off&history.columns=TRADEDATE%2CYIELD&from=2016-09-01&start=900&limit=100 (iss.moex.com:AbortError, iss.moex.com:AbortError, iss.moex.com:TypeError, iss.moex.com:TypeError); нет рядов: mcftr, corpLegacy, gov"
+  ],
   "qa": {
     "date": "2026-09-29",
     "found": false
