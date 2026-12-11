@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-10T01:30:06.355Z",
+  "fetchedAt": "2026-12-11T01:23:19.163Z",
   "status": "ok",
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-10",
   "transitionDate": "2023-06-01",
-  "usedCache": true,
+  "usedCache": false,
   "points": [
     {
       "date": "2016-09-30",
@@ -1851,46 +1851,44 @@
       "corp_modern": 16.04
     },
     {
-      "date": "2026-12-08",
-      "mcftr": 6463.1,
-      "equity_1y": -9.574110865489537,
-      "equity_5y": -2.0218238364628105,
-      "equity_10y": 7.647997446844257,
-      "base_1y_date": "2025-12-08",
-      "base_5y_date": "2021-12-08",
-      "base_10y_date": "2016-12-08",
-      "corp_yield": 15.93,
-      "gov_yield": 17.15,
+      "date": "2026-12-10",
+      "mcftr": 6576.17,
+      "equity_1y": -8.516025279863337,
+      "equity_5y": -1.6115085398816897,
+      "equity_10y": 7.827469598789905,
+      "base_1y_date": "2025-12-10",
+      "base_5y_date": "2021-12-10",
+      "base_10y_date": "2016-12-09",
+      "corp_yield": 16.03,
+      "gov_yield": 17.11,
       "corp_source": "RUCBTR3A5YNS",
       "corp_legacy": null,
-      "corp_modern": 15.93
+      "corp_modern": 16.03
     }
   ],
   "latest": {
-    "date": "2026-12-08",
-    "mcftr": 6463.1,
-    "equity_1y": -9.574110865489537,
-    "equity_5y": -2.0218238364628105,
-    "equity_10y": 7.647997446844257,
-    "base_1y_date": "2025-12-08",
-    "base_5y_date": "2021-12-08",
-    "base_10y_date": "2016-12-08",
-    "corp_yield": 15.93,
-    "gov_yield": 17.15,
+    "date": "2026-12-10",
+    "mcftr": 6576.17,
+    "equity_1y": -8.516025279863337,
+    "equity_5y": -1.6115085398816897,
+    "equity_10y": 7.827469598789905,
+    "base_1y_date": "2025-12-10",
+    "base_5y_date": "2021-12-10",
+    "base_10y_date": "2016-12-09",
+    "corp_yield": 16.03,
+    "gov_yield": 17.11,
     "corp_source": "RUCBTR3A5YNS",
     "corp_legacy": null,
-    "corp_modern": 15.93
+    "corp_modern": 16.03
   },
-  "summary": "На 2026-12-08 годовая полная доходность акций РФ с реинвестированием дивидендов (-9,57%; на 5-летнем окне -2,02% годовых) уступает доходности к погашению длинных ОФЗ (17,15% (выше средней за 12 мес — 15,65%)) и корпоративных облигаций (15,93%). Для инвестора это объясняет переток капитала в фиксированный доход: пока облигации фиксируют высокую двузначную ставку без риска просадки акций, фондовому рынку сложнее конкурировать за свежие деньги до разворота ставок вниз.",
+  "summary": "На 2026-12-10 годовая полная доходность акций РФ с реинвестированием дивидендов (-8,52%; на 5-летнем окне -1,61% годовых) уступает доходности к погашению длинных ОФЗ (17,11% (выше средней за 12 мес — 15,64%)) и корпоративных облигаций (16,03%). Для инвестора это объясняет переток капитала в фиксированный доход: пока облигации фиксируют высокую двузначную ставку без риска просадки акций, фондовому рынку сложнее конкурировать за свежие деньги до разворота ставок вниз.",
   "sources": {
     "mcftr": "MOEX ISS history MCFTR RTSI limit=100",
     "corpLegacy": "MOEX ISS history RUCBITRBBB3+ RTSI YIELD limit=100",
     "corpModern": "MOEX ISS history RUCBTR3A5YNS RTSI YIELD limit=100",
     "gov": "MOEX ISS history RUGBITR5+ RTSI YIELD limit=100"
   },
-  "errors": [
-    "MCFTR: MOEX ISS failed /iss/history/engines/stock/markets/index/boards/RTSI/securities/MCFTR.json?iss.meta=off&history.columns=TRADEDATE%2CCLOSE%2CLEGALCLOSEPRICE%2CCURRENTVALUE&from=2006-09-01&start=400&limit=100&till=2012-12-31 (iss.moex.com:AbortError, iss.moex.com:AbortError, iss.moex.com:TypeError, iss.moex.com:TypeError); RUCBITRBBB3+: MOEX ISS failed /iss/history/engines/stock/markets/index/boards/RTSI/securities/RUCBITRBBB3%2B.json?iss.meta=off&history.columns=TRADEDATE%2CYIELD&from=2016-09-01&start=1200&limit=100&till=2023-05-31 (iss.moex.com:AbortError, iss.moex.com:AbortError, iss.moex.com:TypeError, iss.moex.com:TypeError); RUGBITR5+: MOEX ISS failed /iss/history/engines/stock/markets/index/boards/RTSI/securities/RUGBITR5%2B.json?iss.meta=off&history.columns=TRADEDATE%2CYIELD&from=2016-09-01&start=900&limit=100 (iss.moex.com:AbortError, iss.moex.com:AbortError, iss.moex.com:TypeError, iss.moex.com:TypeError); нет рядов: mcftr, corpLegacy, gov"
-  ],
+  "errors": [],
   "qa": {
     "date": "2026-09-29",
     "found": false

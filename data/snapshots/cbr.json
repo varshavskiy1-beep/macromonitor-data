@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "fetchedAt": "2026-12-10T01:08:17.159Z",
+  "fetchedAt": "2026-12-11T01:07:04.311Z",
   "keyRate": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "value": 14
   },
   "keyRateError": null,
@@ -488,13 +488,13 @@
       "value": 14
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "value": 14
     }
   ],
   "usdRub": {
-    "value": 82.7961,
-    "date": "2026-12-10",
+    "value": 82.7717,
+    "date": "2026-12-11",
     "source": "www.cbr.ru XML_daily R01235",
     "usedCache": false,
     "error": null
@@ -981,8 +981,8 @@
       "value": 82.2732
     },
     {
-      "date": "2026-12-10",
-      "value": 82.7961
+      "date": "2026-12-11",
+      "value": 82.7717
     }
   ],
   "cnyHistory": [
@@ -1467,8 +1467,8 @@
       "value": 12.327
     },
     {
-      "date": "2026-12-10",
-      "value": 12.3507
+      "date": "2026-12-11",
+      "value": 12.3324
     }
   ],
   "cpi": {
@@ -7768,8 +7768,8 @@
         "value": 14.15
       },
       {
-        "date": "2026-12-08",
-        "value": 13.72
+        "date": "2026-12-09",
+        "value": 13.95
       }
     ]
   },
@@ -8255,8 +8255,8 @@
       "value": 14.15
     },
     {
-      "date": "2026-12-08",
-      "value": 13.72
+      "date": "2026-12-09",
+      "value": 13.95
     }
   ],
   "ruoniaError": null,
@@ -8591,7 +8591,7 @@
     "source": "sbercib.ru/publication/prognoz-klyuchevoi-stavki-na-2026-god",
     "fetchedAt": "2026-10-26T02:55:39.298Z",
     "error": "SberCIB forecast: не разобрали таблицу месяц→ставка",
-    "lastAttempt": "2026-12-10T01:08:16.893Z"
+    "lastAttempt": "2026-12-11T01:07:04.012Z"
   },
   "depositMax": {
     "source": "https://cbr.ru/vfs/statistics/bank_sector/ibudv/szmdv_202610.xls",
