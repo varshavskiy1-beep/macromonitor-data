@@ -1,13 +1,11 @@
 {
-  "fetchedAt": "2026-12-11T01:07:04.311Z",
+  "fetchedAt": "2026-12-11T02:10:53.358Z",
   "asOf": {
     "sofr": "2026-12-09",
-    "iorb": "2026-12-09",
+    "iorb": "2026-11-30",
     "rrp": "2026-12-10",
     "keyRate": "2026-12-10",
-    "gpr": "2026-12-07",
-    "officeSignals": "2026-11",
-    "btcSupplyLoss": "2026-12-10"
+    "gpr": "2026-12-07"
   },
   "status": "ok",
   "errors": [
@@ -20,7 +18,9 @@
     "Rosstat: пресс-релиз ИПП: ssl.rosstat.gov.ru: пустой ответ сервера (код 52); ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404",
     "consensus: SberCIB forecast: не разобрали таблицу месяц→ставка",
     "rf-macro autostat: не найден свежайший id новости (https://m.autostat.ru/news/: HTTP 403; https://www.autostat.ru/news/: HTTP 403; https://m.autostat.ru/news/themes-6/: HTTP 403; https://www.autostat.ru/news/themes-6/: HTTP 403; https://m.autostat.ru/news/themes-7/: HTTP 403; https://www.autostat.ru/news/themes-7/: HTTP 403; https://m.autostat.ru/press-releases/: HTTP 403; https://www.autostat.ru/press-releases/: HTTP 403)",
-    "rf-trucks: скан autostat не удался: не найден свежайший id новости (https://m.autostat.ru/news/: HTTP 403; https://www.autostat.ru/news/: HTTP 403; https://m.autostat.ru/news/themes-6/: HTTP 403; https://www.autostat.ru/news/themes-6/: HTTP 403; https://m.autostat.ru/news/themes-7/: HTTP 403; https://www.autostat.ru/news/themes-7/: HTTP 403; https://m.autostat.ru/press-releases/: HTTP 403; https://www.autostat.ru/press-releases/: HTTP 403)"
+    "rf-trucks: скан autostat не удался: не найден свежайший id новости (https://m.autostat.ru/news/: HTTP 403; https://www.autostat.ru/news/: HTTP 403; https://m.autostat.ru/news/themes-6/: HTTP 403; https://www.autostat.ru/news/themes-6/: HTTP 403; https://m.autostat.ru/news/themes-7/: HTTP 403; https://www.autostat.ru/news/themes-7/: HTTP 403; https://m.autostat.ru/press-releases/: HTTP 403; https://www.autostat.ru/press-releases/: HTTP 403)",
+    "rf-macro: not in ALLOWED_FRED_IDS",
+    "sber-pulse: not in ALLOWED_FRED_IDS"
   ],
   "fredIdsFilled": [
     "IORB",
@@ -107,11 +107,8 @@
   "notes": [
     "Клиентские страницы читают только эти снимки и не ходят на CBR/FRED при рендере.",
     "FRED_API_KEY использован только из process.env и не записан в файлы.",
-    "SOFR-фьючерсы: Atlanta Fed Market Probability Tracker (mpt_histdata.xlsx), не last CME.",
-    "FOMC: Board of Governors json/calendar.json. HY OAS по рейтингу — ICE BofA через FRED. Корп. облигации в ETF — Z.1 ФРС, не Yahoo/ICI.",
-    "Криптопотоки: оборот BTC из свечей Coinbase/klines Binance (два ряда, не среднее) + CFTC TFF 133741 (publicreporting.cftc.gov). CoinGecko/DefiLlama/Farside не загружаем; потоков спотовых BTC-ETF в официальном API нет.",
-    "Режим доллара /dollar: Yahoo ICE DXY (DX-Y.NYB) и ETF-корзины + FRED DGS2/DGS10/T10YIE (после ~22:30 UTC / в будничном рефреше 01:00 UTC).",
-    "Россия /rossiya/akcii-obligacii: MCFTR CLOSE + YIELD RUCBITRBBB3+ / RUCBTR3A5YNS / RUGBITR5+ (MOEX ISS history, board RTSI). Месячный срез, last-good при сбое.",
-    "Россия/макро: 10 карточек /rossiya/makro живые. История — распарс бандла лендинга monitor-rf-0 (rf-macro.json), свежие месяцы дописывает будничный рефреш живым фетчем первоисточников подписи (scripts/rf-macro-live.mjs): Росстат КЭП/jil_dom-oper, АСОП morport, autostat (Lada/HCV), ЦБ monetary_agg + SOAP KeyRate. Минэк/РЖД/Сбер IR пробуем каждый запуск; при TLS/WAF-блоке ряд остаётся last-good с series.error, метрика не подменяется (никаких ИВБО/WB/OECD/квартального ВВП на makro). wb-russia.json и rosstat-ru.json остаются справочными снимками, карточки makro их не используют."
-  ]
+    "HTRUCKSSAAR/USREC: FRED API + fredgraph.csv; если API отстаёт, берём CSV.",
+    "FOMC: Board of Governors json/calendar.json. HY OAS по рейтингу — ICE BofA через FRED. Корп. облигации в ETF — Z.1 ФРС, не Yahoo/ICI."
+  ],
+  "fredOutageNote": null
 }
