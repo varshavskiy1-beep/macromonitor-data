@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T01:07:04.311Z",
+  "fetchedAt": "2026-12-14T01:01:13.893Z",
   "status": "ok",
   "source": "Росстат enterprise_industrial + statistics/accounts (ssl.rosstat.gov.ru → rosstat.gov.ru)",
   "attempted": {
@@ -640,8 +640,8 @@
     },
     "gdpQuarterly": {
       "id": "gdp_quarterly",
-      "source": "https://rosstat.gov.ru/storage/mediabank/VVP_kvartal_s-1995-2026.xlsx",
-      "file": "VVP_kvartal_s-1995-2026.xlsx",
+      "source": "https://rosstat.gov.ru/storage/mediabank/VVP_kvartal_s_1995-2026.xlsx",
+      "file": "VVP_kvartal_s_1995-2026.xlsx",
       "asOf": "2026-09-30",
       "points": [
         {
@@ -1134,7 +1134,7 @@
         },
         {
           "date": "2026-09-30",
-          "value": 1.04342762
+          "value": 1.04582412
         }
       ],
       "notes": "Индексы физического объёма ВВП, % к соответствующему кварталу предыдущего года (реальный ВВП; листы 1996–2011 и 2012–2026 слиты); в снимке — прирост г/г (индекс − 100), даты — конец квартала. Последние точки Росстат помечает как предварительную оценку.",

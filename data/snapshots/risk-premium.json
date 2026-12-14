@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T01:07:37.053Z",
+  "fetchedAt": "2026-12-14T01:01:32.497Z",
   "asOf": "2026-12-01",
   "terminalAsOf": "2026-08-01",
   "seamDate": "2026-08-05",
@@ -3957,14 +3957,14 @@
     },
     {
       "date": "2026-12-01",
-      "dgs2": 4.821428571428571,
-      "dgs10": 5.022857142857142,
+      "dgs2": 4.81625,
+      "dgs10": 5.0112499999999995,
       "forwardPe": null,
       "forwardEp": null,
       "erp": null,
-      "forwardPeOwn": 17.08,
-      "forwardEpOwn": 5.85480093676815,
-      "erpOwn": 0.8319437939110079
+      "forwardPeOwn": 16.57,
+      "forwardEpOwn": 6.035003017501508,
+      "erpOwn": 1.0237530175015088
     }
   ],
   "latest": {
@@ -3980,24 +3980,24 @@
   },
   "latestOwn": {
     "date": "2026-12-01",
-    "dgs2": 4.821428571428571,
-    "dgs10": 5.022857142857142,
+    "dgs2": 4.81625,
+    "dgs10": 5.0112499999999995,
     "forwardPe": null,
     "forwardEp": null,
     "erp": null,
-    "forwardPeOwn": 17.08,
-    "forwardEpOwn": 5.85480093676815,
-    "erpOwn": 0.8319437939110079
+    "forwardPeOwn": 16.57,
+    "forwardEpOwn": 6.035003017501508,
+    "erpOwn": 1.0237530175015088
   },
   "trailingLatest": {
-    "date": "2026-12-10",
-    "value": 23.99
+    "date": "2026-12-13",
+    "value": 24.31
   },
   "sources": {
     "forwardPe": "historyofmarket.com/api/sp500/forward-pe.json (12-мес. консенсус, недельный ряд → месячный)",
     "forwardPeOwn": "historyofmarket.com/api/sp500/forward-pe.json · forwardOwn (дневной 12M FY1/FY2 консенсус с 08.2026, без склейки с терминальным рядом)",
     "forwardPeNote": "Trailing PE is cap-weighted Σ(w·P)/Σ(w·trailingEps) computed from the 500 constituents daily, seeded with a long-run monthly series back to 1871. Forward PE is terminal data — 12-month blended-forward consensus estimates back to June 1990, published as one point per week (the last reading of each week). Alongside it we publish a second forward series computed daily from consensus estimates and published ETF holdings. The two are never blended: different estimate vintage, different weighting, different cadence. They agree to within 3%, and where they do not, the gap is the measurement and not an error to be smoothed away.",
-    "forwardPeUpdated": "2026-12-10",
+    "forwardPeUpdated": "2026-12-13",
     "dgs2": "FRED DGS2 / DGS10 (среднемесячные)",
     "dgs10": "FRED DGS2 / DGS10 (среднемесячные)"
   }
