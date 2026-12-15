@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-14T01:01:32.497Z",
+  "fetchedAt": "2026-12-15T01:05:21.958Z",
   "asOf": "2026-12-01",
   "terminalAsOf": "2026-08-01",
   "seamDate": "2026-08-05",
@@ -3957,14 +3957,14 @@
     },
     {
       "date": "2026-12-01",
-      "dgs2": 4.81625,
-      "dgs10": 5.0112499999999995,
+      "dgs2": 4.807777777777778,
+      "dgs10": 4.996666666666666,
       "forwardPe": null,
       "forwardEp": null,
       "erp": null,
       "forwardPeOwn": 16.57,
       "forwardEpOwn": 6.035003017501508,
-      "erpOwn": 1.0237530175015088
+      "erpOwn": 1.0383363508348422
     }
   ],
   "latest": {
@@ -3980,14 +3980,14 @@
   },
   "latestOwn": {
     "date": "2026-12-01",
-    "dgs2": 4.81625,
-    "dgs10": 5.0112499999999995,
+    "dgs2": 4.807777777777778,
+    "dgs10": 4.996666666666666,
     "forwardPe": null,
     "forwardEp": null,
     "erp": null,
     "forwardPeOwn": 16.57,
     "forwardEpOwn": 6.035003017501508,
-    "erpOwn": 1.0237530175015088
+    "erpOwn": 1.0383363508348422
   },
   "trailingLatest": {
     "date": "2026-12-13",

@@ -1,16 +1,16 @@
 {
   "status": "ok",
-  "fetchedAt": "2026-12-14T01:01:13.893Z",
+  "fetchedAt": "2026-12-15T01:05:03.529Z",
   "kpis": [
     {
       "id": "barometer",
       "kicker": "Бизнес",
       "name": "Барометр среды",
-      "value": 0,
+      "value": -5,
       "unit": "баллы −100…+100",
       "soWhat": "Переходный баланс факторов: часть индикаторов уже развернулась в пользу рынка (кривая ОФЗ, накопленный резерв кэша в денежных фондах, рублёвая нефть), но высокие реальные ставки ещё сдерживают широкий переток розницы в акции.",
       "base": "17 карточек, 16 весов сумма 1.28 + вес-0; score = round((Σ signal×weight / Σweight)×100)",
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "status": "ok",
       "extra": {
         "light": "yellow",
@@ -26,13 +26,13 @@
       "unit": "%",
       "soWhat": "кривая выше ключа — рынок не закладывает быстрых снижений",
       "base": "SOAP KeyRate + MOEX ZCYC yearyields (не консенсус банков)",
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "status": "ok",
       "extra": {
-        "zcyc1y": 14.5879,
-        "zcyc3y": 15.938,
-        "zcyc5y": 16.7335,
-        "zcyc10y": 17.2677
+        "zcyc1y": 14.3917,
+        "zcyc3y": 15.933,
+        "zcyc5y": 16.7737,
+        "zcyc10y": 17.3049
       }
     },
     {
@@ -41,13 +41,13 @@
       "name": "Фаза РФ + IMOEX г/г",
       "value": "VIII",
       "unit": "Жёсткая ДКП — стагнация",
-      "soWhat": "Реальная ставка ≥ 6 п.п. — зона кэша: депозиты/короткие фонды/короткие ОФЗ бьют индекс на горизонте ~1г. Растущая М2 / широкий спред М2−ИПЦ не отменяют этот режим. Полный режим принятия риска только при ключе ≤ 12% и реальной ставке < 6 п.п. (и ИПЦ < 5%, если фильтр инфляции включён). IMOEX г/г: -19.84%.",
+      "soWhat": "Реальная ставка ≥ 6 п.п. — зона кэша: депозиты/короткие фонды/короткие ОФЗ бьют индекс на горизонте ~1г. Растущая М2 / широкий спред М2−ИПЦ не отменяют этот режим. Полный режим принятия риска только при ключе ≤ 12% и реальной ставке < 6 п.п. (и ИПЦ < 5%, если фильтр инфляции включён). IMOEX г/г: -19.56%.",
       "base": "ЦБ ключ, ИПЦ Росстата через таблицу ЦБ, М2 CBR monetary_agg, IMOEX ISS YEARCHANGEPRC",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "status": "ok",
       "extra": {
-        "imoex": 2217.69,
-        "imoexYoy": -19.84,
+        "imoex": 2225.45,
+        "imoexYoy": -19.56,
         "realRate": 7.13
       }
     },
@@ -55,44 +55,44 @@
       "id": "fedLiq",
       "kicker": "Мир",
       "name": "Ликвидность ФРС",
-      "value": 0,
+      "value": -2.000000000000046,
       "unit": "б.п. SOFR−IORB",
       "soWhat": "SOFR не выше IORB — коридор спокойный; буфер ON RRP почти исчерпан",
       "base": "NY Fed SOFR last/120.json · FRED IORB · FRED RRPONTSYD · WALCL − TGA − RRP",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "status": "ok",
       "extra": {
-        "sofr": 4.15,
-        "sofrDate": "2026-12-10",
+        "sofr": 4.13,
+        "sofrDate": "2026-12-11",
         "iorb": 4.15,
-        "iorbDate": "2026-12-10",
-        "rrpBn": 0.376,
-        "rrpDate": "2026-12-11",
+        "iorbDate": "2026-12-11",
+        "rrpBn": 0.329,
+        "rrpDate": "2026-12-14",
         "walclMn": 6743107,
-        "tgaMn": 823025,
-        "netLiquidityBn": 5919.706
+        "tgaMn": 805541,
+        "netLiquidityBn": 5937.237
       }
     },
     {
       "id": "gpr",
       "kicker": "Мир",
       "name": "GPR Daily",
-      "value": 167.1,
+      "value": 73.4,
       "unit": "индекс",
       "soWhat": "Индекс выше нормы — следить за угрозами (GPRT) как опережающим компонентом. Исторически рост GPR предшествует просадке инвестиций и рисковых активов.",
       "base": "Caldara–Iacoviello, matteoiacoviello.com, колонка DAY YYYYMMDD / GPRD",
-      "date": "2026-12-07",
+      "date": "2026-12-14",
       "status": "ok",
       "extra": {
-        "ma30": 138.67364501953125,
+        "ma30": 131.76910400390625,
         "stage": "Повышенное напряжение",
         "tone": "normal"
       }
     }
   ],
   "barometer": {
-    "score": 0,
-    "rawScore": 0,
+    "score": -5,
+    "rawScore": -5,
     "light": "yellow",
     "label": "Нейтрально",
     "directive": "Удерживайте базу",
@@ -102,8 +102,8 @@
     "note": null,
     "leadMonths": 1.4,
     "greenShare": 25,
-    "redShare": 25,
-    "neutralShare": 50,
+    "redShare": 31,
+    "neutralShare": 44,
     "sumWeight": 1.28,
     "indicators": [
       {
@@ -145,7 +145,7 @@
         "group": "monetary",
         "unit": "п.п.",
         "weight": 0.09,
-        "latest": 2.679800000000002,
+        "latest": 2.9132,
         "signal": 1,
         "status": "ok",
         "statusWord": "благоприятно"
@@ -200,7 +200,7 @@
         "group": "market",
         "unit": "%",
         "weight": 0.08,
-        "latest": -19.76780331234503,
+        "latest": -19.5606913851559,
         "signal": -1,
         "status": "ok",
         "statusWord": "ограничивает"
@@ -211,7 +211,7 @@
         "group": "market",
         "unit": "пункты",
         "weight": 0.04,
-        "latest": 31.8,
+        "latest": 33.02,
         "signal": 0,
         "status": "ok",
         "statusWord": "нейтрально"
@@ -222,7 +222,7 @@
         "group": "market",
         "unit": "×",
         "weight": 0.08,
-        "latest": 1.429377065596912,
+        "latest": 1.222713025499323,
         "signal": 0,
         "status": "ok",
         "statusWord": "нейтрально"
@@ -233,10 +233,10 @@
         "group": "fx",
         "unit": "₽",
         "weight": 0.06,
-        "latest": 82.7937,
-        "signal": 0,
+        "latest": 83.4818,
+        "signal": -1,
         "status": "ok",
-        "statusWord": "нейтрально"
+        "statusWord": "ограничивает"
       },
       {
         "id": "brent_rub",
@@ -363,18 +363,18 @@
     "missing": 0
   },
   "liquidity": {
-    "sofr": 4.15,
-    "sofrDate": "2026-12-10",
+    "sofr": 4.13,
+    "sofrDate": "2026-12-11",
     "iorb": 4.15,
-    "iorbDate": "2026-12-10",
-    "rrpBn": 0.376,
-    "rrpDate": "2026-12-11",
+    "iorbDate": "2026-12-11",
+    "rrpBn": 0.329,
+    "rrpDate": "2026-12-14",
     "walclMn": 6743107,
-    "tgaMn": 823025,
-    "netLiquidityBn": 5919.706
+    "tgaMn": 805541,
+    "netLiquidityBn": 5937.237
   },
   "gpr": {
-    "ma30": 138.67364501953125,
+    "ma30": 131.76910400390625,
     "stage": "Повышенное напряжение",
     "tone": "normal"
   },
@@ -387,7 +387,7 @@
       {
         "id": "hyOas",
         "name": "US HY OAS",
-        "value": 3.76,
+        "value": 3.8,
         "unit": "п.п.",
         "signal": 0,
         "status": "ok"
@@ -395,7 +395,7 @@
       {
         "id": "ofzSlope",
         "name": "ОФЗ 5л − 3л",
-        "value": 0.7954999999999988,
+        "value": 0.8407000000000018,
         "unit": "п.п.",
         "signal": -1,
         "status": "ok"
@@ -412,10 +412,10 @@
   },
   "btc": {
     "status": "ok",
-    "coinbase": 47689.045,
-    "binance": 47748.36,
+    "coinbase": 45599.425,
+    "binance": 45655.04,
     "mid": null,
-    "gapPct": 0.12430136800136661,
+    "gapPct": 0.12188992615319802,
     "diverged": false,
     "note": "площадки согласованы, среднее всё равно не показываем"
   }
