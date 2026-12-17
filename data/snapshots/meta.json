@@ -1,19 +1,25 @@
 {
-  "fetchedAt": "2026-12-16T00:59:38.159Z",
+  "fetchedAt": "2026-12-17T01:05:43.019Z",
   "asOf": {
-    "sofr": "2026-12-14",
-    "iorb": "2026-12-14",
-    "rrp": "2026-12-15",
-    "keyRate": "2026-12-15",
+    "sofr": "2026-12-15",
+    "iorb": "2026-12-15",
+    "rrp": "2026-12-16",
+    "keyRate": "2026-12-16",
     "gpr": "2026-12-14",
     "officeSignals": "2026-11",
-    "btcSupplyLoss": "2026-12-15",
+    "btcSupplyLoss": "2026-12-16",
     "sberPulse": "2026-12-10",
     "jpmUsCredit": "2026-12-02",
-    "dollarOilPhases": "2026-12-15"
+    "dollarOilPhases": "2026-12-16"
   },
   "status": "ok",
   "errors": [
+    "depo: fetch failed",
+    "M2 dataservice: fetch failed",
+    "transfer HH: fetch failed",
+    "WB NE.CON.PRVT.KD.ZG: This operation was aborted",
+    "WB NV.IND.TOTL.KD.ZG: This operation was aborted",
+    "WB NV.IND.MANF.KD.ZG: This operation was aborted",
     "Rosstat: ind_baza: на странице нет ссылок ind_baza_BBBB_MM-YYYY.xlsx",
     "Rosstat: пресс-релиз ИПП: ssl.rosstat.gov.ru: пустой ответ сервера (код 52); ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404",
     "consensus: SberCIB forecast: не разобрали таблицу месяц→ставка",

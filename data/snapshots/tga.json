@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "fetchedAt": "2026-12-16T00:59:38.159Z",
+  "fetchedAt": "2026-12-17T01:05:43.019Z",
   "source": "Treasury DTS operating_cash_balance open_today_bal · Treasury General Account (TGA) Opening Balance",
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "points": [
     {
       "date": "2022-04-29",
@@ -229,8 +229,8 @@
       "value": 965602
     },
     {
-      "date": "2026-12-14",
-      "value": 811439
+      "date": "2026-12-15",
+      "value": 847773
     }
   ]
 }
