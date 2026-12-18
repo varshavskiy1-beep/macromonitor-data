@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T01:14:45.501Z",
+  "fetchedAt": "2026-12-18T23:53:02.208Z",
   "status": "ok",
   "ebp": {
     "source": "Совет управляющих ФРС США (FEDS Notes, модель Gilchrist–Zakrajšek)",
@@ -4611,7 +4611,7 @@
   "ofrFsi": {
     "source": "Управление финансовых исследований Казначейства США (OFR FSI)",
     "sourceUrl": "https://www.financialresearch.gov/financial-stress-index/",
-    "asOf": "2026-12-15",
+    "asOf": "2026-12-16",
     "points": [
       {
         "date": "2006-01-06",
@@ -9136,22 +9136,26 @@
       {
         "date": "2026-12-15",
         "value": -1.317
+      },
+      {
+        "date": "2026-12-16",
+        "value": -1.294
       }
     ],
     "latest": {
-      "date": "2026-12-15",
-      "total": -1.317,
+      "date": "2026-12-16",
+      "total": -1.294,
       "channels": {
-        "credit": -0.694,
-        "equityValuation": -0.274,
+        "credit": -0.677,
+        "equityValuation": -0.273,
         "safeAssets": -0.309,
-        "funding": -0.136,
+        "funding": -0.131,
         "volatility": 0.096
       },
       "regions": {
-        "us": -0.573,
-        "otherAe": -0.323,
-        "em": -0.421
+        "us": -0.621,
+        "otherAe": -0.25,
+        "em": -0.423
       }
     }
   },
@@ -13745,7 +13749,7 @@
   "creditDecompression": {
     "source": "ICE BofA US High Yield (FRED: BAMLH0A3HYC и BAMLH0A1HYBB)",
     "sourceUrl": "https://fred.stlouisfed.org/series/BAMLH0A3HYC",
-    "asOf": "2026-12-16",
+    "asOf": "2026-12-17",
     "spread": [
       {
         "date": "2023-12-22",
@@ -14490,6 +14494,10 @@
       {
         "date": "2026-12-16",
         "value": 11.31
+      },
+      {
+        "date": "2026-12-17",
+        "value": 11.32
       }
     ],
     "ccc": [
@@ -15236,6 +15244,10 @@
       {
         "date": "2026-12-16",
         "value": 13.7
+      },
+      {
+        "date": "2026-12-17",
+        "value": 13.54
       }
     ],
     "bb": [
@@ -15982,13 +15994,17 @@
       {
         "date": "2026-12-16",
         "value": 2.39
+      },
+      {
+        "date": "2026-12-17",
+        "value": 2.22
       }
     ]
   },
   "volStructure": {
     "source": "CBOE VIX / VIX3M (FRED) и ICE BofA MOVE",
     "sourceUrl": "https://fred.stlouisfed.org/series/VIXCLS",
-    "asOf": "2026-12-17",
+    "asOf": "2026-12-18",
     "ratio": [
       {
         "date": "2008-01-07",
@@ -20096,8 +20112,8 @@
       }
     ],
     "vixLatest": {
-      "date": "2026-12-16",
-      "value": 23.77
+      "date": "2026-12-17",
+      "value": 20.38
     },
     "vix3mLatest": {
       "date": "2026-12-16",
@@ -20106,7 +20122,7 @@
     "move": {
       "source": "ICE BofA MOVE Index (волатильность казначейских облигаций США)",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EMOVE/",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "points": [
         {
           "date": "2016-12-19",
@@ -22145,10 +22161,6 @@
           "value": 80.64
         },
         {
-          "date": "2026-09-18",
-          "value": 80.64
-        },
-        {
           "date": "2026-09-21",
           "value": 81.2
         },
@@ -22395,6 +22407,10 @@
         {
           "date": "2026-12-17",
           "value": 87.84
+        },
+        {
+          "date": "2026-12-18",
+          "value": 87.04
         }
       ]
     }
@@ -22402,7 +22418,7 @@
   "macroTriggers": {
     "source": "FRED: T10Y2Y, SAHMREALTIME и STLFSI4 (ФРБ Сент-Луиса)",
     "sourceUrl": "https://fred.stlouisfed.org/series/SAHMREALTIME",
-    "asOf": "2026-12-17",
+    "asOf": "2026-12-18",
     "t10y2y": [
       {
         "date": "2005-01-07",
@@ -27005,10 +27021,6 @@
         "value": 0.38
       },
       {
-        "date": "2026-10-30",
-        "value": 0.38
-      },
-      {
         "date": "2026-11-02",
         "value": 0.32
       },
@@ -27135,6 +27147,10 @@
       {
         "date": "2026-12-17",
         "value": 0.18
+      },
+      {
+        "date": "2026-12-18",
+        "value": 0.17
       }
     ],
     "sahm": [
@@ -32770,5 +32786,8 @@
       }
     ]
   },
-  "errors": []
+  "errors": [
+    "FRED NFCI: сетевой сбой (код 22); HTTP 403",
+    "FRED VXVCLS: сетевой сбой (код 22); HTTP 403"
+  ]
 }

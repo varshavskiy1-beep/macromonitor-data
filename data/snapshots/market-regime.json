@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-18T01:01:30.857Z",
-  "status": "ok",
+  "fetchedAt": "2026-12-18T23:35:09.135Z",
+  "status": "partial",
   "caption": "Сопоставляет фактическую годовую полную доходность и дивидендный поток рынка акций (за 252 торговых дня) с текущей безрисковой ставкой денег. Когда рынок обгоняет ставку («АГРЕССИЯ»), риск окупается живым притоком капитала; когда отстаёт («ОСТОРОЖНОСТЬ»), депозиты и фонды денежного рынка перетягивают ликвидность на себя. Это диагностика рыночной среды, а не сигнал к немедленной сделке: на длинной истории решающую роль играло само наличие растущего тренда индекса.",
   "usa": {
     "id": "usa",
     "name": "США",
     "asOf": "2026-12-16",
-    "stale": false,
-    "staleNote": null,
+    "stale": true,
+    "staleNote": "данные не обновились",
     "source": "SPY (Adj Close / Close)",
     "rf": {
       "value": 4.69,
@@ -3054,30 +3054,32 @@
         "rfBase": 4.69
       }
     ],
-    "errors": []
+    "errors": [
+      "Command failed: wget -q --timeout=90 --tries=2 -O /home/runner/work/macromonitor/macromonitor/data/snapshots/.fred-DGS1.csv https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS1\n"
+    ]
   },
   "russia": {
     "id": "russia",
     "name": "Россия",
-    "asOf": "2026-12-17",
+    "asOf": "2026-12-18",
     "stale": false,
     "staleNote": null,
     "source": "MOEX ISS MCFTR / IMOEX",
     "rf": {
       "value": 14,
       "label": "ключевая ставка ЦБ",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "caveat": "Здесь ключевая ставка ЦБ, а не доходность годового ОФЗ: бесплатной истории кривой ОФЗ с 2013 года нет."
     },
     "divYieldNote": "Индекс MCFTR — gross (до налога на дивиденды); фактическая дивдоходность у инвестора чуть ниже.",
     "momentum": {
-      "value": -11.01518292649396,
+      "value": -11.61638528685014,
       "regime": "caution",
       "vsRate": "below",
       "switchNote": null
     },
     "divYield": {
-      "value": 11.553964491529145,
+      "value": 11.415327697787859,
       "regime": "caution",
       "vsRate": "below",
       "switchNote": null
@@ -4479,9 +4481,9 @@
         "rfBase": 14.000000000000002
       },
       {
-        "date": "2026-12-17",
-        "momentum": -11.01518292649396,
-        "divYield": 11.553964491529145,
+        "date": "2026-12-18",
+        "momentum": -11.61638528685014,
+        "divYield": 11.415327697787859,
         "rf": 14.000000000000002,
         "momExcess": 0,
         "divExcess": 0,
@@ -4490,5 +4492,7 @@
     ],
     "errors": []
   },
-  "errors": []
+  "errors": [
+    "market-regime USA: Command failed: wget -q --timeout=90 --tries=2 -O /home/runner/work/macromonitor/macromonitor/data/snapshots/.fred-DGS1.csv https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS1\n"
+  ]
 }

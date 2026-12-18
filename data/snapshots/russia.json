@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T01:01:30.754Z",
+  "fetchedAt": "2026-12-18T23:35:09.008Z",
   "status": "ok",
   "phase": {
     "id": 8,
@@ -26,7 +26,7 @@
         "id": "m2",
         "name": "М2 г/г",
         "need": "≥ 10%",
-        "value": 12.2,
+        "value": 11.9,
         "unit": "%",
         "digits": 1,
         "info": true,
@@ -47,7 +47,7 @@
         "id": "spread",
         "name": "Спред М2 − ИПЦ",
         "need": "> 5 п.п.",
-        "value": 4.919999999999999,
+        "value": 4.819999999999999,
         "unit": "п.п.",
         "digits": 1,
         "info": true,
@@ -69,7 +69,7 @@
     "missing": 0
   },
   "crs": {
-    "score": -0.06,
+    "score": -0.07,
     "liveCount": 4,
     "legCount": 4,
     "oilLive": true,
@@ -79,7 +79,7 @@
         "id": "vol",
         "name": "Волатильность (IMOEX г/г)",
         "prior": 0.3,
-        "value": -20.62,
+        "value": -21.35,
         "unit": "%",
         "signal": -1,
         "meaning": "Годовой ход индекса. Сильный минус — рынок уже в просадке, вес тянет CRS вниз. Это не прогноз, а текущий импульс.",
@@ -110,9 +110,9 @@
         "id": "liquidity",
         "name": "Ликвидность (спред М2 − ИПЦ)",
         "prior": 0.15,
-        "value": 4.919999999999999,
+        "value": 4.819999999999999,
         "unit": "п.п.",
-        "signal": 0.4866666666666665,
+        "signal": 0.4699999999999999,
         "meaning": "Деньги в системе минус цены. Спред выше 5 п.п. — топливо для активов; около 2 п.п. — нейтраль этой ноги.",
         "weight": 0.15
       }
@@ -143,12 +143,12 @@
     "dualSource": "МВФ via FRED POILBREUSDM"
   },
   "implied": {
-    "i1y": 14.4162,
-    "i10y": 17.457,
-    "i3m": 14.5597,
-    "i6m": 14.3146,
+    "i1y": 14.5249,
+    "i10y": 17.563,
+    "i3m": 14.5574,
+    "i6m": 14.3736,
     "key": 14,
-    "gapBps": 42,
+    "gapBps": 52,
     "signal": "кривая выше ключа — рынок не закладывает быстрых снижений (ZCYC, не факт консенсуса)",
     "points": [
       {
@@ -160,102 +160,78 @@
       {
         "date": "0.25",
         "tenor": 0.25,
-        "value": 14.5597,
+        "value": 14.5574,
         "label": "I_0.25Y"
       },
       {
         "date": "0.5",
         "tenor": 0.5,
-        "value": 14.3146,
+        "value": 14.3736,
         "label": "I_0.5Y"
       },
       {
         "date": "1",
         "tenor": 1,
-        "value": 14.4162,
+        "value": 14.5249,
         "label": "I_1Y"
       },
       {
         "date": "10",
         "tenor": 10,
-        "value": 17.457,
+        "value": 17.563,
         "label": "I_10Y"
       }
     ]
   },
   "keyRate": {
-    "asOf": "2026-12-17",
+    "asOf": "2026-12-18",
     "current": {
       "keyRate": 14,
       "effectiveSince": "2026-07-24",
-      "ruonia": 13.95,
-      "rusfar": 13.78,
+      "ruonia": 13.87,
+      "rusfar": 13.8,
       "isLive": true
     },
     "nextMeeting": {
-      "date": "2026-12-18",
+      "date": "2027-02-12",
       "type": "заседание",
-      "daysUntil": 0,
+      "daysUntil": 55,
       "isAnchor": false
     },
+    "calendarVerified": true,
+    "marketReady": false,
     "marketImplied": {
-      "y3m": 14.5597,
-      "y6m": 14.3146,
-      "y9m": 14.3001,
-      "y1y": 14.4162,
-      "rusfar": 13.78,
-      "nextMeetingRate": 14.5,
-      "nextMeetingChangeBps": 50,
-      "horizon3m": 14.5597,
-      "horizon6m": 14.3146,
-      "horizon9m": 14.3001,
-      "horizon12m": 14.4162,
-      "emptyReason": null
+      "y3m": null,
+      "y6m": null,
+      "y9m": null,
+      "y1y": null,
+      "rusfar": 13.8,
+      "nextMeetingRate": null,
+      "nextMeetingChangeBps": null,
+      "horizon3m": null,
+      "horizon6m": null,
+      "horizon9m": null,
+      "horizon12m": null,
+      "emptyReason": "Для расчёта нужны данные о ставке и доходностях ОФЗ после последнего заседания."
     },
     "consensus": {
-      "nextMeetingRate": 13.5,
-      "nextMeetingChangeBps": -50,
-      "yearEnd2026": 13.75,
-      "source": "sbercib.ru/publication/prognoz-klyuchevoi-stavki-na-2026-god",
-      "emptyReason": null
+      "nextMeetingRate": null,
+      "nextMeetingChangeBps": null,
+      "yearEnd2026": null,
+      "source": null,
+      "emptyReason": "Нет актуального прогноза SberCIB на следующее заседание."
     },
     "signal": {
-      "divergenceBps": 100,
-      "color": "red",
-      "label": "рынок осторожнее",
-      "detail": "есть пространство для пересчёта вверх под dovish surprise",
-      "emptyReason": null
+      "divergenceBps": null,
+      "color": "neutral",
+      "text": "нет implied",
+      "label": "нет данных",
+      "emptyReason": "нет рыночного implied из ZCYC"
     },
     "probabilities": {
-      "items": [
-        {
-          "bps": -100,
-          "probability": 6.156801829304064e-8
-        },
-        {
-          "bps": -75,
-          "probability": 0.000010960634958686045
-        },
-        {
-          "bps": -50,
-          "probability": 0.0007430947080777916
-        },
-        {
-          "bps": -25,
-          "probability": 0.019372058961427612
-        },
-        {
-          "bps": 0,
-          "probability": 0.19640253519880943
-        },
-        {
-          "bps": 25,
-          "probability": 0.7834712889287082
-        }
-      ],
+      "items": [],
       "sigmaBps": 25,
-      "emptyReason": null,
-      "label": "модель (σ=25 bps), не официальный ряд"
+      "emptyReason": "нет implied move для модели вероятностей"
     },
     "spreadSeries": [
       {
@@ -1099,73 +1075,54 @@
         "spread": 0.15
       },
       {
-        "date": "2026-12-16",
-        "ruonia": 13.95,
+        "date": "2026-12-17",
+        "ruonia": 13.87,
         "keyRate": 14,
-        "spreadBps": -5,
-        "spread": -0.05
+        "spreadBps": -13,
+        "spread": -0.13
       }
     ],
-    "spreadRuoniaKey": -5,
+    "spreadRuoniaKey": -13,
     "path": {
       "market": [
         {
           "label": "Сегодня",
-          "date": "2026-12-18",
+          "date": "2026-12-19",
           "rate": 14,
           "series": "implied"
         },
         {
           "label": "Заседание",
-          "date": "2026-12-18",
-          "rate": 14.5,
+          "date": "2027-02-12",
+          "rate": null,
           "series": "implied"
         },
         {
           "label": "3М",
           "date": null,
-          "rate": 14.5597,
+          "rate": null,
           "series": "implied"
         },
         {
           "label": "6М",
           "date": null,
-          "rate": 14.3146,
+          "rate": null,
           "series": "implied"
         },
         {
           "label": "9М",
           "date": null,
-          "rate": 14.3001,
+          "rate": null,
           "series": "implied"
         },
         {
           "label": "1Г",
           "date": null,
-          "rate": 14.4162,
+          "rate": null,
           "series": "implied"
         }
       ],
-      "consensus": [
-        {
-          "label": "Сегодня",
-          "date": "2026-12-18",
-          "rate": 14,
-          "series": "consensus"
-        },
-        {
-          "label": "Заседание",
-          "date": "2026-12-18",
-          "rate": 13.5,
-          "series": "consensus"
-        },
-        {
-          "label": "Дек'26",
-          "date": "2026-12-01",
-          "rate": 13.75,
-          "series": "consensus"
-        }
-      ]
+      "consensus": []
     },
     "rateHistory": [
       {
@@ -6471,6 +6428,12 @@
         "rate": 14,
         "change": 0,
         "shortDate": "26-12"
+      },
+      {
+        "date": "2026-12-18",
+        "rate": 14,
+        "change": 0,
+        "shortDate": "26-12"
       }
     ],
     "meetings": [
@@ -6478,394 +6441,234 @@
         "date": "2024-02-16",
         "type": "заседание",
         "source": "https://cbr.ru/dkp/cal_mp/",
-        "status": "past"
-      },
-      {
-        "date": "2024-02-27",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true,
         "status": "past"
       },
       {
         "date": "2024-03-22",
         "type": "заседание",
         "source": "https://cbr.ru/dkp/cal_mp/",
-        "status": "past"
-      },
-      {
-        "date": "2024-04-01",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true,
         "status": "past"
       },
       {
         "date": "2024-04-26",
         "type": "заседание",
         "source": "https://cbr.ru/dkp/cal_mp/",
-        "status": "past"
-      },
-      {
-        "date": "2024-05-13",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true,
         "status": "past"
       },
       {
         "date": "2024-06-07",
         "type": "заседание",
         "source": "https://cbr.ru/dkp/cal_mp/",
-        "status": "past"
-      },
-      {
-        "date": "2024-06-20",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true,
         "status": "past"
       },
       {
         "date": "2024-07-26",
         "type": "заседание",
         "source": "https://cbr.ru/dkp/cal_mp/",
-        "status": "past"
-      },
-      {
-        "date": "2024-08-07",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true,
         "status": "past"
       },
       {
         "date": "2024-09-13",
         "type": "заседание",
         "source": "https://cbr.ru/dkp/cal_mp/",
-        "status": "past"
-      },
-      {
-        "date": "2024-09-25",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true,
         "status": "past"
       },
       {
         "date": "2024-10-25",
         "type": "заседание",
         "source": "https://cbr.ru/dkp/cal_mp/",
-        "status": "past"
-      },
-      {
-        "date": "2024-11-06",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true,
         "status": "past"
       },
       {
         "date": "2024-12-20",
         "type": "заседание",
         "source": "https://cbr.ru/dkp/cal_mp/",
-        "status": "past"
-      },
-      {
-        "date": "2024-12-28",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true,
         "status": "past"
       },
       {
         "date": "2025-02-14",
         "type": "заседание",
         "source": "https://cbr.ru/dkp/cal_mp/",
-        "status": "past"
-      },
-      {
-        "date": "2025-02-26",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true,
         "status": "past"
       },
       {
         "date": "2025-03-21",
         "type": "заседание",
         "source": "https://cbr.ru/dkp/cal_mp/",
-        "status": "past"
-      },
-      {
-        "date": "2025-04-02",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true,
         "status": "past"
       },
       {
         "date": "2025-04-25",
         "type": "заседание",
         "source": "https://cbr.ru/dkp/cal_mp/",
-        "status": "past"
-      },
-      {
-        "date": "2025-05-12",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true,
         "status": "past"
       },
       {
         "date": "2025-06-06",
         "type": "заседание",
         "source": "https://cbr.ru/dkp/cal_mp/",
-        "status": "past"
-      },
-      {
-        "date": "2025-06-20",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true,
         "status": "past"
       },
       {
         "date": "2025-07-25",
         "type": "заседание",
         "source": "https://cbr.ru/dkp/cal_mp/",
-        "status": "past"
-      },
-      {
-        "date": "2025-08-06",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true,
         "status": "past"
       },
       {
         "date": "2025-09-12",
         "type": "заседание",
         "source": "https://cbr.ru/dkp/cal_mp/",
-        "status": "past"
-      },
-      {
-        "date": "2025-09-24",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true,
         "status": "past"
       },
       {
         "date": "2025-10-24",
         "type": "заседание",
         "source": "https://cbr.ru/dkp/cal_mp/",
-        "status": "past"
-      },
-      {
-        "date": "2025-11-06",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true,
         "status": "past"
       },
       {
         "date": "2025-12-19",
         "type": "заседание",
         "source": "https://cbr.ru/dkp/cal_mp/",
-        "status": "past"
-      },
-      {
-        "date": "2025-12-29",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true,
         "status": "past"
       },
       {
         "date": "2026-02-13",
         "type": "заседание",
         "source": "https://cbr.ru/dkp/cal_mp/",
-        "status": "past"
-      },
-      {
-        "date": "2026-02-26",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true,
         "status": "past"
       },
       {
         "date": "2026-03-20",
         "type": "заседание",
         "source": "https://cbr.ru/dkp/cal_mp/",
-        "status": "past"
-      },
-      {
-        "date": "2026-04-01",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true,
         "status": "past"
       },
       {
         "date": "2026-04-24",
         "type": "заседание",
         "source": "https://cbr.ru/dkp/cal_mp/",
-        "status": "past"
-      },
-      {
-        "date": "2026-05-07",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true,
         "status": "past"
       },
       {
         "date": "2026-06-19",
         "type": "заседание",
         "source": "https://cbr.ru/dkp/cal_mp/",
-        "status": "past"
-      },
-      {
-        "date": "2026-07-01",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true,
         "status": "past"
       },
       {
         "date": "2026-07-24",
         "type": "заседание",
         "source": "https://cbr.ru/dkp/cal_mp/",
-        "status": "past"
-      },
-      {
-        "date": "2026-08-05",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true,
         "status": "past"
       },
       {
         "date": "2026-09-11",
         "type": "заседание",
         "source": "https://cbr.ru/dkp/cal_mp/",
-        "status": "past"
-      },
-      {
-        "date": "2026-09-23",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true,
         "status": "past"
       },
       {
         "date": "2026-10-23",
         "type": "заседание",
         "source": "https://cbr.ru/dkp/cal_mp/",
-        "status": "past"
-      },
-      {
-        "date": "2026-11-05",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true,
         "status": "past"
       },
       {
         "date": "2026-12-18",
         "type": "заседание",
         "source": "https://cbr.ru/dkp/cal_mp/",
-        "status": "next"
-      },
-      {
-        "date": "2026-12-30",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/",
-        "status": "future"
+        "isRateDecision": true,
+        "status": "past"
       },
       {
         "date": "2027-02-12",
         "type": "заседание",
         "source": "https://cbr.ru/dkp/cal_mp/",
-        "status": "future"
-      },
-      {
-        "date": "2027-02-25",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/",
-        "status": "future"
+        "isRateDecision": true,
+        "status": "next"
       },
       {
         "date": "2027-03-19",
         "type": "заседание",
         "source": "https://cbr.ru/dkp/cal_mp/",
-        "status": "future"
-      },
-      {
-        "date": "2027-03-31",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true,
         "status": "future"
       },
       {
         "date": "2027-04-30",
         "type": "заседание",
         "source": "https://cbr.ru/dkp/cal_mp/",
-        "status": "future"
-      },
-      {
-        "date": "2027-05-14",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true,
         "status": "future"
       },
       {
         "date": "2027-06-11",
         "type": "заседание",
         "source": "https://cbr.ru/dkp/cal_mp/",
-        "status": "future"
-      },
-      {
-        "date": "2027-06-24",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true,
         "status": "future"
       },
       {
         "date": "2027-07-30",
         "type": "заседание",
         "source": "https://cbr.ru/dkp/cal_mp/",
-        "status": "future"
-      },
-      {
-        "date": "2027-08-11",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true,
         "status": "future"
       },
       {
         "date": "2027-09-10",
         "type": "заседание",
         "source": "https://cbr.ru/dkp/cal_mp/",
-        "status": "future"
-      },
-      {
-        "date": "2027-09-22",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true,
         "status": "future"
       },
       {
         "date": "2027-10-22",
         "type": "заседание",
         "source": "https://cbr.ru/dkp/cal_mp/",
-        "status": "future"
-      },
-      {
-        "date": "2027-11-03",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true,
         "status": "future"
       },
       {
         "date": "2027-12-17",
         "type": "заседание",
         "source": "https://cbr.ru/dkp/cal_mp/",
-        "status": "future"
-      },
-      {
-        "date": "2027-12-29",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true,
         "status": "future"
       }
     ],
     "sources": {
       "keyRate": "www.cbr.ru SOAP KeyRate",
-      "zcyc": "https://iss.moex.com/iss/engines/stock/zcyc.json?iss.meta=off",
+      "zcyc": "http://iss.moex.com/iss/engines/stock/zcyc.json?iss.meta=off",
       "rusfar": "MOEX ISS history RUSFAR MMIX limit=100",
       "ruonia": "www.cbr.ru SOAP Ruonia",
       "meetings": "https://cbr.ru/dkp/cal_mp/",
-      "consensus": "sbercib.ru/publication/prognoz-klyuchevoi-stavki-na-2026-god"
+      "consensus": null
     }
   },
   "riskRu": {
@@ -6877,12 +6680,12 @@
         "right": "RGBI",
         "meaning": "Главный локальный барометр риска: деньги в широкий рынок акций или в длинные ОФЗ. Растёт — акции обгоняют госдолг.",
         "mode": "режим снижения риска",
-        "last": 20.123522404471732,
-        "asOf": "2026-12-17",
-        "ma12": 21.620131711507934,
-        "ma7y": 22.96818206421388,
-        "vs12": -6.922295048922337,
-        "vs7": -12.385219046893303,
+        "last": 20.074169741697414,
+        "asOf": "2026-12-18",
+        "ma12": 21.616335352832987,
+        "ma7y": 22.96760144465183,
+        "vs12": -7.134260206290982,
+        "vs7": -12.597883631545567,
         "points": [
           {
             "date": "2016-01-29",
@@ -7409,8 +7212,8 @@
             "value": 21.02490111470694
           },
           {
-            "date": "2026-12-17",
-            "value": 20.123522404471732
+            "date": "2026-12-18",
+            "value": 20.074169741697414
           }
         ],
         "emptyReason": null,
@@ -7423,12 +7226,12 @@
         "right": "RUCBTRBBBNS",
         "meaning": "Кредитный аппетит. Растёт — инвесторы готовы держать высокодоходные бумаги против BBB.",
         "mode": "режим снижения риска",
-        "last": 0.8396856379700021,
-        "asOf": "2026-12-17",
-        "ma12": 0.8491801748539214,
-        "ma7y": 0.8484634336817601,
-        "vs12": -1.1180827302701224,
-        "vs7": -1.0345520341010277,
+        "last": 0.8412837872758282,
+        "asOf": "2026-12-18",
+        "ma12": 0.849303109415908,
+        "ma7y": 0.8484862643861291,
+        "vs12": -0.9442238055144961,
+        "vs7": -0.8488619571834533,
         "points": [
           {
             "date": "2021-03-31",
@@ -7707,8 +7510,8 @@
             "value": 0.7844282473331081
           },
           {
-            "date": "2026-12-17",
-            "value": 0.8396856379700021
+            "date": "2026-12-18",
+            "value": 0.8412837872758282
           }
         ],
         "emptyReason": null,
@@ -7721,12 +7524,12 @@
         "right": "MOEXOG",
         "meaning": "Финансы против нефтегаза. Растёт — рынок платит за внутренний финансовый цикл, а не только за сырьё.",
         "mode": "режим принятия риска",
-        "last": 1.4068973693614266,
-        "asOf": "2026-12-17",
-        "ma12": 1.3773817210697505,
-        "ma7y": 1.2146956068645471,
-        "vs12": 2.142880788976392,
-        "vs7": 15.823039238036221,
+        "last": 1.4029828481204671,
+        "asOf": "2026-12-18",
+        "ma12": 1.3770806040512151,
+        "ma7y": 1.2146495536734772,
+        "vs12": 1.8809533728854029,
+        "vs7": 15.505154871823864,
         "points": [
           {
             "date": "2016-01-29",
@@ -8253,8 +8056,8 @@
             "value": 1.3759801607157705
           },
           {
-            "date": "2026-12-17",
-            "value": 1.4068973693614266
+            "date": "2026-12-18",
+            "value": 1.4029828481204671
           }
         ],
         "emptyReason": null,
@@ -8267,12 +8070,12 @@
         "right": "USDRUB",
         "meaning": "Индекс в долларовом выражении (кросс с курсом ЦБ R01235). Растёт — рублёвые акции обгоняют ослабление валюты.",
         "mode": "режим снижения риска",
-        "last": 26.368190266698043,
-        "asOf": "2026-12-17",
-        "ma12": 31.571938013769334,
-        "ma7y": 36.92604148593571,
-        "vs12": -16.482192967697458,
-        "vs7": -28.591884736030842,
+        "last": 26.127571285174316,
+        "asOf": "2026-12-18",
+        "ma12": 31.553428861344432,
+        "ma7y": 36.92321067438837,
+        "vs12": -17.19577799298143,
+        "vs7": -29.238084099502228,
         "points": [
           {
             "date": "2016-12-30",
@@ -8755,8 +8558,8 @@
             "value": 28.427361522342633
           },
           {
-            "date": "2026-12-17",
-            "value": 26.368190266698043
+            "date": "2026-12-18",
+            "value": 26.127571285174316
           }
         ],
         "emptyReason": null,
@@ -8769,12 +8572,12 @@
         "right": "USDRUB",
         "meaning": "ОФЗ против доллара. Растёт — госдолг держит стоимость лучше, чем валютная «подушка».",
         "mode": "режим снижения риска",
-        "last": 1.3103168390062099,
-        "asOf": "2026-12-17",
-        "ma12": 1.455754498108555,
-        "ma7y": 1.6493320970037477,
-        "vs12": -9.990534756465506,
-        "vs7": -20.55469960315503,
+        "last": 1.3015517763059943,
+        "asOf": "2026-12-18",
+        "ma12": 1.455080262516231,
+        "ma7y": 1.649228978619039,
+        "vs12": -10.551203955219899,
+        "vs7": -21.08119653610306,
         "points": [
           {
             "date": "2016-12-30",
@@ -9257,8 +9060,8 @@
             "value": 1.3520806289289828
           },
           {
-            "date": "2026-12-17",
-            "value": 1.3103168390062099
+            "date": "2026-12-18",
+            "value": 1.3015517763059943
           }
         ],
         "emptyReason": null,
@@ -9271,12 +9074,12 @@
         "right": "SPLICE",
         "meaning": "Взвешенный индекс HY+BBB против 5л+3л корпоратов с коэффициентами SPLICE_K. Это реконструкция весов, не котировка одной бумаги.",
         "mode": "режим снижения риска",
-        "last": 0.8967522288861469,
+        "last": 0.8941227680025318,
         "asOf": "2026-12-01",
-        "ma12": 1.0476254206308822,
-        "ma7y": 1.053584540162868,
-        "vs12": -14.401444330539354,
-        "vs7": -14.885593447724402,
+        "ma12": 1.047406298890581,
+        "ma7y": 1.0535469764359593,
+        "vs12": -14.634581733030256,
+        "vs7": -15.132140473958092,
         "points": [
           {
             "date": "2021-03-01",
@@ -9556,7 +9359,7 @@
           },
           {
             "date": "2026-12-01",
-            "value": 0.8967522288861469
+            "value": 0.8941227680025318
           }
         ],
         "emptyReason": null,
@@ -9572,31 +9375,31 @@
     }
   },
   "metrics": {
-    "imoex": 2196.08,
-    "imoexYoy": -20.62,
+    "imoex": 2176.04,
+    "imoexYoy": -21.35,
     "imoexHl": {
       "high": 2912.01,
       "low": 1898.51
     },
     "key": 14,
     "keyEffectiveSince": "2026-07-24",
-    "m2": 12.2,
-    "m2Date": "2026-11-01",
+    "m2": 11.9,
+    "m2Date": "2026-12-01",
     "cpi": 7.28,
     "cpiDate": "2026-11-01",
-    "spread": 4.919999999999999,
+    "spread": 4.819999999999999,
     "spreadMonth": "2026-11-01",
     "real": 6.72,
-    "keyDate": "2026-12-17",
-    "asOf": "2026-12-17",
+    "keyDate": "2026-12-18",
+    "asOf": "2026-12-18",
     "kpis": [
       {
         "id": "imoex",
         "label": "IMOEX",
-        "value": 2196.08,
+        "value": 2176.04,
         "digits": 2,
         "unit": "",
-        "badge": "г/г −20,6%",
+        "badge": "г/г −21,4%",
         "hint": "H/L: 2 912 / 1 899",
         "tone": "bad"
       },
@@ -9612,10 +9415,10 @@
       {
         "id": "m2",
         "label": "М2 г/г",
-        "value": 12.2,
+        "value": 11.9,
         "digits": 1,
         "unit": "%",
-        "hint": "на 2026-11-01",
+        "hint": "на 2026-12-01",
         "tone": "good"
       },
       {
@@ -9630,7 +9433,7 @@
       {
         "id": "spread",
         "label": "Спред М2−ИПЦ",
-        "value": 4.919999999999999,
+        "value": 4.819999999999999,
         "digits": 1,
         "unit": "п.п.",
         "hint": "общий месяц ноябрь 2026 · Вспомогательный; не отменяет режим по ставке / ключу",
@@ -9642,7 +9445,7 @@
         "value": 6.72,
         "digits": 1,
         "unit": "п.п.",
-        "hint": "Жёсткость ДКП = ключевая ставка − ИПЦ · ключ 17.12.2026 · ИПЦ ноябрь 2026",
+        "hint": "Жёсткость ДКП = ключевая ставка − ИПЦ · ключ 18.12.2026 · ИПЦ ноябрь 2026",
         "tone": "bad"
       }
     ]
@@ -11990,14 +11793,14 @@
       {
         "date": "2026-11-01",
         "imoex": 2338.81,
-        "m2": 12.2,
+        "m2": 12.1,
         "cpi": 7.28,
         "key": 14
       },
       {
         "date": "2026-12-01",
-        "imoex": 2196.08,
-        "m2": null,
+        "imoex": 2176.04,
+        "m2": 11.9,
         "cpi": null,
         "key": 14
       }
@@ -12010,9 +11813,9 @@
     {
       "id": "imoex",
       "label": "IMOEX",
-      "value": 2196.08,
+      "value": 2176.04,
       "unit": "",
-      "extra": -20.62
+      "extra": -21.35
     },
     {
       "id": "key",
@@ -12023,7 +11826,7 @@
     {
       "id": "m2",
       "label": "М2",
-      "value": 12.2,
+      "value": 11.9,
       "unit": "% г/г"
     },
     {
@@ -12039,322 +11842,194 @@
       {
         "date": "2024-02-16",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2024-02-27",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2024-03-22",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2024-04-01",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2024-04-26",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2024-05-13",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2024-06-07",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2024-06-20",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2024-07-26",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2024-08-07",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2024-09-13",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2024-09-25",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2024-10-25",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2024-11-06",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2024-12-20",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2024-12-28",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2025-02-14",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2025-02-26",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2025-03-21",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2025-04-02",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2025-04-25",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2025-05-12",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2025-06-06",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2025-06-20",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2025-07-25",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2025-08-06",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2025-09-12",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2025-09-24",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2025-10-24",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2025-11-06",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2025-12-19",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2025-12-29",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2026-02-13",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2026-02-26",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2026-03-20",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2026-04-01",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2026-04-24",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2026-05-07",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2026-06-19",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2026-07-01",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2026-07-24",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2026-08-05",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2026-09-11",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2026-09-23",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2026-10-23",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2026-11-05",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2026-12-18",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2026-12-30",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2027-02-12",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2027-02-25",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2027-03-19",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2027-03-31",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2027-04-30",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2027-05-14",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2027-06-11",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2027-06-24",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2027-07-30",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2027-08-11",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2027-09-10",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2027-09-22",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2027-10-22",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2027-11-03",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2027-12-17",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2027-12-29",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       }
     ]
   },
@@ -12461,10 +12136,10 @@
         {
           "id": "imoex",
           "title": "IMOEX",
-          "latest": 2196.08,
+          "latest": 2176.04,
           "unit": "пт",
-          "asOf": "2026-12-17",
-          "source": "https://iss.moex.com/iss/engines/stock/markets/index/boards/SNDX/securities/IMOEX.json?iss.meta=off&iss.only=marketdata,securities",
+          "asOf": "2026-12-18",
+          "source": "http://iss.moex.com/iss/engines/stock/markets/index/boards/SNDX/securities/IMOEX.json?iss.meta=off&iss.only=marketdata,securities",
           "points": [
             {
               "date": "1999-01-29",
@@ -13807,13 +13482,13 @@
               "value": 2338.81
             },
             {
-              "date": "2026-12-17",
-              "value": 2196.08
+              "date": "2026-12-18",
+              "value": 2176.04
             }
           ],
           "emptyReason": null,
           "meaning": "Индекс МосБиржи — главный ценовой ориентир российского рынка акций в рублях. Когда безрисковая ставка по депозитам и коротким ОФЗ даёт двузначную реальную доходность, капитал перетекает из акций в инструменты денежного рынка и индекс находится под давлением.",
-          "conclusion": "Индекс МосБиржи за год -20.6% — рынок акций под давлением высоких ставок, широкий переход в акции ещё не подтверждён.",
+          "conclusion": "Индекс МосБиржи за год -21.4% — рынок акций под давлением высоких ставок, широкий переход в акции ещё не подтверждён.",
           "color": "#0C0C0C",
           "showMA": true,
           "refY": null,
@@ -13830,7 +13505,7 @@
           "title": "Ключевая ставка",
           "latest": 14,
           "unit": "%",
-          "asOf": "2026-12-17",
+          "asOf": "2026-12-18",
           "source": "www.cbr.ru SOAP KeyRate",
           "points": [
             {
@@ -23896,6 +23571,10 @@
             {
               "date": "2026-12-17",
               "value": 14
+            },
+            {
+              "date": "2026-12-18",
+              "value": 14
             }
           ],
           "emptyReason": null,
@@ -23915,9 +23594,9 @@
         {
           "id": "m2",
           "title": "М2 г/г",
-          "latest": 12.2,
+          "latest": 11.9,
           "unit": "%",
-          "asOf": "2026-11-01",
+          "asOf": "2026-12-01",
           "source": "https://cbr.ru/vfs/statistics/credit_statistics/monetary_agg.xlsx",
           "points": [
             {
@@ -25114,18 +24793,22 @@
             },
             {
               "date": "2026-11-01",
-              "value": 12.2
+              "value": 12.1
+            },
+            {
+              "date": "2026-12-01",
+              "value": 11.9
             }
           ],
           "emptyReason": null,
           "meaning": "Годовой темп роста рублёвой денежной массы М2 показывает объём новой ликвидности в экономике и на счетах граждан и компаний. Темпы выше 10% формируют отложенный спрос на активы (когда ставки пойдут вниз), но сами по себе не отменяют жёсткость текущей ключевой ставки.",
-          "conclusion": "Денежная масса М2 растёт на 12.2% г/г — в финансовой системе сохраняется высокий запас рублёвой ликвидности (справочный индикатор, не блокирует сигнал по ставке).",
+          "conclusion": "Денежная масса М2 растёт на 11.9% г/г — в финансовой системе сохраняется высокий запас рублёвой ликвидности (справочный индикатор, не блокирует сигнал по ставке).",
           "color": "#379A8B",
           "showMA": true,
           "refY": null,
           "refLabel": null,
           "maIncomplete": false,
-          "span": 298,
+          "span": 299,
           "tone": "good",
           "toneLabel": null,
           "toneWord": "спокойно",
@@ -26497,7 +26180,7 @@
         {
           "id": "spread",
           "title": "Спред М2 − ИПЦ",
-          "latest": 4.919999999999999,
+          "latest": 4.819999999999999,
           "unit": "п.п.",
           "asOf": "2026-11-01",
           "source": "М2 ЦБ минус ИПЦ Росстата",
@@ -27696,12 +27379,12 @@
             },
             {
               "date": "2026-11-01",
-              "value": 4.919999999999999
+              "value": 4.819999999999999
             }
           ],
           "emptyReason": null,
           "meaning": "Прирост реальной денежной массы (темп М2 минус инфляция). Вспомогательный индикатор: положительный спред означает, что денежное предложение обгоняет рост цен и копит ликвидность на депозитах, но не отменяет режим по реальной ставке и ключевой ставке.",
-          "conclusion": "Реальный прирост денежной массы составляет 4.9 п.п. за ноябрь 2026 — ликвидность накапливается быстрее инфляции (справочно, не блокер полного режима принятия риска).",
+          "conclusion": "Реальный прирост денежной массы составляет 4.8 п.п. за ноябрь 2026 — ликвидность накапливается быстрее инфляции (справочно, не блокер полного режима принятия риска).",
           "color": "#379A8B",
           "showMA": true,
           "refY": null,
@@ -27718,7 +27401,7 @@
           "title": "Реальная ставка",
           "latest": 6.72,
           "unit": "п.п.",
-          "asOf": "2026-12-17",
+          "asOf": "2026-12-18",
           "source": "Ключ SOAP минус ИПЦ Росстата",
           "points": [
             {
@@ -28221,9 +27904,9 @@
     {
       "id": "makro",
       "kicker": "Сводка фазы цикла",
-      "title": "ПОЗДНИЙ ЦИКЛ · CRS = -0,06",
-      "conclusion": "Потребительский спрос и ликвидность растут (розница +3.9%, М2 +12.2%), жёсткая ДКП смягчается (real rate +6.7 п.п.), инвестактивность остаётся слабой (HCV −7.2% г/г, за 11М −15.2%), 4 положительных индикатора, 4 отрицательных индикатора.",
-      "summary": "Потребительский спрос и ликвидность растут (розница +3.9%, М2 +12.2%), жёсткая ДКП смягчается (real rate +6.7 п.п.), инвестактивность остаётся слабой (HCV −7.2% г/г, за 11М −15.2%), 4 положительных индикатора, 4 отрицательных индикатора.",
+      "title": "ПОЗДНИЙ ЦИКЛ · CRS = -0,07",
+      "conclusion": "Потребительский спрос и ликвидность растут (розница +3.9%, М2 +11.9%), жёсткая ДКП смягчается (real rate +6.7 п.п.), инвестактивность остаётся слабой (HCV −7.2% г/г, за 11М −15.2%), 4 положительных индикатора, 4 отрицательных индикатора.",
+      "summary": "Потребительский спрос и ликвидность растут (розница +3.9%, М2 +11.9%), жёсткая ДКП смягчается (real rate +6.7 п.п.), инвестактивность остаётся слабой (HCV −7.2% г/г, за 11М −15.2%), 4 положительных индикатора, 4 отрицательных индикатора.",
       "cards": [
         {
           "id": "gdp",
@@ -29436,9 +29119,9 @@
         {
           "id": "macro_m2",
           "title": "Денежная масса M2",
-          "latest": 12.2,
+          "latest": 11.9,
           "unit": "%",
-          "asOf": "2026-11-01",
+          "asOf": "2026-12-01",
           "source": "https://cbr.ru/vfs/statistics/credit_statistics/monetary_agg.xlsx · live ЦБ",
           "points": [
             {
@@ -30635,25 +30318,29 @@
             },
             {
               "date": "2026-11-01",
-              "value": 12.2
+              "value": 12.1
+            },
+            {
+              "date": "2026-12-01",
+              "value": 11.9
             }
           ],
           "emptyReason": null,
           "meaning": "Рублёвая денежная масса М2 (% г/г) показывает, какими темпами в экономику поступает ликвидность через бюджет и кредит. Быстрый рост М2 создаёт денежный навес для депозитов и финансовых активов, но при перегреве спроса тормозит снижение инфляции.",
-          "conclusion": "Сейчас выше средней за 12 месяцев, но пока ниже 7-летней — наметилось раннее восстановление после спада.",
+          "conclusion": "Сейчас показатель ниже обеих средних (12м и 7 лет) — фон негативный: цикл охлаждается под давлением высоких ставок, что сдерживает прибыль циклических компаний.",
           "color": "#B8860B",
           "showMA": true,
           "refY": null,
           "refLabel": null,
           "maIncomplete": false,
-          "span": 298,
+          "span": 299,
           "tone": "warn",
           "toneLabel": "наблюдение",
           "toneWord": null,
           "padRight": true,
           "category": "monetary",
           "sourceUrl": "https://www.cbr.ru/statistics/macro_itm/dkfs/monetary_agg/",
-          "periodLabel": "окт'26"
+          "periodLabel": "ноя'26"
         },
         {
           "id": "sberbank",
@@ -30878,7 +30565,7 @@
           "category": "banking",
           "sourceUrl": "https://www.cbr.ru/hd_base/KeyRate/",
           "periodLabel": "Q4'26*",
-          "releaseNote": "Текущий квартал рассчитан предварительно по опубликованным помесячным отчётам РСБУ Сбербанка (окт'26, ноя'26). Полный помесячный разбор доступен во вкладке «Сбер».",
+          "releaseNote": "Текущий квартал рассчитан предварительно по опубликованным помесячным отчётам РСБУ Сбербанка (ноя'26). Полный помесячный разбор доступен во вкладке «Сбер».",
           "secondary": {
             "name": "Ключевая ставка",
             "points": [
@@ -35783,81 +35470,57 @@
       "id": "stavka",
       "kicker": "ИНДИКАТОР · СТАВКА ЦБ РФ · ОЖИДАНИЯ РЫНКА В СРАВНЕНИИ С КОНСЕНСУСОМ",
       "title": "Прогноз ключевой ставки: рынок в сравнении с консенсусом",
-      "conclusion": "рынок осторожнее · Δ 100 б.п.",
+      "conclusion": "нет данных",
       "cards": [],
       "keyRate": {
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "current": {
           "keyRate": 14,
           "effectiveSince": "2026-07-24",
-          "ruonia": 13.95,
-          "rusfar": 13.78,
+          "ruonia": 13.87,
+          "rusfar": 13.8,
           "isLive": true
         },
         "nextMeeting": {
-          "date": "2026-12-18",
+          "date": "2027-02-12",
           "type": "заседание",
-          "daysUntil": 0,
+          "daysUntil": 55,
           "isAnchor": false
         },
+        "calendarVerified": true,
+        "marketReady": false,
         "marketImplied": {
-          "y3m": 14.5597,
-          "y6m": 14.3146,
-          "y9m": 14.3001,
-          "y1y": 14.4162,
-          "rusfar": 13.78,
-          "nextMeetingRate": 14.5,
-          "nextMeetingChangeBps": 50,
-          "horizon3m": 14.5597,
-          "horizon6m": 14.3146,
-          "horizon9m": 14.3001,
-          "horizon12m": 14.4162,
-          "emptyReason": null
+          "y3m": null,
+          "y6m": null,
+          "y9m": null,
+          "y1y": null,
+          "rusfar": 13.8,
+          "nextMeetingRate": null,
+          "nextMeetingChangeBps": null,
+          "horizon3m": null,
+          "horizon6m": null,
+          "horizon9m": null,
+          "horizon12m": null,
+          "emptyReason": "Для расчёта нужны данные о ставке и доходностях ОФЗ после последнего заседания."
         },
         "consensus": {
-          "nextMeetingRate": 13.5,
-          "nextMeetingChangeBps": -50,
-          "yearEnd2026": 13.75,
-          "source": "sbercib.ru/publication/prognoz-klyuchevoi-stavki-na-2026-god",
-          "emptyReason": null
+          "nextMeetingRate": null,
+          "nextMeetingChangeBps": null,
+          "yearEnd2026": null,
+          "source": null,
+          "emptyReason": "Нет актуального прогноза SberCIB на следующее заседание."
         },
         "signal": {
-          "divergenceBps": 100,
-          "color": "red",
-          "label": "рынок осторожнее",
-          "detail": "есть пространство для пересчёта вверх под dovish surprise",
-          "emptyReason": null
+          "divergenceBps": null,
+          "color": "neutral",
+          "text": "нет implied",
+          "label": "нет данных",
+          "emptyReason": "нет рыночного implied из ZCYC"
         },
         "probabilities": {
-          "items": [
-            {
-              "bps": -100,
-              "probability": 6.156801829304064e-8
-            },
-            {
-              "bps": -75,
-              "probability": 0.000010960634958686045
-            },
-            {
-              "bps": -50,
-              "probability": 0.0007430947080777916
-            },
-            {
-              "bps": -25,
-              "probability": 0.019372058961427612
-            },
-            {
-              "bps": 0,
-              "probability": 0.19640253519880943
-            },
-            {
-              "bps": 25,
-              "probability": 0.7834712889287082
-            }
-          ],
+          "items": [],
           "sigmaBps": 25,
-          "emptyReason": null,
-          "label": "модель (σ=25 bps), не официальный ряд"
+          "emptyReason": "нет implied move для модели вероятностей"
         },
         "spreadSeries": [
           {
@@ -36701,73 +36364,54 @@
             "spread": 0.15
           },
           {
-            "date": "2026-12-16",
-            "ruonia": 13.95,
+            "date": "2026-12-17",
+            "ruonia": 13.87,
             "keyRate": 14,
-            "spreadBps": -5,
-            "spread": -0.05
+            "spreadBps": -13,
+            "spread": -0.13
           }
         ],
-        "spreadRuoniaKey": -5,
+        "spreadRuoniaKey": -13,
         "path": {
           "market": [
             {
               "label": "Сегодня",
-              "date": "2026-12-18",
+              "date": "2026-12-19",
               "rate": 14,
               "series": "implied"
             },
             {
               "label": "Заседание",
-              "date": "2026-12-18",
-              "rate": 14.5,
+              "date": "2027-02-12",
+              "rate": null,
               "series": "implied"
             },
             {
               "label": "3М",
               "date": null,
-              "rate": 14.5597,
+              "rate": null,
               "series": "implied"
             },
             {
               "label": "6М",
               "date": null,
-              "rate": 14.3146,
+              "rate": null,
               "series": "implied"
             },
             {
               "label": "9М",
               "date": null,
-              "rate": 14.3001,
+              "rate": null,
               "series": "implied"
             },
             {
               "label": "1Г",
               "date": null,
-              "rate": 14.4162,
+              "rate": null,
               "series": "implied"
             }
           ],
-          "consensus": [
-            {
-              "label": "Сегодня",
-              "date": "2026-12-18",
-              "rate": 14,
-              "series": "consensus"
-            },
-            {
-              "label": "Заседание",
-              "date": "2026-12-18",
-              "rate": 13.5,
-              "series": "consensus"
-            },
-            {
-              "label": "Дек'26",
-              "date": "2026-12-01",
-              "rate": 13.75,
-              "series": "consensus"
-            }
-          ]
+          "consensus": []
         },
         "rateHistory": [
           {
@@ -42073,6 +41717,12 @@
             "rate": 14,
             "change": 0,
             "shortDate": "26-12"
+          },
+          {
+            "date": "2026-12-18",
+            "rate": 14,
+            "change": 0,
+            "shortDate": "26-12"
           }
         ],
         "meetings": [
@@ -42080,394 +41730,234 @@
             "date": "2024-02-16",
             "type": "заседание",
             "source": "https://cbr.ru/dkp/cal_mp/",
-            "status": "past"
-          },
-          {
-            "date": "2024-02-27",
-            "type": "заседание",
-            "source": "https://cbr.ru/dkp/cal_mp/",
+            "isRateDecision": true,
             "status": "past"
           },
           {
             "date": "2024-03-22",
             "type": "заседание",
             "source": "https://cbr.ru/dkp/cal_mp/",
-            "status": "past"
-          },
-          {
-            "date": "2024-04-01",
-            "type": "заседание",
-            "source": "https://cbr.ru/dkp/cal_mp/",
+            "isRateDecision": true,
             "status": "past"
           },
           {
             "date": "2024-04-26",
             "type": "заседание",
             "source": "https://cbr.ru/dkp/cal_mp/",
-            "status": "past"
-          },
-          {
-            "date": "2024-05-13",
-            "type": "заседание",
-            "source": "https://cbr.ru/dkp/cal_mp/",
+            "isRateDecision": true,
             "status": "past"
           },
           {
             "date": "2024-06-07",
             "type": "заседание",
             "source": "https://cbr.ru/dkp/cal_mp/",
-            "status": "past"
-          },
-          {
-            "date": "2024-06-20",
-            "type": "заседание",
-            "source": "https://cbr.ru/dkp/cal_mp/",
+            "isRateDecision": true,
             "status": "past"
           },
           {
             "date": "2024-07-26",
             "type": "заседание",
             "source": "https://cbr.ru/dkp/cal_mp/",
-            "status": "past"
-          },
-          {
-            "date": "2024-08-07",
-            "type": "заседание",
-            "source": "https://cbr.ru/dkp/cal_mp/",
+            "isRateDecision": true,
             "status": "past"
           },
           {
             "date": "2024-09-13",
             "type": "заседание",
             "source": "https://cbr.ru/dkp/cal_mp/",
-            "status": "past"
-          },
-          {
-            "date": "2024-09-25",
-            "type": "заседание",
-            "source": "https://cbr.ru/dkp/cal_mp/",
+            "isRateDecision": true,
             "status": "past"
           },
           {
             "date": "2024-10-25",
             "type": "заседание",
             "source": "https://cbr.ru/dkp/cal_mp/",
-            "status": "past"
-          },
-          {
-            "date": "2024-11-06",
-            "type": "заседание",
-            "source": "https://cbr.ru/dkp/cal_mp/",
+            "isRateDecision": true,
             "status": "past"
           },
           {
             "date": "2024-12-20",
             "type": "заседание",
             "source": "https://cbr.ru/dkp/cal_mp/",
-            "status": "past"
-          },
-          {
-            "date": "2024-12-28",
-            "type": "заседание",
-            "source": "https://cbr.ru/dkp/cal_mp/",
+            "isRateDecision": true,
             "status": "past"
           },
           {
             "date": "2025-02-14",
             "type": "заседание",
             "source": "https://cbr.ru/dkp/cal_mp/",
-            "status": "past"
-          },
-          {
-            "date": "2025-02-26",
-            "type": "заседание",
-            "source": "https://cbr.ru/dkp/cal_mp/",
+            "isRateDecision": true,
             "status": "past"
           },
           {
             "date": "2025-03-21",
             "type": "заседание",
             "source": "https://cbr.ru/dkp/cal_mp/",
-            "status": "past"
-          },
-          {
-            "date": "2025-04-02",
-            "type": "заседание",
-            "source": "https://cbr.ru/dkp/cal_mp/",
+            "isRateDecision": true,
             "status": "past"
           },
           {
             "date": "2025-04-25",
             "type": "заседание",
             "source": "https://cbr.ru/dkp/cal_mp/",
-            "status": "past"
-          },
-          {
-            "date": "2025-05-12",
-            "type": "заседание",
-            "source": "https://cbr.ru/dkp/cal_mp/",
+            "isRateDecision": true,
             "status": "past"
           },
           {
             "date": "2025-06-06",
             "type": "заседание",
             "source": "https://cbr.ru/dkp/cal_mp/",
-            "status": "past"
-          },
-          {
-            "date": "2025-06-20",
-            "type": "заседание",
-            "source": "https://cbr.ru/dkp/cal_mp/",
+            "isRateDecision": true,
             "status": "past"
           },
           {
             "date": "2025-07-25",
             "type": "заседание",
             "source": "https://cbr.ru/dkp/cal_mp/",
-            "status": "past"
-          },
-          {
-            "date": "2025-08-06",
-            "type": "заседание",
-            "source": "https://cbr.ru/dkp/cal_mp/",
+            "isRateDecision": true,
             "status": "past"
           },
           {
             "date": "2025-09-12",
             "type": "заседание",
             "source": "https://cbr.ru/dkp/cal_mp/",
-            "status": "past"
-          },
-          {
-            "date": "2025-09-24",
-            "type": "заседание",
-            "source": "https://cbr.ru/dkp/cal_mp/",
+            "isRateDecision": true,
             "status": "past"
           },
           {
             "date": "2025-10-24",
             "type": "заседание",
             "source": "https://cbr.ru/dkp/cal_mp/",
-            "status": "past"
-          },
-          {
-            "date": "2025-11-06",
-            "type": "заседание",
-            "source": "https://cbr.ru/dkp/cal_mp/",
+            "isRateDecision": true,
             "status": "past"
           },
           {
             "date": "2025-12-19",
             "type": "заседание",
             "source": "https://cbr.ru/dkp/cal_mp/",
-            "status": "past"
-          },
-          {
-            "date": "2025-12-29",
-            "type": "заседание",
-            "source": "https://cbr.ru/dkp/cal_mp/",
+            "isRateDecision": true,
             "status": "past"
           },
           {
             "date": "2026-02-13",
             "type": "заседание",
             "source": "https://cbr.ru/dkp/cal_mp/",
-            "status": "past"
-          },
-          {
-            "date": "2026-02-26",
-            "type": "заседание",
-            "source": "https://cbr.ru/dkp/cal_mp/",
+            "isRateDecision": true,
             "status": "past"
           },
           {
             "date": "2026-03-20",
             "type": "заседание",
             "source": "https://cbr.ru/dkp/cal_mp/",
-            "status": "past"
-          },
-          {
-            "date": "2026-04-01",
-            "type": "заседание",
-            "source": "https://cbr.ru/dkp/cal_mp/",
+            "isRateDecision": true,
             "status": "past"
           },
           {
             "date": "2026-04-24",
             "type": "заседание",
             "source": "https://cbr.ru/dkp/cal_mp/",
-            "status": "past"
-          },
-          {
-            "date": "2026-05-07",
-            "type": "заседание",
-            "source": "https://cbr.ru/dkp/cal_mp/",
+            "isRateDecision": true,
             "status": "past"
           },
           {
             "date": "2026-06-19",
             "type": "заседание",
             "source": "https://cbr.ru/dkp/cal_mp/",
-            "status": "past"
-          },
-          {
-            "date": "2026-07-01",
-            "type": "заседание",
-            "source": "https://cbr.ru/dkp/cal_mp/",
+            "isRateDecision": true,
             "status": "past"
           },
           {
             "date": "2026-07-24",
             "type": "заседание",
             "source": "https://cbr.ru/dkp/cal_mp/",
-            "status": "past"
-          },
-          {
-            "date": "2026-08-05",
-            "type": "заседание",
-            "source": "https://cbr.ru/dkp/cal_mp/",
+            "isRateDecision": true,
             "status": "past"
           },
           {
             "date": "2026-09-11",
             "type": "заседание",
             "source": "https://cbr.ru/dkp/cal_mp/",
-            "status": "past"
-          },
-          {
-            "date": "2026-09-23",
-            "type": "заседание",
-            "source": "https://cbr.ru/dkp/cal_mp/",
+            "isRateDecision": true,
             "status": "past"
           },
           {
             "date": "2026-10-23",
             "type": "заседание",
             "source": "https://cbr.ru/dkp/cal_mp/",
-            "status": "past"
-          },
-          {
-            "date": "2026-11-05",
-            "type": "заседание",
-            "source": "https://cbr.ru/dkp/cal_mp/",
+            "isRateDecision": true,
             "status": "past"
           },
           {
             "date": "2026-12-18",
             "type": "заседание",
             "source": "https://cbr.ru/dkp/cal_mp/",
-            "status": "next"
-          },
-          {
-            "date": "2026-12-30",
-            "type": "заседание",
-            "source": "https://cbr.ru/dkp/cal_mp/",
-            "status": "future"
+            "isRateDecision": true,
+            "status": "past"
           },
           {
             "date": "2027-02-12",
             "type": "заседание",
             "source": "https://cbr.ru/dkp/cal_mp/",
-            "status": "future"
-          },
-          {
-            "date": "2027-02-25",
-            "type": "заседание",
-            "source": "https://cbr.ru/dkp/cal_mp/",
-            "status": "future"
+            "isRateDecision": true,
+            "status": "next"
           },
           {
             "date": "2027-03-19",
             "type": "заседание",
             "source": "https://cbr.ru/dkp/cal_mp/",
-            "status": "future"
-          },
-          {
-            "date": "2027-03-31",
-            "type": "заседание",
-            "source": "https://cbr.ru/dkp/cal_mp/",
+            "isRateDecision": true,
             "status": "future"
           },
           {
             "date": "2027-04-30",
             "type": "заседание",
             "source": "https://cbr.ru/dkp/cal_mp/",
-            "status": "future"
-          },
-          {
-            "date": "2027-05-14",
-            "type": "заседание",
-            "source": "https://cbr.ru/dkp/cal_mp/",
+            "isRateDecision": true,
             "status": "future"
           },
           {
             "date": "2027-06-11",
             "type": "заседание",
             "source": "https://cbr.ru/dkp/cal_mp/",
-            "status": "future"
-          },
-          {
-            "date": "2027-06-24",
-            "type": "заседание",
-            "source": "https://cbr.ru/dkp/cal_mp/",
+            "isRateDecision": true,
             "status": "future"
           },
           {
             "date": "2027-07-30",
             "type": "заседание",
             "source": "https://cbr.ru/dkp/cal_mp/",
-            "status": "future"
-          },
-          {
-            "date": "2027-08-11",
-            "type": "заседание",
-            "source": "https://cbr.ru/dkp/cal_mp/",
+            "isRateDecision": true,
             "status": "future"
           },
           {
             "date": "2027-09-10",
             "type": "заседание",
             "source": "https://cbr.ru/dkp/cal_mp/",
-            "status": "future"
-          },
-          {
-            "date": "2027-09-22",
-            "type": "заседание",
-            "source": "https://cbr.ru/dkp/cal_mp/",
+            "isRateDecision": true,
             "status": "future"
           },
           {
             "date": "2027-10-22",
             "type": "заседание",
             "source": "https://cbr.ru/dkp/cal_mp/",
-            "status": "future"
-          },
-          {
-            "date": "2027-11-03",
-            "type": "заседание",
-            "source": "https://cbr.ru/dkp/cal_mp/",
+            "isRateDecision": true,
             "status": "future"
           },
           {
             "date": "2027-12-17",
             "type": "заседание",
             "source": "https://cbr.ru/dkp/cal_mp/",
-            "status": "future"
-          },
-          {
-            "date": "2027-12-29",
-            "type": "заседание",
-            "source": "https://cbr.ru/dkp/cal_mp/",
+            "isRateDecision": true,
             "status": "future"
           }
         ],
         "sources": {
           "keyRate": "www.cbr.ru SOAP KeyRate",
-          "zcyc": "https://iss.moex.com/iss/engines/stock/zcyc.json?iss.meta=off",
+          "zcyc": "http://iss.moex.com/iss/engines/stock/zcyc.json?iss.meta=off",
           "rusfar": "MOEX ISS history RUSFAR MMIX limit=100",
           "ruonia": "www.cbr.ru SOAP Ruonia",
           "meetings": "https://cbr.ru/dkp/cal_mp/",
-          "consensus": "sbercib.ru/publication/prognoz-klyuchevoi-stavki-na-2026-god"
+          "consensus": null
         }
       }
     },
@@ -42475,12 +41965,12 @@
       "id": "nedvizhimost",
       "kicker": "Недвижимость",
       "title": "Недвижимость: Москва и Красноярск",
-      "conclusion": "Красноярск (коммерческая, дек'26): ПСН 116 083 ₽/м², доходность 9.2% годовых. Москва (коммерческая, июн'26): доходность 9.0% годовых. Жильё Красноярска: вторичка 147 768 ₽/м², арендная доходность 3.9% годовых. На фоне ключевой ставки 14.0% облигации и фонды денежного рынка выигрывают по текущему денежному потоку, тогда как коммерческий стрит-ритейл интереснее жилых квартир за счёт более высокой ренты и индексации договоров.",
+      "conclusion": "Красноярск (коммерческая, дек'26): ПСН 118 200 ₽/м², доходность 9.1% годовых. Москва (коммерческая, июн'26): доходность 9.0% годовых. Жильё Красноярска: вторичка 147 065 ₽/м², арендная доходность 3.8% годовых. Цены предложения не равны ценам сделок. Если месяцы наблюдения различаются, сравнивайте города по общей части графиков.",
       "cards": [
         {
           "id": "krsk_comm_price",
           "title": "Красноярск — цены коммерческой недвижимости",
-          "latest": 116083.4,
+          "latest": 118200.1,
           "unit": "₽/м²",
           "asOf": "2026-12-01",
           "source": "Restate (krasnoyarsk.restate.ru) · ежемесячный мониторинг цен продажи",
@@ -42823,12 +42313,12 @@
             },
             {
               "date": "2026-12-01",
-              "value": 116083.4
+              "value": 118200.1
             }
           ],
           "emptyReason": null,
           "meaning": "Средние цены предложения по коммерческой недвижимости Красноярска (помещения свободного назначения и стрит-ритейл, ₽/м², вторая линия — торговые площади). Рост стоимости квадратного метра отражает спрос малого и среднего бизнеса на собственные площади и защиту капитала от инфляции.",
-          "conclusion": "дек'26: ПСН 116 083 ₽/м² (-5.8% г/г), торговые площади 88 051 ₽/м², офисы 127 160 ₽/м², склады и производство 33 372 ₽/м². Сегмент сохраняет устойчивость как инструмент защиты от инфляции.",
+          "conclusion": "дек'26: ПСН 118 200 ₽/м² (-4.1% г/г), торговые площади 88 017 ₽/м², офисы 130 120 ₽/м², склады и производство 33 391 ₽/м². Сегмент сохраняет устойчивость как инструмент защиты от инфляции.",
           "color": "#1D4E89",
           "showMA": true,
           "refY": null,
@@ -43181,7 +42671,7 @@
               },
               {
                 "date": "2026-12-01",
-                "value": 88050.7
+                "value": 88017.3
               }
             ]
           },
@@ -43191,7 +42681,7 @@
         {
           "id": "krsk_comm_yield",
           "title": "Красноярск — доходность коммерческой недвижимости",
-          "latest": 9.24,
+          "latest": 9.05,
           "unit": "% год.",
           "asOf": "2026-12-01",
           "source": "Restate (krasnoyarsk.restate.ru) · годовая аренда к цене продажи",
@@ -43534,12 +43024,12 @@
             },
             {
               "date": "2026-12-01",
-              "value": 9.24
+              "value": 9.05
             }
           ],
           "emptyReason": null,
           "meaning": "Валовая арендная доходность коммерческих помещений Красноярска (% годовых = 12 мес. аренды / цена м²; вторая линия — офисные помещения). Для инвестора это ориентир текущего денежного потока без учёта роста цены самого объекта: пока ставка ЦБ выше рентной доходности, покупка с кредитным плечом невыгодна.",
-          "conclusion": "дек'26: ПСН 9.2% годовых, офисы 7.5%, торговые 19.1%. Текущий рентный поток ниже ключевой ставки (14.0%), поэтому облигации и фонды денежного рынка дают больше текущей доходности, а коммерческий метр работает на длинную индексацию к инфляции.",
+          "conclusion": "дек'26: ПСН 9.1% годовых, офисы 7.4%, торговые 17.1%. Разница со ставкой ЦБ (14%) составляет −4,9 п.п. Расходы и простой уменьшают доход от аренды.",
           "color": "#0F766E",
           "showMA": true,
           "refY": null,
@@ -43840,7 +43330,7 @@
               },
               {
                 "date": "2026-12-01",
-                "value": 7.53
+                "value": 7.39
               }
             ]
           },
@@ -44197,17 +43687,17 @@
             }
           ],
           "emptyReason": null,
-          "meaning": "Арендная доходность офисных и коммерческих помещений Москвы (% годовых). Столичный рынок ликвиднее регионального, но при жёсткой политике Банка России премия к ОФЗ отрицательная — крупный капитал предпочитает фиксировать высокую купонную доходность в облигациях.",
-          "conclusion": "июн'26: 9.0% годовых (средняя аренда 3 549 ₽/м² в месяц). Доходность сопоставима с Красноярском (9.2%) и заметно уступает коротким ОФЗ и депозитам при ставке 14.0%.",
+          "meaning": "Годовая аренда как доля цены помещения. Сравнивайте города за один месяц, учитывая простой, налоги и ремонт.",
+          "conclusion": "июн'26: 9.0% годовых (средняя аренда 3 549 ₽/м² в месяц). В Красноярске за тот же месяц доходность помещений свободного назначения составила 8,9%.",
           "color": "#0F766E",
           "showMA": true,
           "refY": null,
           "refLabel": null,
           "maIncomplete": false,
           "span": 84,
-          "tone": "warn",
+          "tone": "none",
           "toneLabel": null,
-          "toneWord": "внимание",
+          "toneWord": null,
           "padRight": true,
           "digits": 1,
           "sourceUrl": "https://msk.restate.ru/graph/ceny-prodazhi-kommercheskoy/"
@@ -44563,7 +44053,7 @@
           ],
           "emptyReason": null,
           "meaning": "Средняя цена предложения коммерческих и офисных площадей Москвы (₽/м²). Отражает инвестиционный спрос бизнеса и частных капиталов в столице: ускорение роста м² поддерживает баланс девелоперов и залоговую стоимость активов банков.",
-          "conclusion": "июн'26: 474 306 ₽/м² (+9.7% г/г). Столичный квадратный метр в 4,1 раза дороже красноярского ПСН при близкой рентной доходности.",
+          "conclusion": "июн'26: 474 306 ₽/м² (+9.7% г/г). В Красноярске в том же месяце за помещения свободного назначения просили 120 495 ₽/м².",
           "color": "#1D4E89",
           "showMA": true,
           "refY": null,
@@ -44580,7 +44070,7 @@
         {
           "id": "krsk_price",
           "title": "Красноярск — цены на жильё (вторичка и новостройки)",
-          "latest": 147767.5,
+          "latest": 147064.7,
           "unit": "₽/м²",
           "asOf": "2026-12-01",
           "source": "Restate (krasnoyarsk.restate.ru) · сверка с Росстатом / ЕМИСС 31452",
@@ -44923,12 +44413,12 @@
             },
             {
               "date": "2026-12-01",
-              "value": 147767.5
+              "value": 147064.7
             }
           ],
           "emptyReason": null,
           "meaning": "Помесячная динамика цен предложения на вторичном рынке и в новостройках Красноярска (₽/м², Restate) со сверкой против официального квартального ряда Росстата/ЕМИСС. При дорогих рыночных ипотечных ставках номинальные цены растут медленнее инфляции и стагнируют в реальном выражении.",
-          "conclusion": "дек'26: вторичка 147 768 ₽/м² (+10.6% г/г), новостройки 139 906 ₽/м²; ориентир Росстата/ЕМИСС по краю (undefined) — 148 571 ₽/м². Дорогая ипотека охлаждает спрос застройщиков.",
+          "conclusion": "дек'26: вторичка 147 065 ₽/м² (+10.1% г/г), новостройки 139 877 ₽/м²; ориентир Росстата по краю за 3 кв. 2026: 148 571 ₽/м². Цена в объявлении может отличаться от цены сделки.",
           "color": "#1D4E89",
           "showMA": true,
           "refY": null,
@@ -45281,7 +44771,7 @@
               },
               {
                 "date": "2026-12-01",
-                "value": 139905.5
+                "value": 139877.3
               }
             ]
           },
@@ -45291,7 +44781,7 @@
         {
           "id": "krsk_yield",
           "title": "Красноярск — арендная доходность жилья",
-          "latest": 3.87,
+          "latest": 3.82,
           "unit": "% год.",
           "asOf": "2026-12-01",
           "source": "Restate (krasnoyarsk.restate.ru) · аренда квартир × 12 / цена м²",
@@ -45634,12 +45124,12 @@
             },
             {
               "date": "2026-12-01",
-              "value": 3.87
+              "value": 3.82
             }
           ],
           "emptyReason": null,
           "meaning": "Годовая доходность сдачи квартиры в долгосрочную аренду в Красноярске (% годовых до расходов и простоев). Позволяет напрямую сравнить инвестиционную квартиру с коммерческим помещением, вкладом и облигациями.",
-          "conclusion": "дек'26: 3.9% годовых (средняя ставка найма ≈ 23 800 ₽/мес. за типовую квартиру 45 м²). Жилая аренда уступает коммерческой недвижимости (9.2%) и более чем вдвое ниже рублёвых ставок денежного рынка (14.0%) — покупка квартиры под сдачу неэффективна как источник текущего дохода.",
+          "conclusion": "дек'26: 3.8% годовых (средняя ставка найма ≈ 23 400 ₽/мес. за типовую квартиру 45 м²). Разница со ставкой ЦБ (14%) составляет −10,2 п.п. Расходы и простой уменьшают доход от аренды.",
           "color": "#8B5CF6",
           "showMA": true,
           "refY": null,
@@ -45664,9 +45154,9 @@
         {
           "id": "imoex_rgbi",
           "title": "IMOEX / RGBI",
-          "latest": 20.123522404471732,
+          "latest": 20.074169741697414,
           "unit": "отн.",
-          "asOf": "2026-12-17",
+          "asOf": "2026-12-18",
           "source": "MOEX ISS history",
           "points": [
             {
@@ -46194,13 +45684,13 @@
               "value": 21.02490111470694
             },
             {
-              "date": "2026-12-17",
-              "value": 20.123522404471732
+              "date": "2026-12-18",
+              "value": 20.074169741697414
             }
           ],
           "emptyReason": null,
           "meaning": "Главный локальный барометр риска: деньги в широкий рынок акций или в длинные ОФЗ. Растёт — акции обгоняют госдолг.",
-          "conclusion": "режим снижения риска: отклонение от годовой средней -6.9%, от 7-летней -12.4%. Капитал уходит в защиту и короткую дюрацию — осторожный сигнал для акций и кредитного риска.",
+          "conclusion": "режим снижения риска: отклонение от годовой средней -7.1%, от 7-летней -12.6%. Капитал уходит в защиту и короткую дюрацию — осторожный сигнал для акций и кредитного риска.",
           "color": "#A81829",
           "showMA": true,
           "refY": null,
@@ -46215,9 +45705,9 @@
         {
           "id": "hy_bbb",
           "title": "RUCBHYTR / RUCBTRBBBNS",
-          "latest": 0.8396856379700021,
+          "latest": 0.8412837872758282,
           "unit": "отн.",
-          "asOf": "2026-12-17",
+          "asOf": "2026-12-18",
           "source": "MOEX ISS history",
           "points": [
             {
@@ -46497,13 +45987,13 @@
               "value": 0.7844282473331081
             },
             {
-              "date": "2026-12-17",
-              "value": 0.8396856379700021
+              "date": "2026-12-18",
+              "value": 0.8412837872758282
             }
           ],
           "emptyReason": null,
           "meaning": "Кредитный аппетит. Растёт — инвесторы готовы держать высокодоходные бумаги против BBB.",
-          "conclusion": "режим снижения риска: отклонение от годовой средней -1.1%, от 7-летней -1.0%. Капитал уходит в защиту и короткую дюрацию — осторожный сигнал для акций и кредитного риска.",
+          "conclusion": "режим снижения риска: отклонение от годовой средней -0.9%, от 7-летней -0.8%. Капитал уходит в защиту и короткую дюрацию — осторожный сигнал для акций и кредитного риска.",
           "color": "#A81829",
           "showMA": true,
           "refY": null,
@@ -46518,9 +46008,9 @@
         {
           "id": "fn_og",
           "title": "MOEXFN / MOEXOG",
-          "latest": 1.4068973693614266,
+          "latest": 1.4029828481204671,
           "unit": "отн.",
-          "asOf": "2026-12-17",
+          "asOf": "2026-12-18",
           "source": "MOEX ISS history",
           "points": [
             {
@@ -47048,13 +46538,13 @@
               "value": 1.3759801607157705
             },
             {
-              "date": "2026-12-17",
-              "value": 1.4068973693614266
+              "date": "2026-12-18",
+              "value": 1.4029828481204671
             }
           ],
           "emptyReason": null,
           "meaning": "Финансы против нефтегаза. Растёт — рынок платит за внутренний финансовый цикл, а не только за сырьё.",
-          "conclusion": "режим принятия риска: отклонение от годовой средней +2.1%, от 7-летней +15.8%. Инвесторы предпочитают более доходные и рискованные активы защитным бумагам — позитивный сигнал для рынка акций.",
+          "conclusion": "режим принятия риска: отклонение от годовой средней +1.9%, от 7-летней +15.5%. Инвесторы предпочитают более доходные и рискованные активы защитным бумагам — позитивный сигнал для рынка акций.",
           "color": "#379A8B",
           "showMA": true,
           "refY": null,
@@ -47069,9 +46559,9 @@
         {
           "id": "imoex_usd",
           "title": "IMOEX / USDRUB",
-          "latest": 26.368190266698043,
+          "latest": 26.127571285174316,
           "unit": "отн.",
-          "asOf": "2026-12-17",
+          "asOf": "2026-12-18",
           "source": "MOEX ISS + ЦБ XML_dynamic R01235",
           "points": [
             {
@@ -47555,13 +47045,13 @@
               "value": 28.427361522342633
             },
             {
-              "date": "2026-12-17",
-              "value": 26.368190266698043
+              "date": "2026-12-18",
+              "value": 26.127571285174316
             }
           ],
           "emptyReason": null,
           "meaning": "Индекс в долларовом выражении (кросс с курсом ЦБ R01235). Растёт — рублёвые акции обгоняют ослабление валюты.",
-          "conclusion": "режим снижения риска: отклонение от годовой средней -16.5%, от 7-летней -28.6%. Капитал уходит в защиту и короткую дюрацию — осторожный сигнал для акций и кредитного риска.",
+          "conclusion": "режим снижения риска: отклонение от годовой средней -17.2%, от 7-летней -29.2%. Капитал уходит в защиту и короткую дюрацию — осторожный сигнал для акций и кредитного риска.",
           "color": "#A81829",
           "showMA": true,
           "refY": null,
@@ -47576,9 +47066,9 @@
         {
           "id": "rgbi_usd",
           "title": "RGBI / USDRUB",
-          "latest": 1.3103168390062099,
+          "latest": 1.3015517763059943,
           "unit": "отн.",
-          "asOf": "2026-12-17",
+          "asOf": "2026-12-18",
           "source": "MOEX ISS + ЦБ XML_dynamic R01235",
           "points": [
             {
@@ -48062,13 +47552,13 @@
               "value": 1.3520806289289828
             },
             {
-              "date": "2026-12-17",
-              "value": 1.3103168390062099
+              "date": "2026-12-18",
+              "value": 1.3015517763059943
             }
           ],
           "emptyReason": null,
           "meaning": "ОФЗ против доллара. Растёт — госдолг держит стоимость лучше, чем валютная «подушка».",
-          "conclusion": "режим снижения риска: отклонение от годовой средней -10.0%, от 7-летней -20.6%. Капитал уходит в защиту и короткую дюрацию — осторожный сигнал для акций и кредитного риска.",
+          "conclusion": "режим снижения риска: отклонение от годовой средней -10.6%, от 7-летней -21.1%. Капитал уходит в защиту и короткую дюрацию — осторожный сигнал для акций и кредитного риска.",
           "color": "#A81829",
           "showMA": true,
           "refY": null,
@@ -48083,7 +47573,7 @@
         {
           "id": "splice_credit",
           "title": "SPLICE кредит / ОФЗ",
-          "latest": 0.8967522288861469,
+          "latest": 0.8941227680025318,
           "unit": "отн.",
           "asOf": "2026-12-01",
           "source": "MOEX ISS · SPLICE_K bb=4.2058 bbb=3.6838 tr5y=4.4365 tr3y=3.6492",
@@ -48366,12 +47856,12 @@
             },
             {
               "date": "2026-12-01",
-              "value": 0.8967522288861469
+              "value": 0.8941227680025318
             }
           ],
           "emptyReason": null,
           "meaning": "Взвешенный индекс HY+BBB против 5л+3л корпоратов с коэффициентами SPLICE_K. Это реконструкция весов, не котировка одной бумаги.",
-          "conclusion": "режим снижения риска: отклонение от годовой средней -14.4%, от 7-летней -14.9%. Капитал уходит в защиту и короткую дюрацию — осторожный сигнал для акций и кредитного риска.",
+          "conclusion": "режим снижения риска: отклонение от годовой средней -14.6%, от 7-летней -15.1%. Капитал уходит в защиту и короткую дюрацию — осторожный сигнал для акций и кредитного риска.",
           "color": "#A81829",
           "showMA": true,
           "refY": null,
@@ -48889,9 +48379,9 @@
         {
           "id": "global_hy_ig",
           "title": "GLOBAL · Высокодоходный / инвестиционный долг США",
-          "latest": 0.5219803035829522,
+          "latest": 0.5247217414552464,
           "unit": "отн.",
-          "asOf": "2026-12-16",
+          "asOf": "2026-12-17",
           "source": "FRED BAMLHYH0A0HYM2TRIV / BAMLCC0A0CMTRIV · совокупный доход корпоративных облигаций США (ICE BofA)",
           "points": [
             {
@@ -49039,13 +48529,13 @@
               "value": 0.5246740265720287
             },
             {
-              "date": "2026-12-16",
-              "value": 0.5219803035829522
+              "date": "2026-12-17",
+              "value": 0.5247217414552464
             }
           ],
           "emptyReason": null,
           "meaning": "Кредитный аппетит на долговом рынке США: совокупный доход высокодоходных корпоративных облигаций к бумагам инвестиционного уровня. Когда линия растёт, бизнес легко рефинансирует долг и кредитные спреды узкие — это поддерживает акции; разворот вниз предупреждает о сжатии ликвидности.",
-          "conclusion": "Нейтрально для рынков: смешанный кредитный сигнал (-0,6% к годовой и +1,4% к 7-летней средней) — аппетит к корпоративному риску умеренный, без явной эйфории или паники.",
+          "conclusion": "Нейтрально для рынков: смешанный кредитный сигнал (-0,1% к годовой и +1,9% к 7-летней средней) — аппетит к корпоративному риску умеренный, без явной эйфории или паники.",
           "color": "#0C0C0C",
           "showMA": true,
           "refY": null,
@@ -49060,9 +48550,9 @@
         {
           "id": "global_btc_gold",
           "title": "GLOBAL · BTC / золото",
-          "latest": 12.27069069895432,
+          "latest": 12.348189825879139,
           "unit": "отн.",
-          "asOf": "2026-12-16",
+          "asOf": "2026-12-17",
           "source": "FRED CBBTCUSD / ЦБ РФ (учётная цена золота / курс доллара США, $/тройская унция)",
           "points": [
             {
@@ -49638,19 +49128,19 @@
               "value": 16.580622537651234
             },
             {
-              "date": "2026-12-16",
-              "value": 12.27069069895432
+              "date": "2026-12-17",
+              "value": 12.348189825879139
             }
           ],
           "emptyReason": null,
           "meaning": "Сравнение главного цифрового риск-актива с классическим защитным металлом: сколько тройских унций золота стоит один биткойн. Устойчивый рост выше средних отражает избыток глобальной ликвидности и спрос на риск; снижение показывает переход капитала в твёрдую защиту.",
-          "conclusion": "Плохо для рынков: 1 биткойн равен 12,3 унции золота (-24,7% к годовой и -36,8% к 7-летней средней) — защитное золото сильнее цифрового риска, капитал страхуется от неопределённости.",
+          "conclusion": "Плохо для рынков: 1 биткойн равен 12,3 унции золота (-24,2% к годовой и -36,4% к 7-летней средней) — защитное золото сильнее цифрового риска, капитал страхуется от неопределённости.",
           "color": "#A81829",
           "showMA": true,
           "refY": null,
           "refLabel": null,
           "maIncomplete": false,
-          "span": 142,
+          "span": 143,
           "tone": "bad",
           "toneLabel": null,
           "toneWord": "стресс",

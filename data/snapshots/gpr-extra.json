@@ -2,6 +2,7 @@
   "status": "ok",
   "source": "https://www.matteoiacoviello.com/gpr_files/data_gpr_export.xls",
   "asOf": "2026-11-01",
+  "staleSeries": [],
   "monthly": [
     {
       "date": "1985-01-01",

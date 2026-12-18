@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "fetchedAt": "2026-12-18T01:01:30.754Z",
+  "fetchedAt": "2026-12-18T23:35:09.008Z",
   "keyRate": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "value": 14
   },
   "keyRateError": null,
@@ -488,13 +488,13 @@
       "value": 14
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "value": 14
     }
   ],
   "usdRub": {
-    "value": 83.2852,
-    "date": "2026-12-18",
+    "value": 83.4458,
+    "date": "2026-12-19",
     "source": "www.cbr.ru XML_daily R01235",
     "usedCache": false,
     "error": null
@@ -3589,9 +3589,9 @@
   },
   "cpiError": null,
   "m2Yoy": {
-    "date": "2026-11-01",
-    "value": 12.2,
-    "cpiYoy": 12.2
+    "date": "2026-12-01",
+    "value": 11.9,
+    "cpiYoy": 11.9
   },
   "m2History": [
     {
@@ -5086,13 +5086,18 @@
     },
     {
       "date": "2026-11-01",
-      "value": 12.2,
-      "cpiYoy": 12.2
+      "value": 12.1,
+      "cpiYoy": 12.1
+    },
+    {
+      "date": "2026-12-01",
+      "value": 11.9,
+      "cpiYoy": 11.9
     }
   ],
   "m0Yoy": {
-    "date": "2026-11-01",
-    "value": 22.1
+    "date": "2026-12-01",
+    "value": 21.6
   },
   "m0History": [
     {
@@ -6290,6 +6295,10 @@
     {
       "date": "2026-11-01",
       "value": 22.1
+    },
+    {
+      "date": "2026-12-01",
+      "value": 21.6
     }
   ],
   "depoRate": {
@@ -6818,7 +6827,7 @@
       "value": 12.19
     }
   ],
-  "depoError": "fetch failed",
+  "depoError": null,
   "transferHistory": [
     {
       "date": "2017-02-01",
@@ -7293,6 +7302,8 @@
       "value": 18.291747997759867
     }
   ],
+  "transferError": null,
+  "m0Error": null,
   "ruonia": {
     "source": "www.cbr.ru SOAP Ruonia",
     "points": [
@@ -7777,8 +7788,8 @@
         "value": 14.15
       },
       {
-        "date": "2026-12-16",
-        "value": 13.95
+        "date": "2026-12-17",
+        "value": 13.87
       }
     ]
   },
@@ -8264,8 +8275,8 @@
       "value": 14.15
     },
     {
-      "date": "2026-12-16",
-      "value": 13.95
+      "date": "2026-12-17",
+      "value": 13.87
     }
   ],
   "ruoniaError": null,
@@ -8275,322 +8286,194 @@
       {
         "date": "2024-02-16",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2024-02-27",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2024-03-22",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2024-04-01",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2024-04-26",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2024-05-13",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2024-06-07",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2024-06-20",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2024-07-26",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2024-08-07",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2024-09-13",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2024-09-25",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2024-10-25",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2024-11-06",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2024-12-20",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2024-12-28",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2025-02-14",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2025-02-26",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2025-03-21",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2025-04-02",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2025-04-25",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2025-05-12",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2025-06-06",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2025-06-20",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2025-07-25",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2025-08-06",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2025-09-12",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2025-09-24",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2025-10-24",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2025-11-06",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2025-12-19",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2025-12-29",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2026-02-13",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2026-02-26",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2026-03-20",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2026-04-01",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2026-04-24",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2026-05-07",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2026-06-19",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2026-07-01",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2026-07-24",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2026-08-05",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2026-09-11",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2026-09-23",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2026-10-23",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2026-11-05",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2026-12-18",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2026-12-30",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2027-02-12",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2027-02-25",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2027-03-19",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2027-03-31",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2027-04-30",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2027-05-14",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2027-06-11",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2027-06-24",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2027-07-30",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2027-08-11",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2027-09-10",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2027-09-22",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2027-10-22",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2027-11-03",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       },
       {
         "date": "2027-12-17",
         "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
-      },
-      {
-        "date": "2027-12-29",
-        "type": "заседание",
-        "source": "https://cbr.ru/dkp/cal_mp/"
+        "source": "https://cbr.ru/dkp/cal_mp/",
+        "isRateDecision": true
       }
     ]
   },
@@ -8600,7 +8483,7 @@
     "source": "sbercib.ru/publication/prognoz-klyuchevoi-stavki-na-2026-god",
     "fetchedAt": "2026-10-26T02:55:39.298Z",
     "error": "SberCIB forecast: не разобрали таблицу месяц→ставка",
-    "lastAttempt": "2026-12-18T01:01:30.450Z"
+    "lastAttempt": "2026-12-18T23:35:08.573Z"
   },
   "depositMax": {
     "source": "https://cbr.ru/vfs/statistics/bank_sector/ibudv/szmdv_202610.xls",
@@ -8613,6 +8496,8 @@
     "m2": "https://cbr.ru/vfs/statistics/credit_statistics/monetary_agg.xlsx",
     "m0": "https://cbr.ru/vfs/statistics/credit_statistics/monetary_agg.xlsx",
     "usd": "www.cbr.ru XML_dynamic R01235",
-    "cny": "www.cbr.ru XML_dynamic R01375"
+    "cny": "www.cbr.ru XML_dynamic R01375",
+    "deposit": "https://www.cbr.ru/dataservice/data?y1=2016&y2=2026&publicationId=18&datasetId=37&measureId=2",
+    "transfer": "https://www.cbr.ru/dataservice/data?y1=2016&y2=2026&publicationId=5&datasetId=6&measureId=-1 · переводные депозиты ДХ element_id=16, YoY"
   }
 }
