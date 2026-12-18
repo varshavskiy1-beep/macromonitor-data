@@ -1,6 +1,6 @@
 {
   "status": "OK",
-  "fetchedAt": "2026-12-18T01:02:47.404Z",
+  "fetchedAt": "2026-12-18T17:23:21.746Z",
   "seamDate": "2026-07-09",
   "formula": "prem = USDT/RUB_spot − USDRUBF_last (₽)",
   "btcDaily": {
@@ -4824,34 +4824,34 @@
       },
       {
         "date": "2026-12-18",
-        "value": 45367.44
+        "value": 45389.14
       }
     ]
   },
   "live": {
     "usdt": {
-      "value": 87.435,
+      "value": 87.55000000000001,
       "source": "Rapira api.rapira.net/open/market/rates USDT/RUB mid",
-      "asOf": "2026-12-18T01:01:52.480Z"
+      "asOf": "2026-12-18T17:23:13.385Z"
     },
     "usdrubf": {
-      "value": 83.5,
+      "value": 83.59,
       "source": "MOEX ISS USDRUBF RFUD (LAST in session, else SETTLEPRICE)",
-      "asOf": "2026-12-17T23:49:49+03:00",
+      "asOf": "2026-12-18T20:07:10+03:00",
       "inSession": true
     },
     "cbr": {
-      "value": 83.2852,
+      "value": 83.4458,
       "source": "www.cbr.ru XML_daily R01235",
-      "asOf": "2026-12-18",
+      "asOf": "2026-12-19",
       "usedCache": false
     },
-    "prem": 3.9350000000000023,
-    "premPct": 4.712574850299403,
-    "premCbr": 4.149799999999999,
-    "dprem1d": 0.045000000000001705,
-    "dprem5d": -0.6350000000000051,
-    "premZ60d": 0.10048875522957684,
+    "prem": 3.960000000000008,
+    "premPct": 4.737408780954669,
+    "premCbr": 4.104200000000006,
+    "dprem1d": -0.1799999999999926,
+    "dprem5d": -1.0199999999999818,
+    "premZ60d": 0.11321655223800385,
     "daysAbove4": 0
   },
   "exmoHistory": {
@@ -11868,7 +11868,7 @@
       },
       {
         "date": "2026-12-18",
-        "value": 87.435,
+        "value": 87.55000000000001,
         "source": "rapira"
       }
     ],
@@ -23215,14 +23215,15 @@
     {
       "date": "2026-12-17",
       "usdt": 87.43,
-      "usdrubf": 83.5,
-      "prem": 3.930000000000007,
+      "usdrubf": 83.29,
+      "prem": 4.140000000000001,
       "sourceUsdt": "rapira"
     },
     {
       "date": "2026-12-18",
-      "usdt": 87.435,
-      "prem": null,
+      "usdt": 87.55000000000001,
+      "usdrubf": 83.59,
+      "prem": 3.960000000000008,
       "sourceUsdt": "rapira"
     }
   ],
