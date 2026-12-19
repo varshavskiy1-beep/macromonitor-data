@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "fetchedAt": "2026-12-18T23:35:09.008Z",
+  "fetchedAt": "2026-12-19T00:03:39.429Z",
   "keyRate": {
     "date": "2026-12-18",
     "value": 14
@@ -1467,8 +1467,8 @@
       "value": 12.327
     },
     {
-      "date": "2026-12-18",
-      "value": 12.3969
+      "date": "2026-12-19",
+      "value": 12.3702
     }
   ],
   "cpi": {
@@ -8483,7 +8483,7 @@
     "source": "sbercib.ru/publication/prognoz-klyuchevoi-stavki-na-2026-god",
     "fetchedAt": "2026-10-26T02:55:39.298Z",
     "error": "SberCIB forecast: не разобрали таблицу месяц→ставка",
-    "lastAttempt": "2026-12-18T23:35:08.573Z"
+    "lastAttempt": "2026-12-19T00:03:39.119Z"
   },
   "depositMax": {
     "source": "https://cbr.ru/vfs/statistics/bank_sector/ibudv/szmdv_202610.xls",

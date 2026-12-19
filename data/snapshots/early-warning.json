@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T23:53:02.208Z",
+  "fetchedAt": "2026-12-19T00:30:58.986Z",
   "status": "ok",
   "ebp": {
     "source": "Совет управляющих ФРС США (FEDS Notes, модель Gilchrist–Zakrajšek)",
@@ -20109,6 +20109,10 @@
       {
         "date": "2026-12-16",
         "value": 0.97
+      },
+      {
+        "date": "2026-12-17",
+        "value": 0.926
       }
     ],
     "vixLatest": {
@@ -20116,8 +20120,8 @@
       "value": 20.38
     },
     "vix3mLatest": {
-      "date": "2026-12-16",
-      "value": 24.51
+      "date": "2026-12-17",
+      "value": 22.01
     },
     "move": {
       "source": "ICE BofA MOVE Index (волатильность казначейских облигаций США)",
@@ -32786,8 +32790,5 @@
       }
     ]
   },
-  "errors": [
-    "FRED NFCI: сетевой сбой (код 22); HTTP 403",
-    "FRED VXVCLS: сетевой сбой (код 22); HTTP 403"
-  ]
+  "errors": []
 }

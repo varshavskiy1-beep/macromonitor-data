@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T23:35:09.008Z",
+  "fetchedAt": "2026-12-19T00:03:39.429Z",
   "status": "ok",
   "phase": {
     "id": 8,
@@ -30706,7 +30706,7 @@
       "id": "bolshegruzy",
       "kicker": "Большегрузы",
       "title": "Большегрузы как индикатор экономики",
-      "conclusion": "Последний релиз Autostat — ноя'26: 3 685 ед. (-7.2% г/г). Скользящий 12м: 40.6 тыс. (-67.7% от пика 2023). Источник продаж временно недоступен. Показаны данные последнего доступного релиза. Сверка АЕБ: сверочного релиза АЕБ за ноя'26 нет — публикуем один ряд Autostat, среднее двух агентств не считаем.",
+      "conclusion": "Последний релиз Autostat — ноя'26: 3 685 ед. (-7.2% г/г). Скользящий 12м: 40.6 тыс. (-67.7% от пика 2023). Актуализировано по АВТОСТАТ: 2026-12-19. Сверка АЕБ: сверочного релиза АЕБ за ноя'26 нет — публикуем один ряд Autostat, среднее двух агентств не считаем.",
       "cards": [
         {
           "id": "hcv_units",
@@ -31291,7 +31291,7 @@
           ],
           "emptyReason": null,
           "meaning": "Помесячные продажи новых крупнотоннажных грузовиков (HCV >16т) в штуках. Живые месяцы — публичные HTML-релизы autostat.ru (АО «ППК»), не API и не ряд АЕБ. Помесячная детализация 2015–2024 — реконструкция лендинга ±10%; годовые суммы сходятся с публикациями.",
-          "conclusion": "ноя'26: 3 685 ед., -7.2% г/г (релиз Autostat). Источник продаж временно недоступен. Показаны данные последнего доступного релиза.",
+          "conclusion": "ноя'26: 3 685 ед., -7.2% г/г (релиз Autostat). Актуализировано по АВТОСТАТ: 2026-12-19.",
           "color": "#0B93A6",
           "showMA": true,
           "refY": null,
@@ -33375,7 +33375,7 @@
             "value": "3 685 ед.",
             "delta": "-7.2% г/г",
             "tone": "bad",
-            "note": "последний доступный релиз"
+            "note": "Автостат"
           },
           {
             "id": "hcv_ytd",
@@ -33469,8 +33469,8 @@
               "share": 33,
               "monthSales": 1217,
               "ytdSales": null,
-              "trend": "flat",
-              "note": "штуки из релиза Autostat"
+              "trend": "down",
+              "note": "−7.4% г/г (релиз Autostat)"
             },
             {
               "brand": "FAW",
@@ -33478,8 +33478,8 @@
               "share": 13.9,
               "monthSales": 511,
               "ytdSales": null,
-              "trend": "flat",
-              "note": "штуки из релиза Autostat"
+              "trend": "up",
+              "note": "+10.8% г/г (релиз Autostat)"
             },
             {
               "brand": "SITRAK",
@@ -33487,8 +33487,8 @@
               "share": 8.8,
               "monthSales": 323,
               "ytdSales": null,
-              "trend": "flat",
-              "note": "штуки из релиза Autostat"
+              "trend": "down",
+              "note": "−56.2% г/г (релиз Autostat)"
             },
             {
               "brand": "Dongfeng",
@@ -33505,8 +33505,8 @@
               "share": 6,
               "monthSales": 222,
               "ytdSales": null,
-              "trend": "flat",
-              "note": "штуки из релиза Autostat"
+              "trend": "down",
+              "note": "−26.5% г/г (релиз Autostat)"
             },
             {
               "brand": "Прочие",
@@ -33525,31 +33525,21 @@
               "note": "355 ед. за месяц (релиз Autostat)"
             },
             {
-              "model": "SITRAK C7H",
-              "share": 8.8,
-              "note": "323 ед. за месяц (релиз Autostat)"
-            },
-            {
               "model": "Dongfeng 4180",
               "share": 8.4,
               "note": "309 ед. за месяц (релиз Autostat)"
             },
             {
-              "model": "KAMAZ 54901",
-              "share": 7.8,
-              "note": "289 ед. за месяц (релиз Autostat)"
-            },
-            {
-              "model": "KAMAZ 43118",
-              "share": 6.6,
-              "note": "243 ед. за месяц (релиз Autostat)"
+              "model": "SITRAK C7H",
+              "share": 8.8,
+              "note": "323 ед. за месяц (релиз Autostat)"
             }
           ],
           "note": "Доли — по релизу Автостат за ноя'26 (3 685 ед.). YTD ≈35,5 тыс. (−15.2% г/г) — не сумма точных месяцев. Доли = штуки марки / итог месяца; «Прочие» — остаток.",
-          "source": "https://zen.ati.su/news/2026/12/04/na-rynke-tjazhelyh-gruzovikov-smenilsja-lider-148051/",
+          "source": "https://www.autostat.ru/news/63618/",
           "modelsNote": null,
           "error": false,
-          "lastAttempt": "2026-12-04T13:48:34.664Z"
+          "lastAttempt": "2026-12-19T00:16:05.464Z"
         },
         "release": {
           "month": "2026-11-01",
@@ -33560,7 +33550,7 @@
           "ytdYoy": -15.2,
           "ytdRounded": true,
           "ytdReported": "≈35,5 тыс.",
-          "source": "https://zen.ati.su/news/2026/12/04/na-rynke-tjazhelyh-gruzovikov-smenilsja-lider-148051/"
+          "source": "https://www.autostat.ru/news/63618/"
         },
         "aeb": {
           "ok": false,

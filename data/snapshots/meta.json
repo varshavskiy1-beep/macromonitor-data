@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T23:35:09.008Z",
+  "fetchedAt": "2026-12-19T00:03:39.429Z",
   "asOf": {
     "sofr": "2026-12-17",
     "iorb": "2026-12-17",
@@ -7,29 +7,21 @@
     "keyRate": "2026-12-18",
     "gpr": "2026-12-14",
     "officeSignals": "2026-11",
-    "btcSupplyLoss": "2026-12-17",
+    "btcSupplyLoss": "2026-12-18",
     "sberPulse": "2026-12-18",
-    "jpmUsCredit": "2026-12-02",
+    "jpmUsCredit": "2026-12-09",
     "dollarOilPhases": "2026-12-18"
   },
   "status": "ok",
   "errors": [
-    "WB NE.CON.PRVT.KD.ZG: This operation was aborted",
-    "WB NV.IND.MANF.KD.ZG: This operation was aborted",
-    "WB NE.CON.PRVT.KD.ZG: This operation was aborted; сохранены данные на 2025-01-01",
-    "WB NV.IND.MANF.KD.ZG: This operation was aborted; сохранены данные на 2025-01-01",
     "Rosstat: ind_baza: на странице нет ссылок ind_baza_BBBB_MM-YYYY.xlsx",
     "Rosstat: пресс-релиз ИПП: ssl.rosstat.gov.ru: curl HTTP 404; rosstat.gov.ru: curl HTTP 404",
     "consensus: SberCIB forecast: не разобрали таблицу месяц→ставка",
-    "market-regime USA: Command failed: wget -q --timeout=90 --tries=2 -O /home/runner/work/macromonitor/macromonitor/data/snapshots/.fred-DGS1.csv https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS1\n",
-    "rf-macro autostat: не найден свежайший id новости (https://m.autostat.ru/news/: HTTP 403; https://www.autostat.ru/news/: HTTP 403; https://m.autostat.ru/news/themes-6/: HTTP 403; https://www.autostat.ru/news/themes-6/: HTTP 403; https://m.autostat.ru/news/themes-7/: HTTP 403; https://www.autostat.ru/news/themes-7/: HTTP 403; https://m.autostat.ru/press-releases/: HTTP 403; https://www.autostat.ru/press-releases/: HTTP 403)",
-    "rf-trucks: скан autostat не удался: не найден свежайший id новости (https://m.autostat.ru/news/: HTTP 403; https://www.autostat.ru/news/: HTTP 403; https://m.autostat.ru/news/themes-6/: HTTP 403; https://www.autostat.ru/news/themes-6/: HTTP 403; https://m.autostat.ru/news/themes-7/: HTTP 403; https://www.autostat.ru/news/themes-7/: HTTP 403; https://m.autostat.ru/press-releases/: HTTP 403; https://www.autostat.ru/press-releases/: HTTP 403)",
-    "early-warning FRED NFCI: сетевой сбой (код 22); HTTP 403",
-    "early-warning FRED VXVCLS: сетевой сбой (код 22); HTTP 403",
-    "jpm-us-credit: Cannot read properties of undefined (reading 'length')",
-    "dollar-oil-phases fred-bb-oas: сетевой сбой (код 22); таймаут запроса; HTTP 403",
-    "dollar-oil-phases fred-tb3ms: сетевой сбой (код 22); таймаут запроса; HTTP 403",
-    "dollar-oil-phases fred-brent-m: сетевой сбой (код 22); таймаут запроса; HTTP 403"
+    "DGS2: Command failed: wget -q --timeout=90 --tries=2 -O /home/runner/work/macromonitor/macromonitor/data/snapshots/.fred-DGS2.csv https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2\n",
+    "DGS10: Command failed: wget -q --timeout=90 --tries=2 -O /home/runner/work/macromonitor/macromonitor/data/snapshots/.fred-DGS10.csv https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10\n",
+    "rf-macro autostat: /press-releases/63708/: HTTP 404",
+    "rf-macro autostat: /news/63704/: HTTP 404",
+    "rf-macro autostat: /press-releases/63704/: HTTP 404"
   ],
   "fredIdsFilled": [
     "IORB",

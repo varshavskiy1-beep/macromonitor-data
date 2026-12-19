@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T23:35:24.973Z",
+  "fetchedAt": "2026-12-19T00:03:45.574Z",
   "asOf": "2026-12-01",
   "terminalAsOf": "2026-08-01",
   "seamDate": "2026-08-05",
@@ -4000,5 +4000,12 @@
     "forwardPeUpdated": "2026-12-18",
     "dgs2": "FRED DGS2 / DGS10 (среднемесячные)",
     "dgs10": "FRED DGS2 / DGS10 (среднемесячные)"
-  }
+  },
+  "errors": [
+    "DGS2: Command failed: wget -q --timeout=90 --tries=2 -O /home/runner/work/macromonitor/macromonitor/data/snapshots/.fred-DGS2.csv https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2\n",
+    "DGS10: Command failed: wget -q --timeout=90 --tries=2 -O /home/runner/work/macromonitor/macromonitor/data/snapshots/.fred-DGS10.csv https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10\n"
+  ],
+  "usedCache": true,
+  "stale": true,
+  "staleNote": "данные не обновились"
 }

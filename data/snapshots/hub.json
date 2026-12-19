@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "fetchedAt": "2026-12-18T23:35:09.008Z",
+  "fetchedAt": "2026-12-19T00:03:39.429Z",
   "kpis": [
     {
       "id": "barometer",
@@ -412,10 +412,10 @@
   },
   "btc": {
     "status": "ok",
-    "coinbase": 45685.43,
-    "binance": 45753.63,
+    "coinbase": 45706.67,
+    "binance": 45747.68,
     "mid": null,
-    "gapPct": 0.1491703873596187,
+    "gapPct": 0.08968408829104801,
     "diverged": false,
     "note": "площадки согласованы, среднее всё равно не показываем"
   }
