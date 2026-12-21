@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "fetchedAt": "2026-12-19T00:03:39.429Z",
+  "fetchedAt": "2026-12-21T01:08:02.654Z",
   "keyRate": {
     "date": "2026-12-18",
     "value": 14
@@ -981,8 +981,8 @@
       "value": 82.2732
     },
     {
-      "date": "2026-12-18",
-      "value": 83.2852
+      "date": "2026-12-19",
+      "value": 83.4458
     }
   ],
   "cnyHistory": [
@@ -8483,7 +8483,7 @@
     "source": "sbercib.ru/publication/prognoz-klyuchevoi-stavki-na-2026-god",
     "fetchedAt": "2026-10-26T02:55:39.298Z",
     "error": "SberCIB forecast: не разобрали таблицу месяц→ставка",
-    "lastAttempt": "2026-12-19T00:03:39.119Z"
+    "lastAttempt": "2026-12-21T01:08:02.311Z"
   },
   "depositMax": {
     "source": "https://cbr.ru/vfs/statistics/bank_sector/ibudv/szmdv_202610.xls",

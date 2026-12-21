@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "fetchedAt": "2026-12-19T00:03:39.429Z",
+  "fetchedAt": "2026-12-21T01:08:02.654Z",
   "series": {
     "IORB": {
       "source": "fred-api",
@@ -59260,11 +59260,11 @@
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-12-17",
-        "value": 45209.81
+        "date": "2026-12-19",
+        "value": 46962.04
       },
-      "lastUpdated": "2026-12-17 19:06:32-06",
-      "observationEnd": "2026-12-17",
+      "lastUpdated": "2026-12-19 19:06:35-06",
+      "observationEnd": "2026-12-19",
       "nextRelease": null,
       "points": [
         {
@@ -59840,8 +59840,8 @@
           "value": 59340.39
         },
         {
-          "date": "2026-12-17",
-          "value": 45209.81
+          "date": "2026-12-19",
+          "value": 46962.04
         }
       ]
     },
@@ -59853,11 +59853,11 @@
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-12-17",
-        "value": 1452.27
+        "date": "2026-12-19",
+        "value": 1563.56
       },
-      "lastUpdated": "2026-12-17 19:06:32-06",
-      "observationEnd": "2026-12-17",
+      "lastUpdated": "2026-12-19 19:06:34-06",
+      "observationEnd": "2026-12-19",
       "nextRelease": null,
       "points": [
         {
@@ -60369,8 +60369,8 @@
           "value": 1658.25
         },
         {
-          "date": "2026-12-17",
-          "value": 1452.27
+          "date": "2026-12-19",
+          "value": 1563.56
         }
       ]
     },
@@ -71865,11 +71865,11 @@
     "staleNote": null,
     "staleAsOf": null,
     "last": {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "value": 1.228
     },
-    "lastUpdated": "2026-12-18",
-    "observationEnd": "2026-12-16",
+    "lastUpdated": "2026-12-21",
+    "observationEnd": "2026-12-17",
     "nextRelease": null,
     "points": [
       {
@@ -72397,7 +72397,7 @@
         "value": 1.227
       },
       {
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "value": 1.228
       }
     ]
@@ -72405,7 +72405,7 @@
   "gold": {
     "id": "GOLDUSD",
     "status": "ok",
-    "fetchedAt": "2026-12-18T23:58:59.203Z",
+    "fetchedAt": "2026-12-21T00:51:24.327Z",
     "source": "ЦБ РФ (учётная цена золота / курс доллара США, $/тройская унция)",
     "unit": "$/oz",
     "asOf": "2026-12-19",
