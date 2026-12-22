@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T01:08:02.654Z",
+  "fetchedAt": "2026-12-22T00:59:33.349Z",
   "status": "ok",
   "phase": {
     "id": 8,
@@ -79,7 +79,7 @@
         "id": "vol",
         "name": "Волатильность (IMOEX г/г)",
         "prior": 0.3,
-        "value": -21.33,
+        "value": -23.09,
         "unit": "%",
         "signal": -1,
         "meaning": "Годовой ход индекса. Сильный минус — рынок уже в просадке, вес тянет CRS вниз. Это не прогноз, а текущий импульс.",
@@ -143,12 +143,12 @@
     "dualSource": "МВФ via FRED POILBREUSDM"
   },
   "implied": {
-    "i1y": 14.5249,
-    "i10y": 17.563,
-    "i3m": 14.5574,
-    "i6m": 14.3736,
+    "i1y": 14.6726,
+    "i10y": 17.8705,
+    "i3m": 14.403,
+    "i6m": 14.3704,
     "key": 14,
-    "gapBps": 52,
+    "gapBps": 67,
     "signal": "кривая выше ключа — рынок не закладывает быстрых снижений (ZCYC, не факт консенсуса)",
     "points": [
       {
@@ -160,78 +160,117 @@
       {
         "date": "0.25",
         "tenor": 0.25,
-        "value": 14.5574,
+        "value": 14.403,
         "label": "I_0.25Y"
       },
       {
         "date": "0.5",
         "tenor": 0.5,
-        "value": 14.3736,
+        "value": 14.3704,
         "label": "I_0.5Y"
       },
       {
         "date": "1",
         "tenor": 1,
-        "value": 14.5249,
+        "value": 14.6726,
         "label": "I_1Y"
       },
       {
         "date": "10",
         "tenor": 10,
-        "value": 17.563,
+        "value": 17.8705,
         "label": "I_10Y"
       }
     ]
   },
   "keyRate": {
-    "asOf": "2026-12-18",
+    "asOf": "2026-12-21",
     "current": {
       "keyRate": 14,
       "effectiveSince": "2026-07-24",
       "ruonia": 13.87,
-      "rusfar": 13.8,
+      "rusfar": 13.81,
       "isLive": true
     },
     "nextMeeting": {
       "date": "2027-02-12",
       "type": "заседание",
-      "daysUntil": 53,
+      "daysUntil": 52,
       "isAnchor": false
     },
     "calendarVerified": true,
-    "marketReady": false,
+    "marketReady": true,
     "marketImplied": {
-      "y3m": null,
-      "y6m": null,
-      "y9m": null,
-      "y1y": null,
-      "rusfar": 13.8,
-      "nextMeetingRate": null,
-      "nextMeetingChangeBps": null,
-      "horizon3m": null,
-      "horizon6m": null,
-      "horizon9m": null,
-      "horizon12m": null,
-      "emptyReason": "Для расчёта нужны данные о ставке и доходностях ОФЗ после последнего заседания."
+      "y3m": 14.403,
+      "y6m": 14.3704,
+      "y9m": 14.482,
+      "y1y": 14.6726,
+      "rusfar": 13.81,
+      "nextMeetingRate": 15,
+      "nextMeetingChangeBps": 100,
+      "horizon3m": 14.403,
+      "horizon6m": 14.3704,
+      "horizon9m": 14.482,
+      "horizon12m": 14.6726,
+      "emptyReason": null,
+      "asOf": "2026-12-21"
     },
     "consensus": {
-      "nextMeetingRate": null,
-      "nextMeetingChangeBps": null,
+      "nextMeetingRate": 14,
+      "nextMeetingDate": "2027-02-12",
+      "scenarios": {
+        "base": 14,
+        "conservative": 16,
+        "optimistic": 13.75
+      },
+      "publishedAt": "2026-12-18T17:55:46.141018+03:00",
+      "imageUrl": "https://sbercib.ru/bcp-laika-public/28240124-7fe6-4f49-8e46-8087be93173c/original",
+      "nextMeetingChangeBps": 0,
       "yearEnd2026": null,
-      "source": null,
-      "emptyReason": "Нет актуального прогноза SberCIB на следующее заседание."
+      "source": "https://sbercib.ru/publication/prognoz-klyuchevoi-stavki-na-2026-god",
+      "emptyReason": null
     },
     "signal": {
-      "divergenceBps": null,
-      "color": "neutral",
-      "text": "нет implied",
-      "label": "нет данных",
-      "emptyReason": "нет рыночного implied из ZCYC"
+      "divergenceBps": 100,
+      "color": "red",
+      "label": "рынок осторожнее",
+      "detail": "есть пространство для пересчёта вверх под dovish surprise",
+      "emptyReason": null
     },
     "probabilities": {
-      "items": [],
+      "items": [
+        {
+          "bps": 25,
+          "probability": 0.005979788472537326
+        },
+        {
+          "bps": 50,
+          "probability": 0.060625750638970646
+        },
+        {
+          "bps": 75,
+          "probability": 0.24184277940864748
+        },
+        {
+          "bps": 100,
+          "probability": 0.383103362959689
+        },
+        {
+          "bps": 125,
+          "probability": 0.24184277940864754
+        },
+        {
+          "bps": 150,
+          "probability": 0.060625750638970625
+        },
+        {
+          "bps": 175,
+          "probability": 0.005979788472537336
+        }
+      ],
       "sigmaBps": 25,
-      "emptyReason": "нет implied move для модели вероятностей"
+      "emptyReason": null,
+      "label": "модель (σ=25 bps), не официальный ряд"
     },
     "spreadSeries": [
       {
@@ -1075,7 +1114,7 @@
         "spread": 0.15
       },
       {
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "ruonia": 13.87,
         "keyRate": 14,
         "spreadBps": -13,
@@ -1087,42 +1126,55 @@
       "market": [
         {
           "label": "Сегодня",
-          "date": "2026-12-21",
+          "date": "2026-12-22",
           "rate": 14,
           "series": "implied"
         },
         {
           "label": "Заседание",
           "date": "2027-02-12",
-          "rate": null,
+          "rate": 15,
           "series": "implied"
         },
         {
           "label": "3М",
           "date": null,
-          "rate": null,
+          "rate": 14.403,
           "series": "implied"
         },
         {
           "label": "6М",
           "date": null,
-          "rate": null,
+          "rate": 14.3704,
           "series": "implied"
         },
         {
           "label": "9М",
           "date": null,
-          "rate": null,
+          "rate": 14.482,
           "series": "implied"
         },
         {
           "label": "1Г",
           "date": null,
-          "rate": null,
+          "rate": 14.6726,
           "series": "implied"
         }
       ],
-      "consensus": []
+      "consensus": [
+        {
+          "label": "Сегодня",
+          "date": "2026-12-22",
+          "rate": 14,
+          "series": "consensus"
+        },
+        {
+          "label": "Заседание",
+          "date": "2027-02-12",
+          "rate": 14,
+          "series": "consensus"
+        }
+      ]
     },
     "rateHistory": [
       {
@@ -6434,6 +6486,12 @@
         "rate": 14,
         "change": 0,
         "shortDate": "26-12"
+      },
+      {
+        "date": "2026-12-21",
+        "rate": 14,
+        "change": 0,
+        "shortDate": "26-12"
       }
     ],
     "meetings": [
@@ -6668,7 +6726,7 @@
       "rusfar": "MOEX ISS history RUSFAR MMIX limit=100",
       "ruonia": "www.cbr.ru SOAP Ruonia",
       "meetings": "https://cbr.ru/dkp/cal_mp/",
-      "consensus": null
+      "consensus": "https://sbercib.ru/publication/prognoz-klyuchevoi-stavki-na-2026-god"
     }
   },
   "riskRu": {
@@ -6680,12 +6738,12 @@
         "right": "RGBI",
         "meaning": "Главный локальный барометр риска: деньги в широкий рынок акций или в длинные ОФЗ. Растёт — акции обгоняют госдолг.",
         "mode": "режим снижения риска",
-        "last": 20.259040590405903,
-        "asOf": "2026-12-17",
-        "ma12": 21.630556187349026,
-        "ma7y": 22.969776395813106,
-        "vs12": -6.340639533556127,
-        "vs7": -11.801315601406168,
+        "last": 19.80767082479985,
+        "asOf": "2026-12-21",
+        "ma12": 21.595835436148562,
+        "ma7y": 22.964466163276565,
+        "vs12": -8.280136309779255,
+        "vs7": -13.746434670120392,
         "points": [
           {
             "date": "2016-01-29",
@@ -7212,8 +7270,8 @@
             "value": 21.02490111470694
           },
           {
-            "date": "2026-12-17",
-            "value": 20.259040590405903
+            "date": "2026-12-21",
+            "value": 19.80767082479985
           }
         ],
         "emptyReason": null,
@@ -7225,13 +7283,13 @@
         "left": "RUCBHYTR",
         "right": "RUCBTRBBBNS",
         "meaning": "Кредитный аппетит. Растёт — инвесторы готовы держать высокодоходные бумаги против BBB.",
-        "mode": "режим снижения риска",
-        "last": 0.8412837872758282,
-        "asOf": "2026-12-18",
-        "ma12": 0.849303109415908,
-        "ma7y": 0.8484862643861291,
-        "vs12": -0.9442238055144961,
-        "vs7": -0.8488619571834533,
+        "mode": "смешанный",
+        "last": 0.8487747833944613,
+        "asOf": "2026-12-21",
+        "ma12": 0.849879339886572,
+        "ma7y": 0.8485932786163953,
+        "vs12": -0.12996627171312788,
+        "vs7": 0.021388901213304137,
         "points": [
           {
             "date": "2021-03-31",
@@ -7510,8 +7568,8 @@
             "value": 0.7844282473331081
           },
           {
-            "date": "2026-12-18",
-            "value": 0.8412837872758282
+            "date": "2026-12-21",
+            "value": 0.8487747833944613
           }
         ],
         "emptyReason": null,
@@ -7524,12 +7582,12 @@
         "right": "MOEXOG",
         "meaning": "Финансы против нефтегаза. Растёт — рынок платит за внутренний финансовый цикл, а не только за сырьё.",
         "mode": "режим принятия риска",
-        "last": 1.4029828481204671,
-        "asOf": "2026-12-18",
-        "ma12": 1.3770806040512151,
-        "ma7y": 1.2146495536734772,
-        "vs12": 1.8809533728854029,
-        "vs7": 15.505154871823864,
+        "last": 1.4118998934818423,
+        "asOf": "2026-12-21",
+        "ma12": 1.3777665306174747,
+        "ma7y": 1.2147544600894933,
+        "vs12": 2.4774417222248863,
+        "vs7": 16.22924137095368,
         "points": [
           {
             "date": "2016-01-29",
@@ -8056,8 +8114,8 @@
             "value": 1.3759801607157705
           },
           {
-            "date": "2026-12-18",
-            "value": 1.4029828481204671
+            "date": "2026-12-21",
+            "value": 1.4118998934818423
           }
         ],
         "emptyReason": null,
@@ -8070,12 +8128,12 @@
         "right": "USDRUB",
         "meaning": "Индекс в долларовом выражении (кросс с курсом ЦБ R01235). Растёт — рублёвые акции обгоняют ослабление валюты.",
         "mode": "режим снижения риска",
-        "last": 26.31744198030338,
-        "asOf": "2026-12-17",
-        "ma12": 31.568034299431282,
-        "ma7y": 36.92544444727225,
-        "vs12": -16.632623587913727,
-        "vs7": -28.72816461861843,
+        "last": 25.57029445484633,
+        "asOf": "2026-12-21",
+        "ma12": 31.510561412857662,
+        "ma7y": 36.916654476384515,
+        "vs12": -18.851669699504143,
+        "vs7": -30.73507115547651,
         "points": [
           {
             "date": "2016-12-30",
@@ -8558,8 +8616,8 @@
             "value": 28.427361522342633
           },
           {
-            "date": "2026-12-17",
-            "value": 26.31744198030338
+            "date": "2026-12-21",
+            "value": 25.57029445484633
           }
         ],
         "emptyReason": null,
@@ -8572,12 +8630,12 @@
         "right": "USDRUB",
         "meaning": "ОФЗ против доллара. Растёт — госдолг держит стоимость лучше, чем валютная «подушка».",
         "mode": "режим снижения риска",
-        "last": 1.299046806430042,
-        "asOf": "2026-12-18",
-        "ma12": 1.4548875725257728,
-        "ma7y": 1.6491995083852045,
-        "vs12": -10.711533250997658,
-        "vs7": -21.231676348121802,
+        "last": 1.2909288871476745,
+        "asOf": "2026-12-21",
+        "ma12": 1.45426311719636,
+        "ma7y": 1.6491040034524709,
+        "vs12": -11.231408410025125,
+        "vs7": -21.719377040801625,
         "points": [
           {
             "date": "2016-12-30",
@@ -9060,8 +9118,8 @@
             "value": 1.3520806289289828
           },
           {
-            "date": "2026-12-18",
-            "value": 1.299046806430042
+            "date": "2026-12-21",
+            "value": 1.2909288871476745
           }
         ],
         "emptyReason": null,
@@ -9074,12 +9132,12 @@
         "right": "SPLICE",
         "meaning": "Взвешенный индекс HY+BBB против 5л+3л корпоратов с коэффициентами SPLICE_K. Это реконструкция весов, не котировка одной бумаги.",
         "mode": "режим снижения риска",
-        "last": 0.8941227680025318,
+        "last": 0.8768333615083189,
         "asOf": "2026-12-01",
-        "ma12": 1.047406298890581,
-        "ma7y": 1.0535469764359593,
-        "vs12": -14.634581733030256,
-        "vs7": -15.132140473958092,
+        "ma12": 1.0459655150160632,
+        "ma7y": 1.0532999849146134,
+        "vs12": -16.16995503959295,
+        "vs7": -16.75369086999464,
         "points": [
           {
             "date": "2021-03-01",
@@ -9359,7 +9417,7 @@
           },
           {
             "date": "2026-12-01",
-            "value": 0.8941227680025318
+            "value": 0.8768333615083189
           }
         ],
         "emptyReason": null,
@@ -9369,14 +9427,14 @@
     "overall": {
       "mode": "режим снижения риска",
       "on": 1,
-      "off": 5,
-      "mixed": 0,
+      "off": 4,
+      "mixed": 1,
       "known": 6
     }
   },
   "metrics": {
-    "imoex": 2176.56,
-    "imoexYoy": -21.33,
+    "imoex": 2127.74,
+    "imoexYoy": -23.09,
     "imoexHl": {
       "high": 2912.01,
       "low": 1898.51
@@ -9390,16 +9448,16 @@
     "spread": 4.819999999999999,
     "spreadMonth": "2026-11-01",
     "real": 6.72,
-    "keyDate": "2026-12-18",
-    "asOf": "2026-12-18",
+    "keyDate": "2026-12-21",
+    "asOf": "2026-12-21",
     "kpis": [
       {
         "id": "imoex",
         "label": "IMOEX",
-        "value": 2176.56,
+        "value": 2127.74,
         "digits": 2,
         "unit": "",
-        "badge": "г/г −21,3%",
+        "badge": "г/г −23,1%",
         "hint": "H/L: 2 912 / 1 899",
         "tone": "bad"
       },
@@ -9445,7 +9503,7 @@
         "value": 6.72,
         "digits": 1,
         "unit": "п.п.",
-        "hint": "Жёсткость ДКП = ключевая ставка − ИПЦ · ключ 18.12.2026 · ИПЦ ноябрь 2026",
+        "hint": "Жёсткость ДКП = ключевая ставка − ИПЦ · ключ 21.12.2026 · ИПЦ ноябрь 2026",
         "tone": "bad"
       }
     ]
@@ -11799,7 +11857,7 @@
       },
       {
         "date": "2026-12-01",
-        "imoex": 2196.08,
+        "imoex": 2127.74,
         "m2": 11.9,
         "cpi": null,
         "key": 14
@@ -11813,9 +11871,9 @@
     {
       "id": "imoex",
       "label": "IMOEX",
-      "value": 2176.56,
+      "value": 2127.74,
       "unit": "",
-      "extra": -21.33
+      "extra": -23.09
     },
     {
       "id": "key",
@@ -12136,9 +12194,9 @@
         {
           "id": "imoex",
           "title": "IMOEX",
-          "latest": 2176.56,
+          "latest": 2127.74,
           "unit": "пт",
-          "asOf": "2026-12-20",
+          "asOf": "2026-12-21",
           "source": "http://iss.moex.com/iss/engines/stock/markets/index/boards/SNDX/securities/IMOEX.json?iss.meta=off&iss.only=marketdata,securities",
           "points": [
             {
@@ -13482,13 +13540,13 @@
               "value": 2338.81
             },
             {
-              "date": "2026-12-17",
-              "value": 2196.08
+              "date": "2026-12-21",
+              "value": 2127.74
             }
           ],
           "emptyReason": null,
           "meaning": "Индекс МосБиржи — главный ценовой ориентир российского рынка акций в рублях. Когда безрисковая ставка по депозитам и коротким ОФЗ даёт двузначную реальную доходность, капитал перетекает из акций в инструменты денежного рынка и индекс находится под давлением.",
-          "conclusion": "Индекс МосБиржи за год -21.3% — рынок акций под давлением высоких ставок, широкий переход в акции ещё не подтверждён.",
+          "conclusion": "Индекс МосБиржи за год -23.1% — рынок акций под давлением высоких ставок, широкий переход в акции ещё не подтверждён.",
           "color": "#0C0C0C",
           "showMA": true,
           "refY": null,
@@ -13505,13 +13563,9 @@
           "title": "Ключевая ставка",
           "latest": 14,
           "unit": "%",
-          "asOf": "2026-12-18",
+          "asOf": "2026-12-21",
           "source": "www.cbr.ru SOAP KeyRate",
           "points": [
-            {
-              "date": "2016-12-21",
-              "value": 10
-            },
             {
               "date": "2016-12-22",
               "value": 10
@@ -23567,6 +23621,10 @@
             {
               "date": "2026-12-18",
               "value": 14
+            },
+            {
+              "date": "2026-12-21",
+              "value": 14
             }
           ],
           "emptyReason": null,
@@ -27393,7 +27451,7 @@
           "title": "Реальная ставка",
           "latest": 6.72,
           "unit": "п.п.",
-          "asOf": "2026-12-18",
+          "asOf": "2026-12-21",
           "source": "Ключ SOAP минус ИПЦ Росстата",
           "points": [
             {
@@ -35460,59 +35518,98 @@
     },
     {
       "id": "stavka",
-      "kicker": "ИНДИКАТОР · СТАВКА ЦБ РФ · ОЖИДАНИЯ РЫНКА В СРАВНЕНИИ С КОНСЕНСУСОМ",
-      "title": "Прогноз ключевой ставки: рынок в сравнении с консенсусом",
-      "conclusion": "нет данных",
+      "kicker": "РОССИЯ · СТАВКА ЦБ",
+      "title": "Ключевая ставка: оценка по ОФЗ и прогноз SberCIB",
+      "conclusion": "рынок осторожнее · Δ 100 б.п.",
       "cards": [],
       "keyRate": {
-        "asOf": "2026-12-18",
+        "asOf": "2026-12-21",
         "current": {
           "keyRate": 14,
           "effectiveSince": "2026-07-24",
           "ruonia": 13.87,
-          "rusfar": 13.8,
+          "rusfar": 13.81,
           "isLive": true
         },
         "nextMeeting": {
           "date": "2027-02-12",
           "type": "заседание",
-          "daysUntil": 53,
+          "daysUntil": 52,
           "isAnchor": false
         },
         "calendarVerified": true,
-        "marketReady": false,
+        "marketReady": true,
         "marketImplied": {
-          "y3m": null,
-          "y6m": null,
-          "y9m": null,
-          "y1y": null,
-          "rusfar": 13.8,
-          "nextMeetingRate": null,
-          "nextMeetingChangeBps": null,
-          "horizon3m": null,
-          "horizon6m": null,
-          "horizon9m": null,
-          "horizon12m": null,
-          "emptyReason": "Для расчёта нужны данные о ставке и доходностях ОФЗ после последнего заседания."
+          "y3m": 14.403,
+          "y6m": 14.3704,
+          "y9m": 14.482,
+          "y1y": 14.6726,
+          "rusfar": 13.81,
+          "nextMeetingRate": 15,
+          "nextMeetingChangeBps": 100,
+          "horizon3m": 14.403,
+          "horizon6m": 14.3704,
+          "horizon9m": 14.482,
+          "horizon12m": 14.6726,
+          "emptyReason": null,
+          "asOf": "2026-12-21"
         },
         "consensus": {
-          "nextMeetingRate": null,
-          "nextMeetingChangeBps": null,
+          "nextMeetingRate": 14,
+          "nextMeetingDate": "2027-02-12",
+          "scenarios": {
+            "base": 14,
+            "conservative": 16,
+            "optimistic": 13.75
+          },
+          "publishedAt": "2026-12-18T17:55:46.141018+03:00",
+          "imageUrl": "https://sbercib.ru/bcp-laika-public/28240124-7fe6-4f49-8e46-8087be93173c/original",
+          "nextMeetingChangeBps": 0,
           "yearEnd2026": null,
-          "source": null,
-          "emptyReason": "Нет актуального прогноза SberCIB на следующее заседание."
+          "source": "https://sbercib.ru/publication/prognoz-klyuchevoi-stavki-na-2026-god",
+          "emptyReason": null
         },
         "signal": {
-          "divergenceBps": null,
-          "color": "neutral",
-          "text": "нет implied",
-          "label": "нет данных",
-          "emptyReason": "нет рыночного implied из ZCYC"
+          "divergenceBps": 100,
+          "color": "red",
+          "label": "рынок осторожнее",
+          "detail": "есть пространство для пересчёта вверх под dovish surprise",
+          "emptyReason": null
         },
         "probabilities": {
-          "items": [],
+          "items": [
+            {
+              "bps": 25,
+              "probability": 0.005979788472537326
+            },
+            {
+              "bps": 50,
+              "probability": 0.060625750638970646
+            },
+            {
+              "bps": 75,
+              "probability": 0.24184277940864748
+            },
+            {
+              "bps": 100,
+              "probability": 0.383103362959689
+            },
+            {
+              "bps": 125,
+              "probability": 0.24184277940864754
+            },
+            {
+              "bps": 150,
+              "probability": 0.060625750638970625
+            },
+            {
+              "bps": 175,
+              "probability": 0.005979788472537336
+            }
+          ],
           "sigmaBps": 25,
-          "emptyReason": "нет implied move для модели вероятностей"
+          "emptyReason": null,
+          "label": "модель (σ=25 bps), не официальный ряд"
         },
         "spreadSeries": [
           {
@@ -36356,7 +36453,7 @@
             "spread": 0.15
           },
           {
-            "date": "2026-12-17",
+            "date": "2026-12-18",
             "ruonia": 13.87,
             "keyRate": 14,
             "spreadBps": -13,
@@ -36368,42 +36465,55 @@
           "market": [
             {
               "label": "Сегодня",
-              "date": "2026-12-21",
+              "date": "2026-12-22",
               "rate": 14,
               "series": "implied"
             },
             {
               "label": "Заседание",
               "date": "2027-02-12",
-              "rate": null,
+              "rate": 15,
               "series": "implied"
             },
             {
               "label": "3М",
               "date": null,
-              "rate": null,
+              "rate": 14.403,
               "series": "implied"
             },
             {
               "label": "6М",
               "date": null,
-              "rate": null,
+              "rate": 14.3704,
               "series": "implied"
             },
             {
               "label": "9М",
               "date": null,
-              "rate": null,
+              "rate": 14.482,
               "series": "implied"
             },
             {
               "label": "1Г",
               "date": null,
-              "rate": null,
+              "rate": 14.6726,
               "series": "implied"
             }
           ],
-          "consensus": []
+          "consensus": [
+            {
+              "label": "Сегодня",
+              "date": "2026-12-22",
+              "rate": 14,
+              "series": "consensus"
+            },
+            {
+              "label": "Заседание",
+              "date": "2027-02-12",
+              "rate": 14,
+              "series": "consensus"
+            }
+          ]
         },
         "rateHistory": [
           {
@@ -41715,6 +41825,12 @@
             "rate": 14,
             "change": 0,
             "shortDate": "26-12"
+          },
+          {
+            "date": "2026-12-21",
+            "rate": 14,
+            "change": 0,
+            "shortDate": "26-12"
           }
         ],
         "meetings": [
@@ -41949,7 +42065,7 @@
           "rusfar": "MOEX ISS history RUSFAR MMIX limit=100",
           "ruonia": "www.cbr.ru SOAP Ruonia",
           "meetings": "https://cbr.ru/dkp/cal_mp/",
-          "consensus": null
+          "consensus": "https://sbercib.ru/publication/prognoz-klyuchevoi-stavki-na-2026-god"
         }
       }
     },
@@ -41957,15 +42073,15 @@
       "id": "nedvizhimost",
       "kicker": "Недвижимость",
       "title": "Недвижимость: Москва и Красноярск",
-      "conclusion": "Красноярск (коммерческая, дек'26): ПСН 118 200 ₽/м², доходность 9.1% годовых. Москва (коммерческая, июн'26): доходность 9.0% годовых. Жильё Красноярска: вторичка 147 065 ₽/м², арендная доходность 3.8% годовых. Цены предложения не равны ценам сделок. Если месяцы наблюдения различаются, сравнивайте города по общей части графиков.",
+      "conclusion": "Красноярск, помещения свободного назначения (декабрь 2026 · предварительно): 118 200 ₽/м², 9,1% годовых до расходов. Москва, офисы (декабрь 2026 · предварительно · данные устарели): 529 513 ₽/м², 10,8% годовых до расходов. Красноярск, вторичное жильё (декабрь 2026 · предварительно): 147 065 ₽/м², 3,8% годовых до расходов.",
       "cards": [
         {
           "id": "krsk_comm_price",
-          "title": "Красноярск — цены коммерческой недвижимости",
+          "title": "Красноярск: цена помещений свободного назначения",
           "latest": 118200.1,
           "unit": "₽/м²",
           "asOf": "2026-12-01",
-          "source": "Restate (krasnoyarsk.restate.ru) · ежемесячный мониторинг цен продажи",
+          "source": "Restate (krasnoyarsk.restate.ru) · цены предложения · данные по 16.12.2026",
           "points": [
             {
               "date": "2019-12-01",
@@ -42309,18 +42425,27 @@
             }
           ],
           "emptyReason": null,
-          "meaning": "Средние цены предложения по коммерческой недвижимости Красноярска (помещения свободного назначения и стрит-ритейл, ₽/м², вторая линия — торговые площади). Рост стоимости квадратного метра отражает спрос малого и среднего бизнеса на собственные площади и защиту капитала от инфляции.",
-          "conclusion": "дек'26: ПСН 118 200 ₽/м² (-4.1% г/г), торговые площади 88 017 ₽/м², офисы 130 120 ₽/м², склады и производство 33 391 ₽/м². Сегмент сохраняет устойчивость как инструмент защиты от инфляции.",
+          "meaning": "Это средняя цена в объявлениях. Цена сделки может отличаться, а средняя цена меняется и из-за состава предложений. Вторая линия: торговые площади.",
+          "conclusion": "декабрь 2026 · предварительно: помещения свободного назначения, 118 200 ₽/м². Изменение за год: −4,1%. Торговые площади за тот же месяц: 88 017 ₽/м².",
           "color": "#1D4E89",
           "showMA": true,
           "refY": null,
           "refLabel": null,
           "maIncomplete": false,
           "span": 84,
-          "tone": "bad",
-          "toneLabel": null,
-          "toneWord": "стресс",
+          "tone": "none",
+          "toneLabel": "декабрь 2026 · предварительно",
+          "toneWord": null,
           "padRight": true,
+          "mainLabel": "Помещения свободного назначения",
+          "digits": 0,
+          "sourceUrl": "https://krasnoyarsk.restate.ru/graph/ceny-prodazhi-kommercheskoy/",
+          "realtyLinks": [
+            {
+              "name": "Продажа",
+              "url": "https://krasnoyarsk.restate.ru/graph/ceny-prodazhi-kommercheskoy/"
+            }
+          ],
           "secondary": {
             "name": "Торговые площади",
             "color": "#A81829",
@@ -42666,17 +42791,15 @@
                 "value": 88017.3
               }
             ]
-          },
-          "digits": 0,
-          "sourceUrl": "https://krasnoyarsk.restate.ru/graph/ceny-prodazhi-kommercheskoy/"
+          }
         },
         {
           "id": "krsk_comm_yield",
-          "title": "Красноярск — доходность коммерческой недвижимости",
+          "title": "Красноярск: доходность помещений свободного назначения",
           "latest": 9.05,
           "unit": "% год.",
           "asOf": "2026-12-01",
-          "source": "Restate (krasnoyarsk.restate.ru) · годовая аренда к цене продажи",
+          "source": "Restate (krasnoyarsk.restate.ru) · аренда и продажа · данные по 16.12.2026",
           "points": [
             {
               "date": "2019-12-01",
@@ -43020,18 +43143,31 @@
             }
           ],
           "emptyReason": null,
-          "meaning": "Валовая арендная доходность коммерческих помещений Красноярска (% годовых = 12 мес. аренды / цена м²; вторая линия — офисные помещения). Для инвестора это ориентир текущего денежного потока без учёта роста цены самого объекта: пока ставка ЦБ выше рентной доходности, покупка с кредитным плечом невыгодна.",
-          "conclusion": "дек'26: ПСН 9.1% годовых, офисы 7.4%, торговые 17.1%. Разница со ставкой ЦБ (14%) составляет −4,9 п.п. Расходы и простой уменьшают доход от аренды.",
+          "meaning": "Годовую аренду за квадратный метр делим на цену предложения за тот же месяц. Из годовой аренды ещё нужно вычесть расходы, налоги и потери от простоя. Если доходность ниже ключевой ставки, при покупке в кредит одной аренды может не хватить на проценты. Вторая линия: офисы.",
+          "conclusion": "декабрь 2026 · предварительно: помещения свободного назначения, 9,1% годовых. Аренда за месяц: 892 ₽/м². Ключевая ставка в том же месяце: 14%. Разница со ставкой: −4,9 п.п. Офисы за тот же месяц: 7,4% годовых.",
           "color": "#0F766E",
           "showMA": true,
           "refY": null,
           "refLabel": null,
           "maIncomplete": false,
           "span": 84,
-          "tone": "warn",
-          "toneLabel": null,
-          "toneWord": "внимание",
+          "tone": "none",
+          "toneLabel": "декабрь 2026 · предварительно",
+          "toneWord": null,
           "padRight": true,
+          "mainLabel": "Помещения свободного назначения",
+          "digits": 1,
+          "sourceUrl": "https://krasnoyarsk.restate.ru/graph/ceny-arendy-kommercheskoy/",
+          "realtyLinks": [
+            {
+              "name": "Продажа",
+              "url": "https://krasnoyarsk.restate.ru/graph/ceny-prodazhi-kommercheskoy/"
+            },
+            {
+              "name": "Аренда",
+              "url": "https://krasnoyarsk.restate.ru/graph/ceny-arendy-kommercheskoy/"
+            }
+          ],
           "secondary": {
             "name": "Офисы",
             "color": "#6B5B95",
@@ -43325,17 +43461,15 @@
                 "value": 7.39
               }
             ]
-          },
-          "digits": 1,
-          "sourceUrl": "https://krasnoyarsk.restate.ru/graph/ceny-arendy-kommercheskoy/"
+          }
         },
         {
           "id": "msk_office_yield",
-          "title": "Москва — доходность офисной и коммерческой недвижимости",
-          "latest": 8.98,
+          "title": "Москва: арендная доходность офисов",
+          "latest": 10.81,
           "unit": "% год.",
-          "asOf": "2026-06-01",
-          "source": "Restate (msk.restate.ru) · годовая аренда к цене продажи",
+          "asOf": "2026-12-01",
+          "source": "Restate (msk.restate.ru) · аренда и продажа · данные по 16.12.2026",
           "points": [
             {
               "date": "2019-06-01",
@@ -43575,7 +43709,7 @@
             },
             {
               "date": "2024-05-01",
-              "value": 5.06
+              "value": 7.68
             },
             {
               "date": "2024-06-01",
@@ -43623,7 +43757,7 @@
             },
             {
               "date": "2025-05-01",
-              "value": 4.97
+              "value": 9.51
             },
             {
               "date": "2025-06-01",
@@ -43671,36 +43805,71 @@
             },
             {
               "date": "2026-05-01",
-              "value": 7.48
+              "value": 9.22
             },
             {
               "date": "2026-06-01",
               "value": 8.98
+            },
+            {
+              "date": "2026-07-01",
+              "value": 8.95
+            },
+            {
+              "date": "2026-08-01",
+              "value": 9.79
+            },
+            {
+              "date": "2026-09-01",
+              "value": 9.64
+            },
+            {
+              "date": "2026-10-01",
+              "value": 10.24
+            },
+            {
+              "date": "2026-11-01",
+              "value": 10.31
+            },
+            {
+              "date": "2026-12-01",
+              "value": 10.81
             }
           ],
           "emptyReason": null,
-          "meaning": "Годовая аренда как доля цены помещения. Сравнивайте города за один месяц, учитывая простой, налоги и ремонт.",
-          "conclusion": "июн'26: 9.0% годовых (средняя аренда 3 549 ₽/м² в месяц). В Красноярске за тот же месяц доходность помещений свободного назначения составила 8,9%.",
+          "meaning": "Годовую аренду за квадратный метр делим на цену предложения за тот же месяц. Из годовой аренды ещё нужно вычесть расходы, налоги и потери от простоя. Если доходность ниже ключевой ставки, при покупке в кредит одной аренды может не хватить на проценты.",
+          "conclusion": "декабрь 2026 · предварительно · данные устарели: офисы, 10,8% годовых. Источник не обновился. Показано последнее доступное значение. Аренда за месяц: 4 772 ₽/м². Ключевая ставка в том же месяце: 14%. Разница со ставкой: −3,2 п.п.",
           "color": "#0F766E",
           "showMA": true,
           "refY": null,
           "refLabel": null,
           "maIncomplete": false,
-          "span": 84,
+          "span": 90,
           "tone": "none",
-          "toneLabel": null,
+          "toneLabel": "декабрь 2026 · предварительно · данные устарели",
           "toneWord": null,
           "padRight": true,
+          "mainLabel": "Офисы",
           "digits": 1,
-          "sourceUrl": "https://msk.restate.ru/graph/ceny-prodazhi-kommercheskoy/"
+          "sourceUrl": "https://msk.restate.ru/graph/ceny-arendy-ofisov/",
+          "realtyLinks": [
+            {
+              "name": "Продажа",
+              "url": "https://msk.restate.ru/graph/ceny-prodazhi-ofisov/"
+            },
+            {
+              "name": "Аренда",
+              "url": "https://msk.restate.ru/graph/ceny-arendy-ofisov/"
+            }
+          ]
         },
         {
           "id": "msk_comm_price",
-          "title": "Москва — цены коммерческой недвижимости",
-          "latest": 474306.1,
+          "title": "Москва: цена офисов",
+          "latest": 529513.2,
           "unit": "₽/м²",
-          "asOf": "2026-06-01",
-          "source": "Restate (msk.restate.ru) · ежемесячный мониторинг цен продажи",
+          "asOf": "2026-12-01",
+          "source": "Restate (msk.restate.ru) · цены предложения · данные по 16.12.2026",
           "points": [
             {
               "date": "2019-06-01",
@@ -43940,7 +44109,7 @@
             },
             {
               "date": "2024-05-01",
-              "value": 603360.4
+              "value": 374375.4
             },
             {
               "date": "2024-06-01",
@@ -43988,7 +44157,7 @@
             },
             {
               "date": "2025-05-01",
-              "value": 613846.7
+              "value": 435303.8
             },
             {
               "date": "2025-06-01",
@@ -44036,36 +44205,67 @@
             },
             {
               "date": "2026-05-01",
-              "value": 660284.1
+              "value": 461084
             },
             {
               "date": "2026-06-01",
               "value": 474306.1
+            },
+            {
+              "date": "2026-07-01",
+              "value": 505071.4
+            },
+            {
+              "date": "2026-08-01",
+              "value": 453151.2
+            },
+            {
+              "date": "2026-09-01",
+              "value": 452401.1
+            },
+            {
+              "date": "2026-10-01",
+              "value": 412679.7
+            },
+            {
+              "date": "2026-11-01",
+              "value": 432113.8
+            },
+            {
+              "date": "2026-12-01",
+              "value": 529513.2
             }
           ],
           "emptyReason": null,
-          "meaning": "Средняя цена предложения коммерческих и офисных площадей Москвы (₽/м²). Отражает инвестиционный спрос бизнеса и частных капиталов в столице: ускорение роста м² поддерживает баланс девелоперов и залоговую стоимость активов банков.",
-          "conclusion": "июн'26: 474 306 ₽/м² (+9.7% г/г). В Красноярске в том же месяце за помещения свободного назначения просили 120 495 ₽/м².",
+          "meaning": "Это средняя цена в объявлениях. Цена сделки может отличаться, а средняя цена меняется и из-за состава предложений.",
+          "conclusion": "декабрь 2026 · предварительно · данные устарели: офисы, 529 513 ₽/м². Источник не обновился. Показано последнее доступное значение. Изменение за год: +19,2%.",
           "color": "#1D4E89",
           "showMA": true,
           "refY": null,
           "refLabel": null,
           "maIncomplete": false,
-          "span": 84,
-          "tone": "good",
-          "toneLabel": null,
-          "toneWord": "спокойно",
+          "span": 90,
+          "tone": "none",
+          "toneLabel": "декабрь 2026 · предварительно · данные устарели",
+          "toneWord": null,
           "padRight": true,
+          "mainLabel": "Офисы",
           "digits": 0,
-          "sourceUrl": "https://msk.restate.ru/graph/ceny-prodazhi-kommercheskoy/"
+          "sourceUrl": "https://msk.restate.ru/graph/ceny-prodazhi-ofisov/",
+          "realtyLinks": [
+            {
+              "name": "Продажа",
+              "url": "https://msk.restate.ru/graph/ceny-prodazhi-ofisov/"
+            }
+          ]
         },
         {
           "id": "krsk_price",
-          "title": "Красноярск — цены на жильё (вторичка и новостройки)",
+          "title": "Красноярск: цена вторичного жилья",
           "latest": 147064.7,
           "unit": "₽/м²",
           "asOf": "2026-12-01",
-          "source": "Restate (krasnoyarsk.restate.ru) · сверка с Росстатом / ЕМИСС 31452",
+          "source": "Restate (krasnoyarsk.restate.ru) · цены предложения · данные по 16.12.2026",
           "points": [
             {
               "date": "2019-12-01",
@@ -44409,18 +44609,27 @@
             }
           ],
           "emptyReason": null,
-          "meaning": "Помесячная динамика цен предложения на вторичном рынке и в новостройках Красноярска (₽/м², Restate) со сверкой против официального квартального ряда Росстата/ЕМИСС. При дорогих рыночных ипотечных ставках номинальные цены растут медленнее инфляции и стагнируют в реальном выражении.",
-          "conclusion": "дек'26: вторичка 147 065 ₽/м² (+10.1% г/г), новостройки 139 877 ₽/м²; ориентир Росстата по краю за 3 кв. 2026: 148 571 ₽/м². Цена в объявлении может отличаться от цены сделки.",
+          "meaning": "Это средняя цена в объявлениях. Цена сделки может отличаться, а средняя цена меняется и из-за состава предложений. Вторая линия: новостройки.",
+          "conclusion": "декабрь 2026 · предварительно: вторичное жильё, 147 065 ₽/м². Изменение за год: +10,1%. Новостройки за тот же месяц: 139 877 ₽/м².",
           "color": "#1D4E89",
           "showMA": true,
           "refY": null,
           "refLabel": null,
           "maIncomplete": false,
           "span": 84,
-          "tone": "good",
-          "toneLabel": null,
-          "toneWord": "спокойно",
+          "tone": "none",
+          "toneLabel": "декабрь 2026 · предварительно",
+          "toneWord": null,
           "padRight": true,
+          "mainLabel": "Вторичное жильё",
+          "digits": 0,
+          "sourceUrl": "https://krasnoyarsk.restate.ru/graph/ceny-prodazhi-kvartir/",
+          "realtyLinks": [
+            {
+              "name": "Продажа",
+              "url": "https://krasnoyarsk.restate.ru/graph/ceny-prodazhi-kvartir/"
+            }
+          ],
           "secondary": {
             "name": "Новостройки",
             "color": "#A81829",
@@ -44766,17 +44975,15 @@
                 "value": 139877.3
               }
             ]
-          },
-          "digits": 0,
-          "sourceUrl": "https://krasnoyarsk.restate.ru/graph/ceny-prodazhi-kvartir/"
+          }
         },
         {
           "id": "krsk_yield",
-          "title": "Красноярск — арендная доходность жилья",
+          "title": "Красноярск: арендная доходность вторичного жилья",
           "latest": 3.82,
           "unit": "% год.",
           "asOf": "2026-12-01",
-          "source": "Restate (krasnoyarsk.restate.ru) · аренда квартир × 12 / цена м²",
+          "source": "Restate (krasnoyarsk.restate.ru) · аренда и продажа · данные по 16.12.2026",
           "points": [
             {
               "date": "2019-12-01",
@@ -45120,20 +45327,31 @@
             }
           ],
           "emptyReason": null,
-          "meaning": "Годовая доходность сдачи квартиры в долгосрочную аренду в Красноярске (% годовых до расходов и простоев). Позволяет напрямую сравнить инвестиционную квартиру с коммерческим помещением, вкладом и облигациями.",
-          "conclusion": "дек'26: 3.8% годовых (средняя ставка найма ≈ 23 400 ₽/мес. за типовую квартиру 45 м²). Разница со ставкой ЦБ (14%) составляет −10,2 п.п. Расходы и простой уменьшают доход от аренды.",
+          "meaning": "Годовую аренду делим на цену квартиры площадью 50 м² на вторичном рынке. Из годовой аренды ещё нужно вычесть расходы, налоги и потери от простоя.",
+          "conclusion": "декабрь 2026 · предварительно: вторичное жильё, 3,8% годовых. Аренда за месяц: 23 400 ₽ за квартиру. Ключевая ставка в том же месяце: 14%. Разница со ставкой: −10,2 п.п.",
           "color": "#8B5CF6",
           "showMA": true,
           "refY": null,
           "refLabel": null,
           "maIncomplete": false,
           "span": 84,
-          "tone": "bad",
-          "toneLabel": null,
-          "toneWord": "стресс",
+          "tone": "none",
+          "toneLabel": "декабрь 2026 · предварительно",
+          "toneWord": null,
           "padRight": true,
+          "mainLabel": "Вторичное жильё",
           "digits": 1,
-          "sourceUrl": "https://krasnoyarsk.restate.ru/graph/ceny-arendy-kvartir/"
+          "sourceUrl": "https://krasnoyarsk.restate.ru/graph/ceny-arendy-kvartir/",
+          "realtyLinks": [
+            {
+              "name": "Продажа",
+              "url": "https://krasnoyarsk.restate.ru/graph/ceny-prodazhi-kvartir/"
+            },
+            {
+              "name": "Аренда",
+              "url": "https://krasnoyarsk.restate.ru/graph/ceny-arendy-kvartir/"
+            }
+          ]
         }
       ]
     },
@@ -45146,9 +45364,9 @@
         {
           "id": "imoex_rgbi",
           "title": "IMOEX / RGBI",
-          "latest": 20.259040590405903,
+          "latest": 19.80767082479985,
           "unit": "отн.",
-          "asOf": "2026-12-17",
+          "asOf": "2026-12-21",
           "source": "MOEX ISS history",
           "points": [
             {
@@ -45676,13 +45894,13 @@
               "value": 21.02490111470694
             },
             {
-              "date": "2026-12-17",
-              "value": 20.259040590405903
+              "date": "2026-12-21",
+              "value": 19.80767082479985
             }
           ],
           "emptyReason": null,
           "meaning": "Главный локальный барометр риска: деньги в широкий рынок акций или в длинные ОФЗ. Растёт — акции обгоняют госдолг.",
-          "conclusion": "режим снижения риска: отклонение от годовой средней -6.3%, от 7-летней -11.8%. Капитал уходит в защиту и короткую дюрацию — осторожный сигнал для акций и кредитного риска.",
+          "conclusion": "режим снижения риска: отклонение от годовой средней -8.3%, от 7-летней -13.7%. Капитал уходит в защиту и короткую дюрацию — осторожный сигнал для акций и кредитного риска.",
           "color": "#A81829",
           "showMA": true,
           "refY": null,
@@ -45697,9 +45915,9 @@
         {
           "id": "hy_bbb",
           "title": "RUCBHYTR / RUCBTRBBBNS",
-          "latest": 0.8412837872758282,
+          "latest": 0.8487747833944613,
           "unit": "отн.",
-          "asOf": "2026-12-18",
+          "asOf": "2026-12-21",
           "source": "MOEX ISS history",
           "points": [
             {
@@ -45979,30 +46197,30 @@
               "value": 0.7844282473331081
             },
             {
-              "date": "2026-12-18",
-              "value": 0.8412837872758282
+              "date": "2026-12-21",
+              "value": 0.8487747833944613
             }
           ],
           "emptyReason": null,
           "meaning": "Кредитный аппетит. Растёт — инвесторы готовы держать высокодоходные бумаги против BBB.",
-          "conclusion": "режим снижения риска: отклонение от годовой средней -0.9%, от 7-летней -0.8%. Капитал уходит в защиту и короткую дюрацию — осторожный сигнал для акций и кредитного риска.",
-          "color": "#A81829",
+          "conclusion": "смешанный: отклонение от годовой средней -0.1%, от 7-летней +0.0%. Краткосрочный и долгосрочный тренды расходятся — переходный, нейтральный сигнал для портфеля.",
+          "color": "#0C0C0C",
           "showMA": true,
           "refY": null,
           "refLabel": null,
           "maIncomplete": true,
           "span": 69,
-          "tone": "bad",
+          "tone": "none",
           "toneLabel": null,
-          "toneWord": "стресс",
+          "toneWord": null,
           "padRight": false
         },
         {
           "id": "fn_og",
           "title": "MOEXFN / MOEXOG",
-          "latest": 1.4029828481204671,
+          "latest": 1.4118998934818423,
           "unit": "отн.",
-          "asOf": "2026-12-18",
+          "asOf": "2026-12-21",
           "source": "MOEX ISS history",
           "points": [
             {
@@ -46530,13 +46748,13 @@
               "value": 1.3759801607157705
             },
             {
-              "date": "2026-12-18",
-              "value": 1.4029828481204671
+              "date": "2026-12-21",
+              "value": 1.4118998934818423
             }
           ],
           "emptyReason": null,
           "meaning": "Финансы против нефтегаза. Растёт — рынок платит за внутренний финансовый цикл, а не только за сырьё.",
-          "conclusion": "режим принятия риска: отклонение от годовой средней +1.9%, от 7-летней +15.5%. Инвесторы предпочитают более доходные и рискованные активы защитным бумагам — позитивный сигнал для рынка акций.",
+          "conclusion": "режим принятия риска: отклонение от годовой средней +2.5%, от 7-летней +16.2%. Инвесторы предпочитают более доходные и рискованные активы защитным бумагам — позитивный сигнал для рынка акций.",
           "color": "#379A8B",
           "showMA": true,
           "refY": null,
@@ -46551,9 +46769,9 @@
         {
           "id": "imoex_usd",
           "title": "IMOEX / USDRUB",
-          "latest": 26.31744198030338,
+          "latest": 25.57029445484633,
           "unit": "отн.",
-          "asOf": "2026-12-17",
+          "asOf": "2026-12-21",
           "source": "MOEX ISS + ЦБ XML_dynamic R01235",
           "points": [
             {
@@ -47037,13 +47255,13 @@
               "value": 28.427361522342633
             },
             {
-              "date": "2026-12-17",
-              "value": 26.31744198030338
+              "date": "2026-12-21",
+              "value": 25.57029445484633
             }
           ],
           "emptyReason": null,
           "meaning": "Индекс в долларовом выражении (кросс с курсом ЦБ R01235). Растёт — рублёвые акции обгоняют ослабление валюты.",
-          "conclusion": "режим снижения риска: отклонение от годовой средней -16.6%, от 7-летней -28.7%. Капитал уходит в защиту и короткую дюрацию — осторожный сигнал для акций и кредитного риска.",
+          "conclusion": "режим снижения риска: отклонение от годовой средней -18.9%, от 7-летней -30.7%. Капитал уходит в защиту и короткую дюрацию — осторожный сигнал для акций и кредитного риска.",
           "color": "#A81829",
           "showMA": true,
           "refY": null,
@@ -47058,9 +47276,9 @@
         {
           "id": "rgbi_usd",
           "title": "RGBI / USDRUB",
-          "latest": 1.299046806430042,
+          "latest": 1.2909288871476745,
           "unit": "отн.",
-          "asOf": "2026-12-18",
+          "asOf": "2026-12-21",
           "source": "MOEX ISS + ЦБ XML_dynamic R01235",
           "points": [
             {
@@ -47544,13 +47762,13 @@
               "value": 1.3520806289289828
             },
             {
-              "date": "2026-12-18",
-              "value": 1.299046806430042
+              "date": "2026-12-21",
+              "value": 1.2909288871476745
             }
           ],
           "emptyReason": null,
           "meaning": "ОФЗ против доллара. Растёт — госдолг держит стоимость лучше, чем валютная «подушка».",
-          "conclusion": "режим снижения риска: отклонение от годовой средней -10.7%, от 7-летней -21.2%. Капитал уходит в защиту и короткую дюрацию — осторожный сигнал для акций и кредитного риска.",
+          "conclusion": "режим снижения риска: отклонение от годовой средней -11.2%, от 7-летней -21.7%. Капитал уходит в защиту и короткую дюрацию — осторожный сигнал для акций и кредитного риска.",
           "color": "#A81829",
           "showMA": true,
           "refY": null,
@@ -47565,7 +47783,7 @@
         {
           "id": "splice_credit",
           "title": "SPLICE кредит / ОФЗ",
-          "latest": 0.8941227680025318,
+          "latest": 0.8768333615083189,
           "unit": "отн.",
           "asOf": "2026-12-01",
           "source": "MOEX ISS · SPLICE_K bb=4.2058 bbb=3.6838 tr5y=4.4365 tr3y=3.6492",
@@ -47848,12 +48066,12 @@
             },
             {
               "date": "2026-12-01",
-              "value": 0.8941227680025318
+              "value": 0.8768333615083189
             }
           ],
           "emptyReason": null,
           "meaning": "Взвешенный индекс HY+BBB против 5л+3л корпоратов с коэффициентами SPLICE_K. Это реконструкция весов, не котировка одной бумаги.",
-          "conclusion": "режим снижения риска: отклонение от годовой средней -14.6%, от 7-летней -15.1%. Капитал уходит в защиту и короткую дюрацию — осторожный сигнал для акций и кредитного риска.",
+          "conclusion": "режим снижения риска: отклонение от годовой средней -16.2%, от 7-летней -16.8%. Капитал уходит в защиту и короткую дюрацию — осторожный сигнал для акций и кредитного риска.",
           "color": "#A81829",
           "showMA": true,
           "refY": null,
@@ -48371,9 +48589,9 @@
         {
           "id": "global_hy_ig",
           "title": "GLOBAL · Высокодоходный / инвестиционный долг США",
-          "latest": 0.5247217414552464,
+          "latest": 0.5247018117376786,
           "unit": "отн.",
-          "asOf": "2026-12-17",
+          "asOf": "2026-12-18",
           "source": "FRED BAMLHYH0A0HYM2TRIV / BAMLCC0A0CMTRIV · совокупный доход корпоративных облигаций США (ICE BofA)",
           "points": [
             {
@@ -48521,8 +48739,8 @@
               "value": 0.5246740265720287
             },
             {
-              "date": "2026-12-17",
-              "value": 0.5247217414552464
+              "date": "2026-12-18",
+              "value": 0.5247018117376786
             }
           ],
           "emptyReason": null,
@@ -48542,9 +48760,9 @@
         {
           "id": "global_btc_gold",
           "title": "GLOBAL · BTC / золото",
-          "latest": 12.82677773984295,
+          "latest": 12.617718309470987,
           "unit": "отн.",
-          "asOf": "2026-12-19",
+          "asOf": "2026-12-20",
           "source": "FRED CBBTCUSD / ЦБ РФ (учётная цена золота / курс доллара США, $/тройская унция)",
           "points": [
             {
@@ -49120,13 +49338,13 @@
               "value": 16.580622537651234
             },
             {
-              "date": "2026-12-19",
-              "value": 12.82677773984295
+              "date": "2026-12-20",
+              "value": 12.617718309470987
             }
           ],
           "emptyReason": null,
           "meaning": "Сравнение главного цифрового риск-актива с классическим защитным металлом: сколько тройских унций золота стоит один биткойн. Устойчивый рост выше средних отражает избыток глобальной ликвидности и спрос на риск; снижение показывает переход капитала в твёрдую защиту.",
-          "conclusion": "Плохо для рынков: 1 биткойн равен 12,8 унции золота (-21,5% к годовой и -34,0% к 7-летней средней) — защитное золото сильнее цифрового риска, капитал страхуется от неопределённости.",
+          "conclusion": "Плохо для рынков: 1 биткойн равен 12,6 унции золота (-22,7% к годовой и -35,0% к 7-летней средней) — защитное золото сильнее цифрового риска, капитал страхуется от неопределённости.",
           "color": "#A81829",
           "showMA": true,
           "refY": null,

@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "fetchedAt": "2026-12-21T01:08:02.654Z",
+  "fetchedAt": "2026-12-22T00:59:33.349Z",
   "keyRate": {
-    "date": "2026-12-18",
+    "date": "2026-12-21",
     "value": 14
   },
   "keyRateError": null,
@@ -488,13 +488,13 @@
       "value": 14
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "value": 14
     }
   ],
   "usdRub": {
-    "value": 83.4458,
-    "date": "2026-12-19",
+    "value": 83.2114,
+    "date": "2026-12-22",
     "source": "www.cbr.ru XML_daily R01235",
     "usedCache": false,
     "error": null
@@ -981,8 +981,8 @@
       "value": 82.2732
     },
     {
-      "date": "2026-12-19",
-      "value": 83.4458
+      "date": "2026-12-22",
+      "value": 83.2114
     }
   ],
   "cnyHistory": [
@@ -1467,8 +1467,8 @@
       "value": 12.327
     },
     {
-      "date": "2026-12-19",
-      "value": 12.3702
+      "date": "2026-12-22",
+      "value": 12.3718
     }
   ],
   "cpi": {
@@ -7300,6 +7300,10 @@
     {
       "date": "2026-11-01",
       "value": 18.291747997759867
+    },
+    {
+      "date": "2026-12-01",
+      "value": 21.243341011671433
     }
   ],
   "transferError": null,
@@ -7788,7 +7792,7 @@
         "value": 14.15
       },
       {
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "value": 13.87
       }
     ]
@@ -8275,7 +8279,7 @@
       "value": 14.15
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "value": 13.87
     }
   ],
@@ -8478,12 +8482,20 @@
     ]
   },
   "consensus": {
-    "nextMeetingRate": 13.5,
-    "yearEnd2026": 13.75,
-    "source": "sbercib.ru/publication/prognoz-klyuchevoi-stavki-na-2026-god",
-    "fetchedAt": "2026-10-26T02:55:39.298Z",
-    "error": "SberCIB forecast: не разобрали таблицу месяц→ставка",
-    "lastAttempt": "2026-12-21T01:08:02.311Z"
+    "nextMeetingDate": "2027-02-12",
+    "nextMeetingRate": 14,
+    "scenarios": {
+      "base": 14,
+      "conservative": 16,
+      "optimistic": 13.75
+    },
+    "source": "https://sbercib.ru/publication/prognoz-klyuchevoi-stavki-na-2026-god",
+    "imageUrl": "https://sbercib.ru/bcp-laika-public/28240124-7fe6-4f49-8e46-8087be93173c/original",
+    "publishedAt": "2026-12-18T17:55:46.141018+03:00",
+    "targetYear": 2027,
+    "method": "reviewed-image",
+    "fetchedAt": "2026-12-22T00:59:29.114Z",
+    "error": null
   },
   "depositMax": {
     "source": "https://cbr.ru/vfs/statistics/bank_sector/ibudv/szmdv_202610.xls",

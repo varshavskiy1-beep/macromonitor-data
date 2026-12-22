@@ -1,32 +1,32 @@
 {
   "status": "ok",
-  "fetchedAt": "2026-12-19T00:03:39.429Z",
+  "fetchedAt": "2026-12-22T00:59:33.349Z",
   "imoex": {
     "secid": "IMOEX",
-    "last": 2176.04,
-    "yoy": -21.35,
-    "date": "2026-12-18",
+    "last": 2127.74,
+    "yoy": -23.09,
+    "date": "2026-12-21",
     "source": "http://iss.moex.com/iss/engines/stock/markets/index/boards/SNDX/securities/IMOEX.json?iss.meta=off&iss.only=marketdata,securities"
   },
   "mcftr": {
     "secid": "MCFTR",
-    "last": 6406.23,
-    "yoy": -12.5,
-    "date": "2026-12-18",
+    "last": 6285.28,
+    "yoy": -14.15,
+    "date": "2026-12-21",
     "source": "http://iss.moex.com/iss/engines/stock/markets/index/boards/RTSI/securities/MCFTR.json?iss.meta=off&iss.only=marketdata,securities"
   },
   "rvi": {
     "secid": "RVI",
-    "last": 30.76,
-    "yoy": -9.93,
-    "date": "2026-12-18",
+    "last": 32.36,
+    "yoy": -5.24,
+    "date": "2026-12-21",
     "source": "http://iss.moex.com/iss/engines/stock/markets/index/boards/RTSI/securities/RVI.json?iss.meta=off&iss.only=marketdata,securities"
   },
   "lqdt": {
     "secid": "LQDT",
-    "last": 2.162,
-    "yoy": 0.11,
-    "date": "2026-12-18 23:51:03",
+    "last": 2.1628,
+    "yoy": 0.04,
+    "date": "2026-12-21 23:50:39",
     "source": "http://iss.moex.com/iss/engines/stock/markets/shares/boards/TQBR/securities/LQDT.json?iss.meta=off&iss.only=marketdata"
   },
   "zcyc": {
@@ -34,61 +34,61 @@
     "points": [
       {
         "period": 0.25,
-        "value": 14.5574,
-        "date": "2026-12-18"
+        "value": 14.403,
+        "date": "2026-12-21"
       },
       {
         "period": 0.5,
-        "value": 14.3736,
-        "date": "2026-12-18"
+        "value": 14.3704,
+        "date": "2026-12-21"
       },
       {
         "period": 0.75,
-        "value": 14.3923,
-        "date": "2026-12-18"
+        "value": 14.482,
+        "date": "2026-12-21"
       },
       {
         "period": 1,
-        "value": 14.5249,
-        "date": "2026-12-18"
+        "value": 14.6726,
+        "date": "2026-12-21"
       },
       {
         "period": 2,
-        "value": 15.38,
-        "date": "2026-12-18"
+        "value": 15.6116,
+        "date": "2026-12-21"
       },
       {
         "period": 3,
-        "value": 16.1321,
-        "date": "2026-12-18"
+        "value": 16.3759,
+        "date": "2026-12-21"
       },
       {
         "period": 5,
-        "value": 17.0127,
-        "date": "2026-12-18"
+        "value": 17.2677,
+        "date": "2026-12-21"
       },
       {
         "period": 7,
-        "value": 17.3957,
-        "date": "2026-12-18"
+        "value": 17.67,
+        "date": "2026-12-21"
       },
       {
         "period": 10,
-        "value": 17.563,
-        "date": "2026-12-18"
+        "value": 17.8705,
+        "date": "2026-12-21"
       },
       {
         "period": 15,
-        "value": 17.6369,
-        "date": "2026-12-18"
+        "value": 17.9585,
+        "date": "2026-12-21"
       },
       {
         "period": 20,
-        "value": 17.7011,
-        "date": "2026-12-18"
+        "value": 18.0178,
+        "date": "2026-12-21"
       }
     ],
-    "date": "2026-12-18",
+    "date": "2026-12-21",
     "history": [
       {
         "date": "2003-01-31",
@@ -2387,12 +2387,12 @@
         "y9m": 14.0943
       },
       {
-        "date": "2026-12-18",
-        "y1": 14.5249,
-        "y10": 17.563,
-        "y3m": 14.5574,
-        "y6m": 14.3736,
-        "y9m": 14.3923
+        "date": "2026-12-21",
+        "y1": 14.6726,
+        "y10": 17.8705,
+        "y3m": 14.403,
+        "y6m": 14.3704,
+        "y9m": 14.482
       }
     ]
   },
@@ -3738,18 +3738,12 @@
       "value": 2338.81
     },
     {
-      "date": "2026-12-18",
-      "value": 2176.04
+      "date": "2026-12-21",
+      "value": 2127.74
     }
   ],
   "imoexDaily": {
     "points": [
-      {
-        "date": "2025-11-14",
-        "value": 2525.68,
-        "high": 2550.93,
-        "low": 2514.92
-      },
       {
         "date": "2025-11-17",
         "value": 2510.64,
@@ -5411,6 +5405,12 @@
         "value": 2176.04,
         "high": 2211.76,
         "low": 2171.2
+      },
+      {
+        "date": "2026-12-21",
+        "value": 2127.74,
+        "high": 2181.64,
+        "low": 2127.7
       }
     ],
     "source": "MOEX ISS daily history IMOEX SNDX",
@@ -5942,8 +5942,8 @@
       "value": 6748.62
     },
     {
-      "date": "2026-12-18",
-      "value": 6406.23
+      "date": "2026-12-21",
+      "value": 6285.28
     }
   ],
   "rviHistory": [
@@ -6472,16 +6472,16 @@
       "value": 34.29
     },
     {
-      "date": "2026-12-18",
-      "value": 30.76
+      "date": "2026-12-21",
+      "value": 32.36
     }
   ],
   "indices": {
     "IMOEX": {
       "secid": "IMOEX",
       "board": "SNDX",
-      "last": 2176.04,
-      "date": "2026-12-18",
+      "last": 2127.74,
+      "date": "2026-12-21",
       "history": [
         {
           "date": "1999-01-29",
@@ -7824,8 +7824,8 @@
           "value": 2338.81
         },
         {
-          "date": "2026-12-18",
-          "value": 2176.04
+          "date": "2026-12-21",
+          "value": 2127.74
         }
       ],
       "source": "MOEX ISS history IMOEX SNDX limit=100",
@@ -7834,8 +7834,8 @@
     "RGBI": {
       "secid": "RGBI",
       "board": "SNDX",
-      "last": 108.4,
-      "date": "2026-12-18",
+      "last": 107.42,
+      "date": "2026-12-21",
       "history": [
         {
           "date": "2016-01-29",
@@ -8362,8 +8362,8 @@
           "value": 111.24
         },
         {
-          "date": "2026-12-18",
-          "value": 108.4
+          "date": "2026-12-21",
+          "value": 107.42
         }
       ],
       "source": "MOEX ISS history RGBI SNDX limit=100",
@@ -8372,8 +8372,8 @@
     "MOEXFN": {
       "secid": "MOEXFN",
       "board": "SNDX",
-      "last": 8370.35,
-      "date": "2026-12-18",
+      "last": 8244.62,
+      "date": "2026-12-21",
       "history": [
         {
           "date": "2016-01-29",
@@ -8900,8 +8900,8 @@
           "value": 8772.19
         },
         {
-          "date": "2026-12-18",
-          "value": 8370.35
+          "date": "2026-12-21",
+          "value": 8244.62
         }
       ],
       "source": "MOEX ISS history MOEXFN SNDX limit=100",
@@ -8910,8 +8910,8 @@
     "MOEXOG": {
       "secid": "MOEXOG",
       "board": "SNDX",
-      "last": 5966.11,
-      "date": "2026-12-18",
+      "last": 5839.38,
+      "date": "2026-12-21",
       "history": [
         {
           "date": "2016-01-29",
@@ -9438,8 +9438,8 @@
           "value": 6375.23
         },
         {
-          "date": "2026-12-18",
-          "value": 5966.11
+          "date": "2026-12-21",
+          "value": 5839.38
         }
       ],
       "source": "MOEX ISS history MOEXOG SNDX limit=100",
@@ -9448,8 +9448,8 @@
     "RUCBHYTR": {
       "secid": "RUCBHYTR",
       "board": "RTSI",
-      "last": 162.78,
-      "date": "2026-12-18",
+      "last": 159.68,
+      "date": "2026-12-21",
       "history": [
         {
           "date": "2021-03-31",
@@ -9728,8 +9728,8 @@
           "value": 162.51
         },
         {
-          "date": "2026-12-18",
-          "value": 162.78
+          "date": "2026-12-21",
+          "value": 159.68
         }
       ],
       "source": "MOEX ISS history RUCBHYTR RTSI limit=100",
@@ -9738,8 +9738,8 @@
     "RUCBTRBBBNS": {
       "secid": "RUCBTRBBBNS",
       "board": "RTSI",
-      "last": 193.49,
-      "date": "2026-12-18",
+      "last": 188.13,
+      "date": "2026-12-21",
       "history": [
         {
           "date": "2018-12-29",
@@ -10126,8 +10126,8 @@
           "value": 207.17
         },
         {
-          "date": "2026-12-18",
-          "value": 193.49
+          "date": "2026-12-21",
+          "value": 188.13
         }
       ],
       "source": "MOEX ISS history RUCBTRBBBNS RTSI limit=100",
@@ -10136,8 +10136,8 @@
     "RUCBTR5YNS": {
       "secid": "RUCBTR5YNS",
       "board": "RTSI",
-      "last": 191.21,
-      "date": "2026-12-18",
+      "last": 190.35,
+      "date": "2026-12-21",
       "history": [
         {
           "date": "2018-12-29",
@@ -10524,8 +10524,8 @@
           "value": 191.46
         },
         {
-          "date": "2026-12-18",
-          "value": 191.21
+          "date": "2026-12-21",
+          "value": 190.35
         }
       ],
       "source": "MOEX ISS history RUCBTR5YNS RTSI limit=100",
@@ -10534,8 +10534,8 @@
     "RUCBTR3YNS": {
       "secid": "RUCBTR3YNS",
       "board": "RTSI",
-      "last": 206.46,
-      "date": "2026-12-18",
+      "last": 205.66,
+      "date": "2026-12-21",
       "history": [
         {
           "date": "2018-12-29",
@@ -10922,8 +10922,8 @@
           "value": 207.3
         },
         {
-          "date": "2026-12-18",
-          "value": 206.46
+          "date": "2026-12-21",
+          "value": 205.66
         }
       ],
       "source": "MOEX ISS history RUCBTR3YNS RTSI limit=100",
@@ -10932,8 +10932,8 @@
     "RUSFAR": {
       "secid": "RUSFAR",
       "board": "MMIX",
-      "last": 13.8,
-      "date": "2026-12-18",
+      "last": 13.81,
+      "date": "2026-12-21",
       "history": [
         {
           "date": "2018-01-31",
@@ -11364,8 +11364,8 @@
           "value": 14.08
         },
         {
-          "date": "2026-12-18",
-          "value": 13.8
+          "date": "2026-12-21",
+          "value": 13.81
         }
       ],
       "source": "MOEX ISS history RUSFAR MMIX limit=100",
@@ -11380,9 +11380,9 @@
       "board": "TQTF",
       "isin": "RU000A1014L8",
       "cbrRulesNumber": "3915",
-      "asOf": "2026-12-17",
-      "unitPriceRub": 2.1585,
-      "navBnRub": 1024.81,
+      "asOf": "2026-12-18",
+      "unitPriceRub": 2.16,
+      "navBnRub": 1035.18,
       "allMmfNavBnRub": 2092.8
     },
     "quarterlyRotation": [

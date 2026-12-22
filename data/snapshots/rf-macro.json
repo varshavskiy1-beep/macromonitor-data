@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "fetchedAt": "2026-12-21T01:09:15.719Z",
+  "fetchedAt": "2026-12-22T00:59:52.785Z",
   "source": "https://monitor-rf-0.pplx.app/assets/index-C6ib584h.js",
   "sourceNote": "локальная копия бандла landing-bundle.js",
   "note": "История рядов — распарс бандла лендинга monitor-rf-0 (#/macro, scripts/rf-macro-fetch.mjs); свежие месяцы дописывает будничный рефреш живым фетчем первоисточников подписи (scripts/rf-macro-live.mjs): Росстат КЭП/jil_dom-oper, АСОП morport, autostat (Lada/HCV), ЦБ monetary_agg и SOAP KeyRate; Минэк/РЖД/Сбер IR — попытка с честной ошибкой при TLS/WAF-блоке, ряд не подменяется и не пустеет.",
@@ -505,10 +505,10 @@
         }
       ],
       "error": null,
-      "lastAttempt": "2026-12-21T01:09:15.719Z",
+      "lastAttempt": "2026-12-22T00:59:52.785Z",
       "live": {
         "source": "https://asros.ru/upload/iblock/13c/42koovl5mpiqwzz6dw869j1uix9zmdlw/O-tekushchey-situatsii-v-rossiyskoy-ekonomike.-Sentyabr-2026.pdf (доклад Минэкономразвития «О текущей ситуации в российской экономике»)",
-        "fetchedAt": "2026-12-21T01:09:15.719Z",
+        "fetchedAt": "2026-12-22T00:59:52.785Z",
         "appended": 0,
         "revised": 0,
         "note": "Минэкономразвития, месячная оценка ВВП"
@@ -680,8 +680,8 @@
           "value": -20.3
         }
       ],
-      "error": "не найден свежайший id новости (https://m.autostat.ru/news/: HTTP 403; https://www.autostat.ru/news/: HTTP 403; https://m.autostat.ru/news/themes-6/: HTTP 403; https://www.autostat.ru/news/themes-6/: HTTP 403; https://m.autostat.ru/news/themes-7/: HTTP 403; https://www.autostat.ru/news/themes-7/: HTTP 403; https://m.autostat.ru/press-releases/: curl: обры…",
-      "lastAttempt": "2026-12-21T01:09:15.719Z",
+      "error": "не найден свежайший id новости (https://m.autostat.ru/news/: HTTP 403; https://www.autostat.ru/news/: HTTP 403; https://m.autostat.ru/news/themes-6/: HTTP 403; https://www.autostat.ru/news/themes-6/: HTTP 403; https://m.autostat.ru/news/themes-7/: HTTP 403; https://www.autostat.ru/news/themes-7/: HTTP 403; https://m.autostat.ru/press-releases/: HTTP 403; …",
+      "lastAttempt": "2026-12-22T00:59:52.785Z",
       "live": {
         "source": "https://xn--80aal0a.xn--80asehdb/tags/%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%BE%D0%B1%D0%B8%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D1%81%D1%82%D0%B0%D1%82%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B0/ (таблица ТОП-10 АВТОСТАТ / ППК)",
         "fetchedAt": "2026-12-04T13:45:29.254Z",
@@ -849,8 +849,8 @@
           "value": -7.2
         }
       ],
-      "error": "не найден свежайший id новости (https://m.autostat.ru/news/: HTTP 403; https://www.autostat.ru/news/: HTTP 403; https://m.autostat.ru/news/themes-6/: HTTP 403; https://www.autostat.ru/news/themes-6/: HTTP 403; https://m.autostat.ru/news/themes-7/: HTTP 403; https://www.autostat.ru/news/themes-7/: HTTP 403; https://m.autostat.ru/press-releases/: curl: обры…",
-      "lastAttempt": "2026-12-21T01:09:15.719Z",
+      "error": "не найден свежайший id новости (https://m.autostat.ru/news/: HTTP 403; https://www.autostat.ru/news/: HTTP 403; https://m.autostat.ru/news/themes-6/: HTTP 403; https://www.autostat.ru/news/themes-6/: HTTP 403; https://m.autostat.ru/news/themes-7/: HTTP 403; https://www.autostat.ru/news/themes-7/: HTTP 403; https://m.autostat.ru/press-releases/: HTTP 403; …",
+      "lastAttempt": "2026-12-22T00:59:52.785Z",
       "live": {
         "source": "https://zen.ati.su/news/2026/12/04/na-rynke-tjazhelyh-gruzovikov-smenilsja-lider-148051/ (данные АВТОСТАТ / ППК)",
         "fetchedAt": "2026-12-04T13:45:29.254Z",
@@ -1048,11 +1048,11 @@
           "value": -3.9
         }
       ],
-      "error": "https://www.rzd.ru/ru/9402: curl: таймаут соединения (код 28); www.rzd.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://company.rzd.ru/ru/9397: curl: таймаут соединения (код 28); company.rzd.ru: сетевой таймаут или блокировка TLS; https://portnews.ru/search/?action=content&text=%D0%9F%D0%BE%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B0%2…",
-      "lastAttempt": "2026-12-21T01:09:15.719Z",
+      "error": null,
+      "lastAttempt": "2026-12-22T00:59:52.785Z",
       "live": {
-        "source": "https://portnews.ru/news/399116/ (официальные оперативные сводки ОАО «РЖД»)",
-        "fetchedAt": "2026-12-14T01:02:16.267Z",
+        "source": "https://portnews.ru/news/400325/ (официальные оперативные сводки ОАО «РЖД»)",
+        "fetchedAt": "2026-12-22T00:59:52.785Z",
         "appended": 0,
         "revised": 0,
         "note": "РЖД, погрузка за месяц"
@@ -1193,10 +1193,10 @@
         }
       ],
       "error": null,
-      "lastAttempt": "2026-12-21T01:09:15.719Z",
+      "lastAttempt": "2026-12-22T00:59:52.785Z",
       "live": {
         "source": "https://ptlc.ru/news/gruzooborot-portov-rf-za-9-mesyatsev-vyros-na-1-2/ (Росморречфлот / АСОП)",
-        "fetchedAt": "2026-12-21T01:09:15.719Z",
+        "fetchedAt": "2026-12-22T00:59:52.785Z",
         "appended": 0,
         "revised": 0,
         "note": "АСОП morport.com, грузооборот нарастающим итогом"
@@ -1347,10 +1347,10 @@
         }
       ],
       "error": null,
-      "lastAttempt": "2026-12-21T01:09:15.719Z",
+      "lastAttempt": "2026-12-22T00:59:52.785Z",
       "live": {
         "source": "https://rosstat.gov.ru/storage/mediabank/jil_dom-oper_09-2026.xls",
-        "fetchedAt": "2026-12-21T01:09:15.719Z",
+        "fetchedAt": "2026-12-22T00:59:52.785Z",
         "appended": 0,
         "revised": 0,
         "note": "Росстат jil_dom-oper, % к соответствующему периоду нарастающим итогом"
@@ -1496,10 +1496,10 @@
         }
       ],
       "error": null,
-      "lastAttempt": "2026-12-21T01:09:15.719Z",
+      "lastAttempt": "2026-12-22T00:59:52.785Z",
       "live": {
         "source": "https://ru.tradingeconomics.com/russia/retail-sales-annual (данные Росстата)",
-        "fetchedAt": "2026-12-21T01:09:15.719Z",
+        "fetchedAt": "2026-12-22T00:59:52.785Z",
         "appended": 0,
         "revised": 0,
         "note": "Росстат КЭП 1.12, г/г в сопоставимых ценах"
@@ -1660,12 +1660,12 @@
         }
       ],
       "error": null,
-      "lastAttempt": "2026-12-21T01:09:15.719Z",
+      "lastAttempt": "2026-12-22T00:59:52.785Z",
       "live": {
         "source": "cbr.ru monetary_agg.xlsx («Годовые темпы прироста», на 1-е число → месяц)",
-        "fetchedAt": "2026-12-21T01:09:15.719Z",
-        "appended": 1,
-        "revised": 1,
+        "fetchedAt": "2026-12-22T00:59:52.785Z",
+        "appended": 0,
+        "revised": 0,
         "note": null
       }
     },
@@ -1819,10 +1819,10 @@
         }
       ],
       "error": null,
-      "lastAttempt": "2026-12-21T01:09:15.719Z",
+      "lastAttempt": "2026-12-22T00:59:52.785Z",
       "live": {
         "source": "Пресс-релизы ПАО Сбербанк (РПБУ, smartlab.news)",
-        "fetchedAt": "2026-12-21T01:09:15.719Z",
+        "fetchedAt": "2026-12-22T00:59:52.785Z",
         "appended": 0,
         "revised": 0,
         "note": "ЦБ РФ форма 101 (рег. №1481) / Sberbank IR, прибыль РСБУ за месяц"
@@ -2048,10 +2048,10 @@
         ]
       },
       "error": null,
-      "lastAttempt": "2026-12-21T01:09:15.719Z",
+      "lastAttempt": "2026-12-22T00:59:52.785Z",
       "live": {
         "source": "ЦБ РФ форма 101 (рег. №1481, квартальный ROE РСБУ) + ключевая ставка ЦБ РФ (средняя за квартал)",
-        "fetchedAt": "2026-12-21T01:09:15.719Z",
+        "fetchedAt": "2026-12-22T00:59:52.785Z",
         "appended": 0,
         "revised": 0
       },
@@ -2059,16 +2059,16 @@
     }
   },
   "liveErrors": [
-    "rzhd: https://www.rzd.ru/ru/9402: curl: таймаут соединения (код 28); www.rzd.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://company.rzd.ru/ru/9397: curl: таймаут соединения (код 28); company.rzd.ru: сетевой таймаут или блокировка TLS; https://portnews.ru/search/?action=content&text=%D0%9F%D0%BE%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B0%2…",
-    "autostat: не найден свежайший id новости (https://m.autostat.ru/news/: HTTP 403; https://www.autostat.ru/news/: HTTP 403; https://m.autostat.ru/news/themes-6/: HTTP 403; https://www.autostat.ru/news/themes-6/: HTTP 403; https://m.autostat.ru/news/themes-7/: HTTP 403; https://www.autostat.ru/news/themes-7/: HTTP 403; https://m.autostat.ru/press-releases/: curl: обрыв TLS-соединения (код 35); m.autostat.ru: сетевой таймаут или блокировка TLS; обрыв TLS-соединения (код 35); https://www.autostat.ru/press-releases/: HTTP 403)"
+    "autostat: не найден свежайший id новости (https://m.autostat.ru/news/: HTTP 403; https://www.autostat.ru/news/: HTTP 403; https://m.autostat.ru/news/themes-6/: HTTP 403; https://www.autostat.ru/news/themes-6/: HTTP 403; https://m.autostat.ru/news/themes-7/: HTTP 403; https://www.autostat.ru/news/themes-7/: HTTP 403; https://m.autostat.ru/press-releases/: HTTP 403; https://www.autostat.ru/press-releases/: HTTP 403)"
   ],
   "liveSummary": [
     "consumer: +0 новых, 0 ревизий",
     "housing: +0 новых, 0 ревизий",
     "ports: +0 новых, 0 ревизий",
     "gdp: +0 новых, 0 ревизий",
+    "rzhd: +0 новых, 0 ревизий",
     "sberbank: +0 новых, 0 ревизий",
-    "m2: +1 новых, 1 ревизий",
+    "m2: +0 новых, 0 ревизий",
     "roe (РСБУ): +0 новых, 0 ревизий",
     "roe: КС за квартал +0 новых, 0 ревизий"
   ],
@@ -2082,8 +2082,29 @@
     }
   },
   "restateRealty": {
-    "status": "ok",
-    "fetchedAt": "2026-12-21T01:12:42.279Z",
+    "status": "degraded",
+    "observedAt": {
+      "mskSale": "2026-12-16",
+      "mskRent": "2026-12-16",
+      "psnSale": "2026-12-16",
+      "retailSale": "2026-12-16",
+      "industrialSale": "2026-12-16",
+      "psnRent": "2026-12-16",
+      "retailRent": "2026-12-16",
+      "industrialRent": "2026-12-16",
+      "officeSale": "2026-12-16",
+      "officeRent": "2026-12-16",
+      "primarySale": "2026-12-16",
+      "secondarySale": "2026-12-16",
+      "secondaryRentObj": "2026-12-16"
+    },
+    "staleKeys": [
+      "mskSale",
+      "mskRent"
+    ],
+    "asOf": "2026-12-01",
+    "error": "mskSale: источник не подтвердил ряд; mskRent: источник не подтвердил ряд",
+    "fetchedAt": "2026-12-22T01:02:30.328Z",
     "source": "Restate.ru (помесячная витрина цен продажи и аренды)",
     "krasnoyarsk": {
       "asOf": "2026-12-01",
@@ -7776,10 +7797,15 @@
       }
     },
     "moscow": {
-      "asOf": "2026-06-01",
-      "liveUpdated": true,
-      "note": null,
+      "asOf": "2026-12-01",
+      "liveUpdated": false,
+      "note": "mskSale: источник не подтвердил ряд; mskRent: источник не подтвердил ряд",
+      "sources": {
+        "commercialSale": "https://msk.restate.ru/graph/ceny-prodazhi-ofisov/",
+        "commercialRent": "https://msk.restate.ru/graph/ceny-arendy-ofisov/"
+      },
       "commercial": {
+        "segment": "office",
         "sale": [
           {
             "date": "2019-06-01",
@@ -8019,7 +8045,7 @@
           },
           {
             "date": "2024-05-01",
-            "value": 603360.4
+            "value": 374375.4
           },
           {
             "date": "2024-06-01",
@@ -8067,7 +8093,7 @@
           },
           {
             "date": "2025-05-01",
-            "value": 613846.7
+            "value": 435303.8
           },
           {
             "date": "2025-06-01",
@@ -8115,11 +8141,35 @@
           },
           {
             "date": "2026-05-01",
-            "value": 660284.1
+            "value": 461084
           },
           {
             "date": "2026-06-01",
             "value": 474306.1
+          },
+          {
+            "date": "2026-07-01",
+            "value": 505071.4
+          },
+          {
+            "date": "2026-08-01",
+            "value": 453151.2
+          },
+          {
+            "date": "2026-09-01",
+            "value": 452401.1
+          },
+          {
+            "date": "2026-10-01",
+            "value": 412679.7
+          },
+          {
+            "date": "2026-11-01",
+            "value": 432113.8
+          },
+          {
+            "date": "2026-12-01",
+            "value": 529513.2
           }
         ],
         "rent": [
@@ -8361,7 +8411,7 @@
           },
           {
             "date": "2024-05-01",
-            "value": 2543.5
+            "value": 2396.4
           },
           {
             "date": "2024-06-01",
@@ -8409,7 +8459,7 @@
           },
           {
             "date": "2025-05-01",
-            "value": 2544.8
+            "value": 3449.1
           },
           {
             "date": "2025-06-01",
@@ -8457,11 +8507,35 @@
           },
           {
             "date": "2026-05-01",
-            "value": 4116.9
+            "value": 3544.1
           },
           {
             "date": "2026-06-01",
             "value": 3548.5
+          },
+          {
+            "date": "2026-07-01",
+            "value": 3766.8
+          },
+          {
+            "date": "2026-08-01",
+            "value": 3697.3
+          },
+          {
+            "date": "2026-09-01",
+            "value": 3634.1
+          },
+          {
+            "date": "2026-10-01",
+            "value": 3520.7
+          },
+          {
+            "date": "2026-11-01",
+            "value": 3712.2
+          },
+          {
+            "date": "2026-12-01",
+            "value": 4772.2
           }
         ],
         "yield": [
@@ -8703,7 +8777,7 @@
           },
           {
             "date": "2024-05-01",
-            "value": 5.06
+            "value": 7.68
           },
           {
             "date": "2024-06-01",
@@ -8751,7 +8825,7 @@
           },
           {
             "date": "2025-05-01",
-            "value": 4.97
+            "value": 9.51
           },
           {
             "date": "2025-06-01",
@@ -8799,15 +8873,42 @@
           },
           {
             "date": "2026-05-01",
-            "value": 7.48
+            "value": 9.22
           },
           {
             "date": "2026-06-01",
             "value": 8.98
+          },
+          {
+            "date": "2026-07-01",
+            "value": 8.95
+          },
+          {
+            "date": "2026-08-01",
+            "value": 9.79
+          },
+          {
+            "date": "2026-09-01",
+            "value": 9.64
+          },
+          {
+            "date": "2026-10-01",
+            "value": 10.24
+          },
+          {
+            "date": "2026-11-01",
+            "value": 10.31
+          },
+          {
+            "date": "2026-12-01",
+            "value": 10.81
           }
         ]
       }
     },
-    "errors": []
+    "errors": [
+      "mskSale: источник не подтвердил ряд",
+      "mskRent: источник не подтвердил ряд"
+    ]
   }
 }
