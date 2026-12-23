@@ -1,18 +1,10 @@
 {
   "status": "ok",
-  "fetchedAt": "2026-12-22T00:59:33.349Z",
+  "fetchedAt": "2026-12-23T00:55:46.129Z",
   "asOf": "2026-12-21",
   "staleSeries": [],
   "source": "https://www.matteoiacoviello.com/gpr_files/data_gpr_daily_recent.xls",
   "daily": [
-    {
-      "date": "2023-12-22",
-      "gprd": 89.36782836914062,
-      "threat": 138.7160186767578,
-      "act": 71.27420043945312,
-      "ma7": 124.88143157958984,
-      "ma30": 139.57723999023438
-    },
     {
       "date": "2023-12-23",
       "gprd": 150.29798889160156,

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T01:08:28.113Z",
+  "fetchedAt": "2026-12-23T01:04:19.401Z",
   "status": "ok",
   "ebp": {
     "source": "Совет управляющих ФРС США (FEDS Notes, модель Gilchrist–Zakrajšek)",
@@ -4611,7 +4611,7 @@
   "ofrFsi": {
     "source": "Управление финансовых исследований Казначейства США (OFR FSI)",
     "sourceUrl": "https://www.financialresearch.gov/financial-stress-index/",
-    "asOf": "2026-12-17",
+    "asOf": "2026-12-18",
     "points": [
       {
         "date": "2006-01-06",
@@ -9006,10 +9006,6 @@
         "value": -1.829
       },
       {
-        "date": "2026-10-30",
-        "value": -1.392
-      },
-      {
         "date": "2026-11-02",
         "value": -1.472
       },
@@ -9144,22 +9140,26 @@
       {
         "date": "2026-12-17",
         "value": -1.755
+      },
+      {
+        "date": "2026-12-18",
+        "value": -2.015
       }
     ],
     "latest": {
-      "date": "2026-12-17",
-      "total": -1.755,
+      "date": "2026-12-18",
+      "total": -2.015,
       "channels": {
-        "credit": -0.729,
-        "equityValuation": -0.316,
+        "credit": -0.752,
+        "equityValuation": -0.344,
         "safeAssets": -0.305,
-        "funding": -0.171,
-        "volatility": -0.234
+        "funding": -0.173,
+        "volatility": -0.441
       },
       "regions": {
-        "us": -0.848,
-        "otherAe": -0.475,
-        "em": -0.432
+        "us": -0.995,
+        "otherAe": -0.583,
+        "em": -0.437
       }
     }
   },
@@ -13753,12 +13753,8 @@
   "creditDecompression": {
     "source": "ICE BofA US High Yield (FRED: BAMLH0A3HYC и BAMLH0A1HYBB)",
     "sourceUrl": "https://fred.stlouisfed.org/series/BAMLH0A3HYC",
-    "asOf": "2026-12-18",
+    "asOf": "2026-12-21",
     "spread": [
-      {
-        "date": "2023-12-22",
-        "value": 6.65
-      },
       {
         "date": "2023-12-29",
         "value": 6.47
@@ -14364,14 +14360,6 @@
         "value": 11.23
       },
       {
-        "date": "2026-11-02",
-        "value": 11.13
-      },
-      {
-        "date": "2026-11-03",
-        "value": 11.13
-      },
-      {
         "date": "2026-11-04",
         "value": 10.98
       },
@@ -14502,13 +14490,13 @@
       {
         "date": "2026-12-18",
         "value": 11.32
+      },
+      {
+        "date": "2026-12-21",
+        "value": 11.32
       }
     ],
     "ccc": [
-      {
-        "date": "2023-12-22",
-        "value": 8.72
-      },
       {
         "date": "2023-12-29",
         "value": 8.51
@@ -15114,14 +15102,6 @@
         "value": 13.07
       },
       {
-        "date": "2026-11-02",
-        "value": 13.19
-      },
-      {
-        "date": "2026-11-03",
-        "value": 13.16
-      },
-      {
         "date": "2026-11-04",
         "value": 12.97
       },
@@ -15252,13 +15232,13 @@
       {
         "date": "2026-12-18",
         "value": 13.49
+      },
+      {
+        "date": "2026-12-21",
+        "value": 13.42
       }
     ],
     "bb": [
-      {
-        "date": "2023-12-22",
-        "value": 2.07
-      },
       {
         "date": "2023-12-29",
         "value": 2.04
@@ -15864,14 +15844,6 @@
         "value": 1.84
       },
       {
-        "date": "2026-11-02",
-        "value": 2.06
-      },
-      {
-        "date": "2026-11-03",
-        "value": 2.03
-      },
-      {
         "date": "2026-11-04",
         "value": 1.99
       },
@@ -16002,13 +15974,17 @@
       {
         "date": "2026-12-18",
         "value": 2.17
+      },
+      {
+        "date": "2026-12-21",
+        "value": 2.1
       }
     ]
   },
   "volStructure": {
     "source": "CBOE VIX / VIX3M (FRED) и ICE BofA MOVE",
     "sourceUrl": "https://fred.stlouisfed.org/series/VIXCLS",
-    "asOf": "2026-12-21",
+    "asOf": "2026-12-22",
     "ratio": [
       {
         "date": "2008-01-07",
@@ -19983,14 +19959,6 @@
         "value": 0.88
       },
       {
-        "date": "2026-11-02",
-        "value": 0.979
-      },
-      {
-        "date": "2026-11-03",
-        "value": 0.979
-      },
-      {
         "date": "2026-11-04",
         "value": 0.884
       },
@@ -20117,20 +20085,24 @@
       {
         "date": "2026-12-18",
         "value": 0.857
+      },
+      {
+        "date": "2026-12-21",
+        "value": 0.855
       }
     ],
     "vixLatest": {
-      "date": "2026-12-18",
-      "value": 17.39
+      "date": "2026-12-21",
+      "value": 17
     },
     "vix3mLatest": {
-      "date": "2026-12-18",
-      "value": 20.29
+      "date": "2026-12-21",
+      "value": 19.89
     },
     "move": {
       "source": "ICE BofA MOVE Index (волатильность казначейских облигаций США)",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EMOVE/",
-      "asOf": "2026-12-21",
+      "asOf": "2026-12-22",
       "points": [
         {
           "date": "2016-12-19",
@@ -22173,10 +22145,6 @@
           "value": 96
         },
         {
-          "date": "2026-09-22",
-          "value": 78.56
-        },
-        {
           "date": "2026-09-23",
           "value": 95.45
         },
@@ -22423,6 +22391,10 @@
         {
           "date": "2026-12-21",
           "value": 86.93
+        },
+        {
+          "date": "2026-12-22",
+          "value": 86.89
         }
       ]
     }
@@ -22430,7 +22402,7 @@
   "macroTriggers": {
     "source": "FRED: T10Y2Y, SAHMREALTIME и STLFSI4 (ФРБ Сент-Луиса)",
     "sourceUrl": "https://fred.stlouisfed.org/series/SAHMREALTIME",
-    "asOf": "2026-12-21",
+    "asOf": "2026-12-22",
     "t10y2y": [
       {
         "date": "2005-01-07",
@@ -27037,10 +27009,6 @@
         "value": 0.32
       },
       {
-        "date": "2026-11-05",
-        "value": 0.38
-      },
-      {
         "date": "2026-11-06",
         "value": 0.35
       },
@@ -27159,6 +27127,10 @@
       {
         "date": "2026-12-21",
         "value": 0.16
+      },
+      {
+        "date": "2026-12-22",
+        "value": 0.17
       }
     ],
     "sahm": [
