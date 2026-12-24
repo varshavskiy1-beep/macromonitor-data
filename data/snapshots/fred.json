@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "fetchedAt": "2026-12-23T00:55:46.129Z",
+  "fetchedAt": "2026-12-24T00:59:38.255Z",
   "series": {
     "IORB": {
       "source": "fred-api",
@@ -10,11 +10,11 @@
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-12-23",
+        "date": "2026-12-28",
         "value": 4.15
       },
-      "lastUpdated": "2026-12-22 15:30:34-06",
-      "observationEnd": "2026-12-23",
+      "lastUpdated": "2026-12-23 15:31:58-06",
+      "observationEnd": "2026-12-28",
       "nextRelease": null,
       "points": [
         {
@@ -278,7 +278,7 @@
           "value": 3.9
         },
         {
-          "date": "2026-12-23",
+          "date": "2026-12-28",
           "value": 4.15
         }
       ]
@@ -291,11 +291,11 @@
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-12-22",
-        "value": 0.262
+        "date": "2026-12-23",
+        "value": 1.415
       },
-      "lastUpdated": "2026-12-22 13:03:26-06",
-      "observationEnd": "2026-12-22",
+      "lastUpdated": "2026-12-23 13:03:33-06",
+      "observationEnd": "2026-12-23",
       "nextRelease": null,
       "points": [
         {
@@ -871,8 +871,8 @@
           "value": 0.242
         },
         {
-          "date": "2026-12-22",
-          "value": 0.262
+          "date": "2026-12-23",
+          "value": 1.415
         }
       ]
     },
@@ -1477,11 +1477,11 @@
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-12-21",
-        "value": 3.57
+        "date": "2026-12-22",
+        "value": 3.58
       },
-      "lastUpdated": "2026-12-22 09:33:38-06",
-      "observationEnd": "2026-12-21",
+      "lastUpdated": "2026-12-23 09:51:48-06",
+      "observationEnd": "2026-12-22",
       "nextRelease": null,
       "points": [
         {
@@ -1629,8 +1629,8 @@
           "value": 3.6
         },
         {
-          "date": "2026-12-21",
-          "value": 3.57
+          "date": "2026-12-22",
+          "value": 3.58
         }
       ]
     },
@@ -1642,11 +1642,11 @@
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "value": 4.14
       },
-      "lastUpdated": "2026-12-22 15:16:44-06",
-      "observationEnd": "2026-12-21",
+      "lastUpdated": "2026-12-23 15:16:38-06",
+      "observationEnd": "2026-12-22",
       "nextRelease": null,
       "points": [
         {
@@ -2222,7 +2222,7 @@
           "value": 3.89
         },
         {
-          "date": "2026-12-21",
+          "date": "2026-12-22",
           "value": 4.14
         }
       ]
@@ -2235,11 +2235,11 @@
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-12-22",
-        "value": 4.03936
+        "date": "2026-12-23",
+        "value": 4.04772
       },
-      "lastUpdated": "2026-12-22 07:01:46-06",
-      "observationEnd": "2026-12-22",
+      "lastUpdated": "2026-12-23 07:02:34-06",
+      "observationEnd": "2026-12-23",
       "nextRelease": null,
       "points": [
         {
@@ -2655,8 +2655,8 @@
           "value": 3.93033
         },
         {
-          "date": "2026-12-22",
-          "value": 4.03936
+          "date": "2026-12-23",
+          "value": 4.04772
         }
       ]
     },
@@ -2668,11 +2668,11 @@
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-12-22",
-        "value": 3.9642
+        "date": "2026-12-23",
+        "value": 3.96756
       },
-      "lastUpdated": "2026-12-22 07:01:46-06",
-      "observationEnd": "2026-12-22",
+      "lastUpdated": "2026-12-23 07:02:30-06",
+      "observationEnd": "2026-12-23",
       "nextRelease": null,
       "points": [
         {
@@ -3080,8 +3080,8 @@
           "value": 3.874
         },
         {
-          "date": "2026-12-22",
-          "value": 3.9642
+          "date": "2026-12-23",
+          "value": 3.96756
         }
       ]
     },
@@ -4271,11 +4271,11 @@
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "value": 0.57
       },
-      "lastUpdated": "2026-12-22 16:02:31-06",
-      "observationEnd": "2026-12-22",
+      "lastUpdated": "2026-12-23 16:03:30-06",
+      "observationEnd": "2026-12-23",
       "nextRelease": null,
       "points": [
         {
@@ -6435,7 +6435,7 @@
           "value": 0.61
         },
         {
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "value": 0.57
         }
       ]
@@ -12790,11 +12790,11 @@
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-10-01",
-        "value": 17003
+        "date": "2026-11-01",
+        "value": 17037.7
       },
-      "lastUpdated": "2026-11-25 07:42:49-06",
-      "observationEnd": "2026-10-01",
+      "lastUpdated": "2026-12-23 07:42:30-06",
+      "observationEnd": "2026-11-01",
       "nextRelease": null,
       "points": [
         {
@@ -13351,19 +13351,23 @@
         },
         {
           "date": "2026-07-01",
-          "value": 16883.6
+          "value": 16876.6
         },
         {
           "date": "2026-08-01",
-          "value": 16989.6
+          "value": 16979.6
         },
         {
           "date": "2026-09-01",
-          "value": 17008.8
+          "value": 16999.4
         },
         {
           "date": "2026-10-01",
-          "value": 17003
+          "value": 16980.1
+        },
+        {
+          "date": "2026-11-01",
+          "value": 17037.7
         }
       ]
     },
@@ -13965,11 +13969,11 @@
       "staleAsOf": null,
       "last": {
         "date": "2026-11-01",
-        "value": 0.503
+        "value": 0.497
       },
-      "lastUpdated": "2026-12-04 13:49:32-06",
+      "lastUpdated": "2026-12-23 08:17:33-06",
       "observationEnd": "2026-11-01",
-      "nextRelease": "2026-12-23",
+      "nextRelease": "2026-11-25",
       "points": [
         {
           "date": "1967-01-01",
@@ -16845,7 +16849,7 @@
         },
         {
           "date": "2026-11-01",
-          "value": 0.503
+          "value": 0.497
         }
       ]
     },
@@ -19750,11 +19754,11 @@
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-12-15",
-        "value": 83.33
+        "date": "2026-12-22",
+        "value": 93.05
       },
-      "lastUpdated": "2026-12-16 14:35:32-06",
-      "observationEnd": "2026-12-15",
+      "lastUpdated": "2026-12-23 12:18:28-06",
+      "observationEnd": "2026-12-22",
       "nextRelease": null,
       "points": [
         {
@@ -20330,8 +20334,8 @@
           "value": 99.13
         },
         {
-          "date": "2026-12-15",
-          "value": 83.33
+          "date": "2026-12-22",
+          "value": 93.05
         }
       ]
     },
@@ -20343,11 +20347,11 @@
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "value": 4.17
       },
-      "lastUpdated": "2026-12-22 07:02:36-06",
-      "observationEnd": "2026-12-21",
+      "lastUpdated": "2026-12-23 07:02:27-06",
+      "observationEnd": "2026-12-22",
       "nextRelease": null,
       "points": [
         {
@@ -20767,7 +20771,7 @@
           "value": 4.03
         },
         {
-          "date": "2026-12-21",
+          "date": "2026-12-22",
           "value": 4.17
         }
       ]
@@ -20780,11 +20784,11 @@
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-12-21",
-        "value": 2.1
+        "date": "2026-12-22",
+        "value": 2.11
       },
-      "lastUpdated": "2026-12-22 09:33:54-06",
-      "observationEnd": "2026-12-21",
+      "lastUpdated": "2026-12-23 09:51:55-06",
+      "observationEnd": "2026-12-22",
       "nextRelease": null,
       "points": [
         {
@@ -20932,8 +20936,8 @@
           "value": 2.13
         },
         {
-          "date": "2026-12-21",
-          "value": 2.1
+          "date": "2026-12-22",
+          "value": 2.11
         }
       ]
     },
@@ -20945,11 +20949,11 @@
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "value": 3.99
       },
-      "lastUpdated": "2026-12-22 09:34:00-06",
-      "observationEnd": "2026-12-21",
+      "lastUpdated": "2026-12-23 09:52:05-06",
+      "observationEnd": "2026-12-22",
       "nextRelease": null,
       "points": [
         {
@@ -21097,7 +21101,7 @@
           "value": 3.95
         },
         {
-          "date": "2026-12-21",
+          "date": "2026-12-22",
           "value": 3.99
         }
       ]
@@ -21110,11 +21114,11 @@
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-12-21",
-        "value": 13.42
+        "date": "2026-12-22",
+        "value": 13.41
       },
-      "lastUpdated": "2026-12-22 09:34:55-06",
-      "observationEnd": "2026-12-21",
+      "lastUpdated": "2026-12-23 09:51:52-06",
+      "observationEnd": "2026-12-22",
       "nextRelease": null,
       "points": [
         {
@@ -21262,8 +21266,8 @@
           "value": 13.71
         },
         {
-          "date": "2026-12-21",
-          "value": 13.42
+          "date": "2026-12-22",
+          "value": 13.41
         }
       ]
     },
@@ -21275,11 +21279,11 @@
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-12-21",
-        "value": 0.96
+        "date": "2026-12-22",
+        "value": 0.97
       },
-      "lastUpdated": "2026-12-22 09:28:33-06",
-      "observationEnd": "2026-12-21",
+      "lastUpdated": "2026-12-23 09:51:43-06",
+      "observationEnd": "2026-12-22",
       "nextRelease": null,
       "points": [
         {
@@ -21427,8 +21431,8 @@
           "value": 0.96
         },
         {
-          "date": "2026-12-21",
-          "value": 0.96
+          "date": "2026-12-22",
+          "value": 0.97
         }
       ]
     },
@@ -22465,11 +22469,11 @@
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-10-01",
-        "value": 31185
+        "date": "2026-11-01",
+        "value": 31282
       },
-      "lastUpdated": "2026-12-03 09:35:36-06",
-      "observationEnd": "2026-10-01",
+      "lastUpdated": "2026-12-23 07:33:47-06",
+      "observationEnd": "2026-11-01",
       "nextRelease": null,
       "points": [
         {
@@ -24138,7 +24142,11 @@
         },
         {
           "date": "2026-10-01",
-          "value": 31185
+          "value": 31248
+        },
+        {
+          "date": "2026-11-01",
+          "value": 31282
         }
       ]
     },
@@ -25835,11 +25843,11 @@
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-10-01",
-        "value": 89477
+        "date": "2026-11-01",
+        "value": 88016
       },
-      "lastUpdated": "2026-12-03 09:36:16-06",
-      "observationEnd": "2026-10-01",
+      "lastUpdated": "2026-12-23 07:34:17-06",
+      "observationEnd": "2026-11-01",
       "nextRelease": null,
       "points": [
         {
@@ -27508,7 +27516,11 @@
         },
         {
           "date": "2026-10-01",
-          "value": 89477
+          "value": 89396
+        },
+        {
+          "date": "2026-11-01",
+          "value": 88016
         }
       ]
     },
@@ -34068,9 +34080,9 @@
       "staleAsOf": null,
       "last": {
         "date": "2026-07-01",
-        "value": 1775.916
+        "value": 1779.695
       },
-      "lastUpdated": "2026-11-25 07:55:30-06",
+      "lastUpdated": "2026-12-23 07:55:36-06",
       "observationEnd": "2026-07-01",
       "nextRelease": null,
       "points": [
@@ -35028,7 +35040,7 @@
         },
         {
           "date": "2026-07-01",
-          "value": 1775.916
+          "value": 1779.695
         }
       ]
     },
@@ -35041,9 +35053,9 @@
       "staleAsOf": null,
       "last": {
         "date": "2026-07-01",
-        "value": 513.146
+        "value": 513.2
       },
-      "lastUpdated": "2026-11-25 07:56:53-06",
+      "lastUpdated": "2026-12-23 07:56:32-06",
       "observationEnd": "2026-07-01",
       "nextRelease": null,
       "points": [
@@ -36001,7 +36013,7 @@
         },
         {
           "date": "2026-07-01",
-          "value": 513.146
+          "value": 513.2
         }
       ]
     },
@@ -36014,9 +36026,9 @@
       "staleAsOf": null,
       "last": {
         "date": "2026-07-01",
-        "value": 835.757
+        "value": 839.294
       },
-      "lastUpdated": "2026-11-25 07:56:55-06",
+      "lastUpdated": "2026-12-23 07:56:40-06",
       "observationEnd": "2026-07-01",
       "nextRelease": null,
       "points": [
@@ -36974,7 +36986,7 @@
         },
         {
           "date": "2026-07-01",
-          "value": 835.757
+          "value": 839.294
         }
       ]
     },
@@ -36986,11 +36998,11 @@
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-10-01",
-        "value": 35082
+        "date": "2026-11-01",
+        "value": 35103
       },
-      "lastUpdated": "2026-12-03 09:35:33-06",
-      "observationEnd": "2026-10-01",
+      "lastUpdated": "2026-12-23 07:33:59-06",
+      "observationEnd": "2026-11-01",
       "nextRelease": null,
       "points": [
         {
@@ -38663,7 +38675,11 @@
         },
         {
           "date": "2026-10-01",
-          "value": 35082
+          "value": 35075
+        },
+        {
+          "date": "2026-11-01",
+          "value": 35103
         }
       ]
     },
@@ -59260,11 +59276,11 @@
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-12-21",
-        "value": 44811.71
+        "date": "2026-12-22",
+        "value": 47403.4
       },
-      "lastUpdated": "2026-12-21 19:06:26-06",
-      "observationEnd": "2026-12-21",
+      "lastUpdated": "2026-12-22 19:06:31-06",
+      "observationEnd": "2026-12-22",
       "nextRelease": null,
       "points": [
         {
@@ -59840,8 +59856,8 @@
           "value": 59340.39
         },
         {
-          "date": "2026-12-21",
-          "value": 44811.71
+          "date": "2026-12-22",
+          "value": 47403.4
         }
       ]
     },
@@ -59853,11 +59869,11 @@
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-12-21",
-        "value": 1477.86
+        "date": "2026-12-22",
+        "value": 1526.25
       },
-      "lastUpdated": "2026-12-21 19:06:26-06",
-      "observationEnd": "2026-12-21",
+      "lastUpdated": "2026-12-22 19:06:32-06",
+      "observationEnd": "2026-12-22",
       "nextRelease": null,
       "points": [
         {
@@ -60369,8 +60385,8 @@
           "value": 1658.25
         },
         {
-          "date": "2026-12-21",
-          "value": 1477.86
+          "date": "2026-12-22",
+          "value": 1526.25
         }
       ]
     },
@@ -70256,11 +70272,11 @@
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-12-21",
-        "value": 7349.16
+        "date": "2026-12-22",
+        "value": 7318.07
       },
-      "lastUpdated": "2026-12-22 09:36:32-06",
-      "observationEnd": "2026-12-21",
+      "lastUpdated": "2026-12-22 22:02:54-06",
+      "observationEnd": "2026-12-22",
       "nextRelease": null,
       "points": [
         {
@@ -70744,8 +70760,8 @@
           "value": 7344.73
         },
         {
-          "date": "2026-12-21",
-          "value": 7349.16
+          "date": "2026-12-22",
+          "value": 7318.07
         }
       ]
     },
@@ -70757,11 +70773,11 @@
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-12-21",
-        "value": 1871.39
+        "date": "2026-12-22",
+        "value": 1871.32
       },
-      "lastUpdated": "2026-12-22 09:35:35-06",
-      "observationEnd": "2026-12-21",
+      "lastUpdated": "2026-12-23 09:52:07-06",
+      "observationEnd": "2026-12-22",
       "nextRelease": null,
       "points": [
         {
@@ -70909,8 +70925,8 @@
           "value": 1868.7
         },
         {
-          "date": "2026-12-21",
-          "value": 1871.39
+          "date": "2026-12-22",
+          "value": 1871.32
         }
       ]
     },
@@ -70922,11 +70938,11 @@
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-12-21",
-        "value": 3556.41
+        "date": "2026-12-22",
+        "value": 3555.65
       },
-      "lastUpdated": "2026-12-22 09:36:25-06",
-      "observationEnd": "2026-12-21",
+      "lastUpdated": "2026-12-23 09:52:01-06",
+      "observationEnd": "2026-12-22",
       "nextRelease": null,
       "points": [
         {
@@ -71074,8 +71090,8 @@
           "value": 3561.64
         },
         {
-          "date": "2026-12-21",
-          "value": 3556.41
+          "date": "2026-12-22",
+          "value": 3555.65
         }
       ]
     }
@@ -71085,8 +71101,8 @@
     "error": null,
     "usedCache": false,
     "last": {
-      "date": "2026-12-21",
-      "value": 901730
+      "date": "2026-12-22",
+      "value": 916207
     },
     "points": [
       {
@@ -71314,8 +71330,8 @@
         "value": 965602
       },
       {
-        "date": "2026-12-21",
-        "value": 901730
+        "date": "2026-12-22",
+        "value": 916207
       }
     ]
   },
@@ -71324,14 +71340,10 @@
     "usedCache": false,
     "error": null,
     "last": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "value": 4.17
     },
     "points": [
-      {
-        "date": "2026-06-30",
-        "value": 3.68
-      },
       {
         "date": "2026-07-31",
         "value": 3.66
@@ -71353,7 +71365,7 @@
         "value": 4.03
       },
       {
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "value": 4.17
       }
     ]
@@ -71852,7 +71864,7 @@
         "value": 13.000000000000034
       },
       {
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "value": 1.9999999999999574
       }
     ]
@@ -71865,11 +71877,11 @@
     "staleNote": null,
     "staleAsOf": null,
     "last": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "value": 1.477
     },
-    "lastUpdated": "2026-12-23",
-    "observationEnd": "2026-12-21",
+    "lastUpdated": "2026-12-24",
+    "observationEnd": "2026-12-22",
     "nextRelease": null,
     "points": [
       {
@@ -72397,7 +72409,7 @@
         "value": 1.227
       },
       {
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "value": 1.477
       }
     ]
@@ -72405,11 +72417,11 @@
   "gold": {
     "id": "GOLDUSD",
     "status": "ok",
-    "fetchedAt": "2026-12-23T00:49:20.509Z",
+    "fetchedAt": "2026-12-24T00:52:53.908Z",
     "source": "ЦБ РФ (учётная цена золота / курс доллара США, $/тройская унция)",
     "unit": "$/oz",
-    "asOf": "2026-12-23",
-    "latest": 3619.1,
+    "asOf": "2026-12-24",
+    "latest": 3607.6,
     "points": [
       {
         "date": "2014-01-01",
@@ -73033,7 +73045,7 @@
       },
       {
         "date": "2026-12-01",
-        "value": 3619.1
+        "value": 3607.6
       }
     ],
     "monthlyPoints": [
@@ -73659,7 +73671,7 @@
       },
       {
         "date": "2026-12-01",
-        "value": 3619.1
+        "value": 3607.6
       }
     ],
     "stale": false,
