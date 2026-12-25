@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T00:59:38.255Z",
+  "fetchedAt": "2026-12-25T01:04:07.100Z",
   "status": "ok",
   "source": "Росстат enterprise_industrial + statistics/accounts (ssl.rosstat.gov.ru → rosstat.gov.ru)",
   "attempted": {
@@ -1145,10 +1145,10 @@
     "file": null,
     "month": null,
     "value": null,
-    "error": "ssl.rosstat.gov.ru: пустой ответ сервера (код 52); ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404"
+    "error": "ssl.rosstat.gov.ru: пустой ответ сервера (код 52); ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: таймаут соединения (код 28); rosstat.gov.ru: таймаут запроса"
   },
   "errors": [
     "ind_baza: на странице нет ссылок ind_baza_BBBB_MM-YYYY.xlsx",
-    "пресс-релиз ИПП: ssl.rosstat.gov.ru: пустой ответ сервера (код 52); ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404"
+    "пресс-релиз ИПП: ssl.rosstat.gov.ru: пустой ответ сервера (код 52); ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: таймаут соединения (код 28); rosstat.gov.ru: таймаут запроса"
   ]
 }

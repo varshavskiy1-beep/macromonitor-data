@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "fetchedAt": "2026-12-24T00:59:38.255Z",
+  "fetchedAt": "2026-12-25T01:04:07.100Z",
   "keyRate": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "value": 14
   },
   "keyRateError": null,
@@ -488,13 +488,13 @@
       "value": 14
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "value": 14
     }
   ],
   "usdRub": {
-    "value": 82.3316,
-    "date": "2026-12-24",
+    "value": 82.0458,
+    "date": "2026-12-25",
     "source": "www.cbr.ru XML_daily R01235",
     "usedCache": false,
     "error": null
@@ -981,8 +981,8 @@
       "value": 82.2732
     },
     {
-      "date": "2026-12-24",
-      "value": 82.3316
+      "date": "2026-12-25",
+      "value": 82.0458
     }
   ],
   "cnyHistory": [
@@ -1467,8 +1467,8 @@
       "value": 12.327
     },
     {
-      "date": "2026-12-24",
-      "value": 12.2625
+      "date": "2026-12-25",
+      "value": 12.2587
     }
   ],
   "cpi": {
@@ -3579,13 +3579,13 @@
     }
   ],
   "cpiDual": {
-    "ok": false,
+    "ok": true,
     "month": "2026-11",
     "rosstat": 7.28,
-    "cbr": null,
-    "gapPp": null,
+    "cbr": 7.29,
+    "gapPp": 0.01,
     "warn": false,
-    "note": "таблица ЦБ hd_base/infl за общий месяц недоступна — публикуем один длинный ряд Росстата, среднее не считаем"
+    "note": "сверка: таблица ЦБ hd_base/infl за 2026-11 подтверждает 7,29% г/г (разрыв 0,01 п.п. — округление м/м-индексов); среднее не считаем"
   },
   "cpiError": null,
   "m2Yoy": {
@@ -7792,8 +7792,8 @@
         "value": 14.15
       },
       {
-        "date": "2026-12-22",
-        "value": 13.76
+        "date": "2026-12-23",
+        "value": 13.77
       }
     ]
   },
@@ -8279,12 +8279,13 @@
       "value": 14.15
     },
     {
-      "date": "2026-12-22",
-      "value": 13.76
+      "date": "2026-12-23",
+      "value": 13.77
     }
   ],
   "ruoniaError": null,
   "meetings": {
+    "source": "https://cbr.ru/dkp/cal_mp/",
     "items": [
       {
         "date": "2024-02-16",
@@ -8478,9 +8479,7 @@
         "source": "https://cbr.ru/dkp/cal_mp/",
         "isRateDecision": true
       }
-    ],
-    "error": "календарь ЦБ HTTP 403",
-    "source": null
+    ]
   },
   "consensus": {
     "nextMeetingDate": "2027-02-12",
@@ -8497,20 +8496,18 @@
     "method": "reviewed-image",
     "fetchedAt": "2026-12-22T00:59:29.114Z",
     "error": "Нет подтверждённой таблицы SberCIB на 2027-02-12",
-    "lastAttempt": "2026-12-24T00:59:37.932Z"
+    "lastAttempt": "2026-12-25T01:04:06.793Z"
   },
   "depositMax": {
-    "source": "https://cbr.ru/vfs/statistics/bank_sector/ibudv/szmdv_202610.xls",
-    "date": "2026-10-01",
-    "value": 23.5,
-    "usedCache": true,
-    "error": "данные не обновились"
+    "source": "https://cbr.ru/vfs/statistics/bank_sector/ibudv/szmdv_202611.xls",
+    "date": "2026-11-01",
+    "value": 31
   },
   "sources": {
     "keyRate": "www.cbr.ru SOAP KeyRate",
     "infl": "https://rosstat.gov.ru/storage/mediabank/ipc_mes_11-2026.xlsx · г/г цепным произведением м/м-индексов (методика из сноски ipc_mes) · сверка: cbr.ru/hd_base/infl",
-    "m2": "https://www.cbr.ru/vfs/statistics/credit_statistics/monetary_agg.xlsx",
-    "m0": "https://www.cbr.ru/vfs/statistics/credit_statistics/monetary_agg.xlsx",
+    "m2": "https://cbr.ru/vfs/statistics/credit_statistics/monetary_agg.xlsx",
+    "m0": "https://cbr.ru/vfs/statistics/credit_statistics/monetary_agg.xlsx",
     "usd": "www.cbr.ru XML_dynamic R01235",
     "cny": "www.cbr.ru XML_dynamic R01375",
     "deposit": "https://www.cbr.ru/dataservice/data?y1=2016&y2=2026&publicationId=18&datasetId=37&measureId=2",

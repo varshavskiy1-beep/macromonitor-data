@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-24T00:59:38.255Z",
-  "status": "ok",
+  "fetchedAt": "2026-12-25T01:04:07.100Z",
+  "status": "partial",
   "source": "https://api.worldbank.org/v2/country/RUS/indicator",
   "lastUpdated": "2026-12-16",
   "series": {
@@ -435,7 +435,10 @@
           "value": 3.60067262425122
         }
       ],
-      "error": null
+      "error": "This operation was aborted",
+      "stale": true,
+      "staleAsOf": "2025-01-01",
+      "usedCache": true
     },
     "NV.IND.TOTL.KD.ZG": {
       "code": "NV.IND.TOTL.KD.ZG",
@@ -684,5 +687,7 @@
       "error": null
     }
   },
-  "errors": []
+  "errors": [
+    "WB NE.CON.PRVT.KD.ZG: This operation was aborted"
+  ]
 }
