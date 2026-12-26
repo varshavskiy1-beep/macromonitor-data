@@ -1,6 +1,6 @@
 {
   "status": "STALE",
-  "fetchedAt": "2026-12-25T18:19:19.911Z",
+  "fetchedAt": "2026-12-26T17:18:47.651Z",
   "seamDate": "2026-07-09",
   "formula": "prem = USDT/RUB_spot − USDRUBF_last (₽)",
   "btcDaily": {
@@ -4849,20 +4849,24 @@
       {
         "date": "2026-12-24",
         "value": 49212.94
+      },
+      {
+        "date": "2026-12-25",
+        "value": 49907.12
       }
     ]
   },
   "live": {
     "usdt": {
-      "value": 86.57499999999999,
+      "value": 86.59,
       "source": "Rapira api.rapira.net/open/market/rates USDT/RUB mid",
-      "asOf": "2026-12-25T18:19:12.268Z",
+      "asOf": "2026-12-26T17:18:41.091Z",
       "usedCache": false
     },
     "usdrubf": {
-      "value": 82,
+      "value": 82.01,
       "source": "MOEX ISS USDRUBF RFUD (LAST in session, else SETTLEPRICE)",
-      "asOf": "2026-12-25T21:02:12+03:00",
+      "asOf": "2026-12-26T18:59:50+03:00",
       "usedCache": false,
       "inSession": true
     },
@@ -4872,13 +4876,13 @@
       "asOf": "2026-12-26",
       "usedCache": false
     },
-    "prem": 4.574999999999989,
-    "premPct": 5.579268292682913,
-    "premCbr": 4.670999999999992,
-    "dprem1d": 0.4749999999999801,
-    "dprem5d": 0.43499999999998806,
-    "premZ60d": 0.892727289300568,
-    "daysAbove4": 4
+    "prem": 4.579999999999998,
+    "premPct": 5.5846847945372495,
+    "premCbr": 4.686000000000007,
+    "dprem1d": 0.0799999999999983,
+    "dprem5d": 0.6199999999999903,
+    "premZ60d": 0.8733209008052898,
+    "daysAbove4": 5
   },
   "exmoHistory": {
     "points": [
@@ -11929,7 +11933,12 @@
       },
       {
         "date": "2026-12-25",
-        "value": 86.57499999999999,
+        "value": 86.4,
+        "source": "rapira"
+      },
+      {
+        "date": "2026-12-26",
+        "value": 86.59,
         "source": "rapira"
       }
     ],
@@ -15316,6 +15325,10 @@
       {
         "date": "2026-12-24",
         "value": 82.05
+      },
+      {
+        "date": "2026-12-25",
+        "value": 81.9
       }
     ],
     "source": "MOEX ISS history USDRUBF RFUD SETTLEPRICE"
@@ -23349,9 +23362,16 @@
     },
     {
       "date": "2026-12-25",
-      "usdt": 86.57499999999999,
-      "usdrubf": 82,
-      "prem": 4.574999999999989,
+      "usdt": 86.4,
+      "usdrubf": 81.9,
+      "prem": 4.5,
+      "sourceUsdt": "rapira"
+    },
+    {
+      "date": "2026-12-26",
+      "usdt": 86.59,
+      "usdrubf": 82.01,
+      "prem": 4.579999999999998,
       "sourceUsdt": "rapira"
     }
   ],
