@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "fetchedAt": "2026-12-25T01:04:07.100Z",
+  "fetchedAt": "2026-12-28T00:54:52.959Z",
   "series": {
     "IORB": {
       "source": "fred-api",
@@ -59276,11 +59276,11 @@
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-12-23",
-        "value": 46886.18
+        "date": "2026-12-26",
+        "value": 49206.2
       },
-      "lastUpdated": "2026-12-23 19:05:30-06",
-      "observationEnd": "2026-12-23",
+      "lastUpdated": "2026-12-26 19:06:30-06",
+      "observationEnd": "2026-12-26",
       "nextRelease": null,
       "points": [
         {
@@ -59856,8 +59856,8 @@
           "value": 59340.39
         },
         {
-          "date": "2026-12-23",
-          "value": 46886.18
+          "date": "2026-12-26",
+          "value": 49206.2
         }
       ]
     },
@@ -59869,11 +59869,11 @@
       "staleNote": null,
       "staleAsOf": null,
       "last": {
-        "date": "2026-12-23",
-        "value": 1520.08
+        "date": "2026-12-26",
+        "value": 1575.88
       },
-      "lastUpdated": "2026-12-23 19:05:31-06",
-      "observationEnd": "2026-12-23",
+      "lastUpdated": "2026-12-26 19:06:30-06",
+      "observationEnd": "2026-12-26",
       "nextRelease": null,
       "points": [
         {
@@ -60385,13 +60385,13 @@
           "value": 1658.25
         },
         {
-          "date": "2026-12-23",
-          "value": 1520.08
+          "date": "2026-12-26",
+          "value": 1575.88
         }
       ]
     },
     "MCOILBRENTEU": {
-      "source": "fredgraph.csv",
+      "source": "fred-api",
       "error": null,
       "usedCache": false,
       "stale": false,
@@ -60401,7 +60401,7 @@
         "date": "2026-11-01",
         "value": 95.66
       },
-      "lastUpdated": null,
+      "lastUpdated": "2026-12-02 12:17:33-06",
       "observationEnd": "2026-11-01",
       "nextRelease": null,
       "points": [
@@ -62180,7 +62180,7 @@
       ]
     },
     "POILBREUSDM": {
-      "source": "fredgraph.csv",
+      "source": "fred-api",
       "error": null,
       "usedCache": false,
       "stale": false,
@@ -62190,7 +62190,7 @@
         "date": "2026-11-01",
         "value": 94.9619047619
       },
-      "lastUpdated": null,
+      "lastUpdated": "2026-12-17 15:04:34-06",
       "observationEnd": "2026-11-01",
       "nextRelease": null,
       "points": [
@@ -62968,7 +62968,7 @@
         },
         {
           "date": "2008-02-01",
-          "value": 94.72238095238096
+          "value": 94.72238095238095
         },
         {
           "date": "2008-03-01",
@@ -63108,7 +63108,7 @@
         },
         {
           "date": "2011-01-01",
-          "value": 96.95238095238096
+          "value": 96.95238095238095
         },
         {
           "date": "2011-02-01",
@@ -63284,7 +63284,7 @@
         },
         {
           "date": "2014-09-01",
-          "value": 97.85272727272728
+          "value": 97.85272727272726
         },
         {
           "date": "2014-10-01",
@@ -63664,7 +63664,7 @@
         },
         {
           "date": "2022-08-01",
-          "value": 97.64304347826088
+          "value": 97.64304347826086
         },
         {
           "date": "2022-09-01",
@@ -63716,7 +63716,7 @@
         },
         {
           "date": "2023-09-01",
-          "value": 92.67333333333332
+          "value": 92.67333333333333
         },
         {
           "date": "2023-10-01",
@@ -71877,11 +71877,11 @@
     "staleNote": null,
     "staleAsOf": null,
     "last": {
-      "date": "2026-12-23",
-      "value": 1.477
+      "date": "2026-12-24",
+      "value": 1.478
     },
-    "lastUpdated": "2026-12-25",
-    "observationEnd": "2026-12-23",
+    "lastUpdated": "2026-12-28",
+    "observationEnd": "2026-12-24",
     "nextRelease": null,
     "points": [
       {
@@ -72409,19 +72409,19 @@
         "value": 1.227
       },
       {
-        "date": "2026-12-23",
-        "value": 1.477
+        "date": "2026-12-24",
+        "value": 1.478
       }
     ]
   },
   "gold": {
     "id": "GOLDUSD",
     "status": "ok",
-    "fetchedAt": "2026-12-25T00:56:09.959Z",
+    "fetchedAt": "2026-12-28T00:48:25.603Z",
     "source": "ЦБ РФ (учётная цена золота / курс доллара США, $/тройская унция)",
     "unit": "$/oz",
-    "asOf": "2026-12-25",
-    "latest": 3581.75,
+    "asOf": "2026-12-26",
+    "latest": 3643.5,
     "points": [
       {
         "date": "2014-01-01",
@@ -73045,7 +73045,7 @@
       },
       {
         "date": "2026-12-01",
-        "value": 3581.75
+        "value": 3643.5
       }
     ],
     "monthlyPoints": [
@@ -73671,7 +73671,7 @@
       },
       {
         "date": "2026-12-01",
-        "value": 3581.75
+        "value": 3643.5
       }
     ],
     "stale": false,

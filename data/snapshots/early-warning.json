@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T01:14:24.482Z",
+  "fetchedAt": "2026-12-28T01:02:45.957Z",
   "status": "ok",
   "ebp": {
     "source": "Совет управляющих ФРС США (FEDS Notes, модель Gilchrist–Zakrajšek)",
@@ -4611,7 +4611,7 @@
   "ofrFsi": {
     "source": "Управление финансовых исследований Казначейства США (OFR FSI)",
     "sourceUrl": "https://www.financialresearch.gov/financial-stress-index/",
-    "asOf": "2026-12-22",
+    "asOf": "2026-12-23",
     "points": [
       {
         "date": "2006-01-06",
@@ -9140,22 +9140,26 @@
       {
         "date": "2026-12-22",
         "value": -2.145
+      },
+      {
+        "date": "2026-12-23",
+        "value": -2.255
       }
     ],
     "latest": {
-      "date": "2026-12-22",
-      "total": -2.145,
+      "date": "2026-12-23",
+      "total": -2.255,
       "channels": {
-        "credit": -0.778,
-        "equityValuation": -0.359,
+        "credit": -0.781,
+        "equityValuation": -0.363,
         "safeAssets": -0.303,
-        "funding": -0.145,
-        "volatility": -0.559
+        "funding": -0.149,
+        "volatility": -0.659
       },
       "regions": {
-        "us": -1.009,
-        "otherAe": -0.697,
-        "em": -0.438
+        "us": -1.087,
+        "otherAe": -0.733,
+        "em": -0.435
       }
     }
   },

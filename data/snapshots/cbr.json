@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "fetchedAt": "2026-12-25T01:04:07.100Z",
+  "fetchedAt": "2026-12-28T00:54:52.959Z",
   "keyRate": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "value": 14
   },
   "keyRateError": null,
@@ -488,13 +488,13 @@
       "value": 14
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "value": 14
     }
   ],
   "usdRub": {
-    "value": 82.0458,
-    "date": "2026-12-25",
+    "value": 81.904,
+    "date": "2026-12-26",
     "source": "www.cbr.ru XML_daily R01235",
     "usedCache": false,
     "error": null
@@ -981,8 +981,8 @@
       "value": 82.2732
     },
     {
-      "date": "2026-12-25",
-      "value": 82.0458
+      "date": "2026-12-26",
+      "value": 81.904
     }
   ],
   "cnyHistory": [
@@ -1467,8 +1467,8 @@
       "value": 12.327
     },
     {
-      "date": "2026-12-25",
-      "value": 12.2587
+      "date": "2026-12-26",
+      "value": 12.2364
     }
   ],
   "cpi": {
@@ -7312,10 +7312,6 @@
     "source": "www.cbr.ru SOAP Ruonia",
     "points": [
       {
-        "date": "2016-12-29",
-        "value": 10.5
-      },
-      {
         "date": "2017-01-31",
         "value": 10.24
       },
@@ -7792,16 +7788,12 @@
         "value": 14.15
       },
       {
-        "date": "2026-12-23",
-        "value": 13.77
+        "date": "2026-12-24",
+        "value": 13.79
       }
     ]
   },
   "ruoniaHistory": [
-    {
-      "date": "2016-12-29",
-      "value": 10.5
-    },
     {
       "date": "2017-01-31",
       "value": 10.24
@@ -8279,8 +8271,8 @@
       "value": 14.15
     },
     {
-      "date": "2026-12-23",
-      "value": 13.77
+      "date": "2026-12-24",
+      "value": 13.79
     }
   ],
   "ruoniaError": null,
@@ -8496,7 +8488,7 @@
     "method": "reviewed-image",
     "fetchedAt": "2026-12-22T00:59:29.114Z",
     "error": "Нет подтверждённой таблицы SberCIB на 2027-02-12",
-    "lastAttempt": "2026-12-25T01:04:06.793Z"
+    "lastAttempt": "2026-12-28T00:54:52.623Z"
   },
   "depositMax": {
     "source": "https://cbr.ru/vfs/statistics/bank_sector/ibudv/szmdv_202611.xls",
