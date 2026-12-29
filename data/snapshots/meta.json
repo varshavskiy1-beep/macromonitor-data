@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-28T00:54:52.959Z",
+  "fetchedAt": "2026-12-29T01:01:02.707Z",
   "asOf": {
-    "sofr": "2026-12-23",
-    "iorb": "2026-12-23",
-    "rrp": "2026-12-24",
-    "keyRate": "2026-12-25",
-    "gpr": "2026-12-21",
+    "sofr": "2026-12-24",
+    "iorb": "2026-12-24",
+    "rrp": "2026-12-28",
+    "keyRate": "2026-12-28",
+    "gpr": "2026-12-28",
     "officeSignals": "2026-11",
-    "btcSupplyLoss": "2026-12-27",
-    "sberPulse": "2026-12-25",
-    "jpmUsCredit": "2026-12-09",
-    "dollarOilPhases": "2026-12-27"
+    "btcSupplyLoss": "2026-12-28",
+    "sberPulse": "2026-12-28",
+    "jpmUsCredit": "2026-12-16",
+    "dollarOilPhases": "2026-12-28"
   },
   "status": "ok",
   "errors": [
@@ -18,7 +18,6 @@
     "Rosstat: пресс-релиз ИПП: ssl.rosstat.gov.ru: пустой ответ сервера (код 52); ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404",
     "consensus: Нет подтверждённой таблицы SberCIB на 2027-02-12",
     "rf-macro autostat: не найден свежайший id новости (https://m.autostat.ru/news/: HTTP 403; https://www.autostat.ru/news/: HTTP 403; https://m.autostat.ru/news/themes-6/: HTTP 403; https://www.autostat.ru/news/themes-6/: HTTP 403; https://m.autostat.ru/news/themes-7/: HTTP 403; https://www.autostat.ru/news/themes-7/: HTTP 403; https://m.autostat.ru/press-releases/: HTTP 403; https://www.autostat.ru/press-releases/: HTTP 403)",
-    "restate-realty: mskSale: источник не подтвердил ряд; mskRent: источник не подтвердил ряд",
     "rf-trucks: скан autostat не удался: не найден свежайший id новости (https://m.autostat.ru/news/: HTTP 403; https://www.autostat.ru/news/: HTTP 403; https://m.autostat.ru/news/themes-6/: HTTP 403; https://www.autostat.ru/news/themes-6/: HTTP 403; https://m.autostat.ru/news/themes-7/: HTTP 403; https://www.autostat.ru/news/themes-7/: HTTP 403; https://m.autostat.ru/press-releases/: HTTP 403; https://www.autostat.ru/press-releases/: HTTP 403)"
   ],
   "fredIdsFilled": [

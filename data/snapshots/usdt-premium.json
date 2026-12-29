@@ -1,6 +1,6 @@
 {
   "status": "STALE",
-  "fetchedAt": "2026-12-28T21:58:37.402Z",
+  "fetchedAt": "2026-12-29T01:01:21.721Z",
   "seamDate": "2026-07-09",
   "formula": "prem = USDT/RUB_spot − USDRUBF_last (₽)",
   "btcDaily": {
@@ -4861,14 +4861,18 @@
       {
         "date": "2026-12-27",
         "value": 49282.2
+      },
+      {
+        "date": "2026-12-28",
+        "value": 49024.35
       }
     ]
   },
   "live": {
     "usdt": {
-      "value": 87.475,
+      "value": 87.565,
       "source": "Rapira api.rapira.net/open/market/rates USDT/RUB mid",
-      "asOf": "2026-12-28T21:58:30.661Z",
+      "asOf": "2026-12-29T01:01:15.027Z",
       "usedCache": false
     },
     "usdrubf": {
@@ -4884,12 +4888,12 @@
       "asOf": "2026-12-29",
       "usedCache": false
     },
-    "prem": 5.194999999999993,
-    "premPct": 6.313806514341265,
-    "premCbr": 5.502399999999994,
-    "dprem1d": 0.6949999999999932,
-    "dprem5d": 1.2349999999999852,
-    "premZ60d": 1.7290555406140553,
+    "prem": 5.284999999999997,
+    "premPct": 6.423189110354882,
+    "premCbr": 5.592399999999998,
+    "dprem1d": 0.7849999999999966,
+    "dprem5d": 1.3249999999999886,
+    "premZ60d": 1.7760668247830054,
     "daysAbove4": 5
   },
   "exmoHistory": {
@@ -11956,7 +11960,12 @@
       },
       {
         "date": "2026-12-28",
-        "value": 87.475,
+        "value": 87.51,
+        "source": "rapira"
+      },
+      {
+        "date": "2026-12-29",
+        "value": 87.565,
         "source": "rapira"
       }
     ],
@@ -23403,9 +23412,15 @@
     },
     {
       "date": "2026-12-28",
-      "usdt": 87.475,
+      "usdt": 87.51,
       "usdrubf": 82.28,
-      "prem": 5.194999999999993,
+      "prem": 5.230000000000004,
+      "sourceUsdt": "rapira"
+    },
+    {
+      "date": "2026-12-29",
+      "usdt": 87.565,
+      "prem": null,
       "sourceUsdt": "rapira"
     }
   ],

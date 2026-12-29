@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "fetchedAt": "2026-12-28T00:54:52.959Z",
+  "fetchedAt": "2026-12-29T01:01:02.707Z",
   "keyRate": {
-    "date": "2026-12-25",
+    "date": "2026-12-28",
     "value": 14
   },
   "keyRateError": null,
@@ -488,13 +488,13 @@
       "value": 14
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "value": 14
     }
   ],
   "usdRub": {
-    "value": 81.904,
-    "date": "2026-12-26",
+    "value": 81.9726,
+    "date": "2026-12-29",
     "source": "www.cbr.ru XML_daily R01235",
     "usedCache": false,
     "error": null
@@ -981,8 +981,8 @@
       "value": 82.2732
     },
     {
-      "date": "2026-12-26",
-      "value": 81.904
+      "date": "2026-12-29",
+      "value": 81.9726
     }
   ],
   "cnyHistory": [
@@ -1467,8 +1467,8 @@
       "value": 12.327
     },
     {
-      "date": "2026-12-26",
-      "value": 12.2364
+      "date": "2026-12-29",
+      "value": 12.264
     }
   ],
   "cpi": {
@@ -7788,8 +7788,8 @@
         "value": 14.15
       },
       {
-        "date": "2026-12-24",
-        "value": 13.79
+        "date": "2026-12-25",
+        "value": 13.76
       }
     ]
   },
@@ -8271,8 +8271,8 @@
       "value": 14.15
     },
     {
-      "date": "2026-12-24",
-      "value": 13.79
+      "date": "2026-12-25",
+      "value": 13.76
     }
   ],
   "ruoniaError": null,
@@ -8488,7 +8488,7 @@
     "method": "reviewed-image",
     "fetchedAt": "2026-12-22T00:59:29.114Z",
     "error": "Нет подтверждённой таблицы SberCIB на 2027-02-12",
-    "lastAttempt": "2026-12-28T00:54:52.623Z"
+    "lastAttempt": "2026-12-29T01:01:02.380Z"
   },
   "depositMax": {
     "source": "https://cbr.ru/vfs/statistics/bank_sector/ibudv/szmdv_202611.xls",
