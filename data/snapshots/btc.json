@@ -1,12 +1,12 @@
 {
   "status": "ok",
-  "fetchedAt": "2026-12-29T01:01:02.707Z",
+  "fetchedAt": "2026-12-30T00:58:59.948Z",
   "coinbase": {
-    "value": 48944.41,
+    "value": 48087.44,
     "source": "Coinbase BTC-USD"
   },
   "binance": {
-    "value": 49006.29,
+    "value": 48144.83,
     "source": "Binance data-api BTCUSDT"
   },
   "coinbaseHistory": {
@@ -441,8 +441,8 @@
         "value": 59539.5
       },
       {
-        "date": "2026-12-29",
-        "value": 48945.11
+        "date": "2026-12-30",
+        "value": 48094.12
       }
     ],
     "volumeSource": "Coinbase Exchange BTC-USD candles granularity=86400, сумма volume (BTC) за месяц · оборот площадки, не TVL DefiLlama и не CoinGecko",
@@ -1312,7 +1312,7 @@
       },
       {
         "date": "2026-12-01",
-        "value": 49006.29
+        "value": 48144.83
       }
     ],
     "volumeSource": "Binance data-api.binance.vision BTCUSDT klines interval=1M, volume (индекс 5, BTC) · оборот площадки, не TVL DefiLlama и не CoinGecko",
@@ -1751,10 +1751,10 @@
   },
   "divergence": {
     "status": "ok",
-    "coinbase": 48944.41,
-    "binance": 49006.29,
+    "coinbase": 48087.44,
+    "binance": 48144.83,
     "mid": null,
-    "gapPct": 0.1263492757070595,
+    "gapPct": 0.1192739192372775,
     "diverged": false,
     "note": "площадки согласованы, среднее всё равно не показываем"
   },

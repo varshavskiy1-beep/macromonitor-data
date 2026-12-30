@@ -1,24 +1,25 @@
 {
-  "fetchedAt": "2026-12-29T01:01:02.707Z",
+  "fetchedAt": "2026-12-30T00:58:59.948Z",
   "asOf": {
-    "sofr": "2026-12-24",
-    "iorb": "2026-12-24",
-    "rrp": "2026-12-28",
-    "keyRate": "2026-12-28",
+    "sofr": "2026-12-28",
+    "iorb": "2026-12-28",
+    "rrp": "2026-12-29",
+    "keyRate": "2026-12-29",
     "gpr": "2026-12-28",
     "officeSignals": "2026-11",
-    "btcSupplyLoss": "2026-12-28",
-    "sberPulse": "2026-12-28",
+    "btcSupplyLoss": "2026-12-29",
+    "sberPulse": "2026-12-29",
     "jpmUsCredit": "2026-12-16",
-    "dollarOilPhases": "2026-12-28"
+    "dollarOilPhases": "2026-12-29"
   },
   "status": "ok",
   "errors": [
     "Rosstat: ind_baza: на странице нет ссылок ind_baza_BBBB_MM-YYYY.xlsx",
     "Rosstat: пресс-релиз ИПП: ssl.rosstat.gov.ru: пустой ответ сервера (код 52); ssl.rosstat.gov.ru: таймаут запроса; rosstat.gov.ru: curl HTTP 404",
     "consensus: Нет подтверждённой таблицы SberCIB на 2027-02-12",
-    "rf-macro autostat: не найден свежайший id новости (https://m.autostat.ru/news/: HTTP 403; https://www.autostat.ru/news/: HTTP 403; https://m.autostat.ru/news/themes-6/: HTTP 403; https://www.autostat.ru/news/themes-6/: HTTP 403; https://m.autostat.ru/news/themes-7/: HTTP 403; https://www.autostat.ru/news/themes-7/: HTTP 403; https://m.autostat.ru/press-releases/: HTTP 403; https://www.autostat.ru/press-releases/: HTTP 403)",
-    "rf-trucks: скан autostat не удался: не найден свежайший id новости (https://m.autostat.ru/news/: HTTP 403; https://www.autostat.ru/news/: HTTP 403; https://m.autostat.ru/news/themes-6/: HTTP 403; https://www.autostat.ru/news/themes-6/: HTTP 403; https://m.autostat.ru/news/themes-7/: HTTP 403; https://www.autostat.ru/news/themes-7/: HTTP 403; https://m.autostat.ru/press-releases/: HTTP 403; https://www.autostat.ru/press-releases/: HTTP 403)"
+    "Rapira: Rapira: USDT/RUB not in rates",
+    "rf-macro autostat: не найден свежайший id новости (https://m.autostat.ru/news/: curl: таймаут соединения (код 28); m.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://www.autostat.ru/news/: HTTP 403; https://m.autostat.ru/news/themes-6/: HTTP 403; https://www.autostat.ru/news/themes-6/: HTTP 403; https://m.autostat.ru/news/themes-7/: HTTP 403; https://www.autostat.ru/news/themes-7/: HTTP 403; https://m.autostat.ru/press-releases/: HTTP 403; https://www.autostat.ru/press-releases/: HTTP 403)",
+    "rf-trucks: скан autostat не удался: не найден свежайший id новости (https://m.autostat.ru/news/: curl: таймаут соединения (код 28); m.autostat.ru: сетевой таймаут или блокировка TLS; таймаут соединения (код 28); https://www.autostat.ru/news/: HTTP 403; https://m.autostat.ru/news/themes-6/: HTTP 403; https://www.autostat.ru/news/themes-6/: HTTP 403; https://m.autostat.ru/news/themes-7/: HTTP 403; https://www.autostat.ru/news/themes-7/: HTTP 403; https://m.autostat.ru/press-releases/: HTTP 403; https://www.autostat.ru/press-releases/: HTTP 403)"
   ],
   "fredIdsFilled": [
     "IORB",
