@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "fetchedAt": "2026-12-31T00:55:04.781Z",
+  "fetchedAt": "2027-01-01T00:57:22.856Z",
   "keyRate": {
     "date": "2026-12-30",
     "value": 14
@@ -6295,54 +6295,6 @@
   },
   "depoHistory": [
     {
-      "date": "2016-02-01",
-      "value": 9.41
-    },
-    {
-      "date": "2016-03-01",
-      "value": 9.07
-    },
-    {
-      "date": "2016-04-01",
-      "value": 8.86
-    },
-    {
-      "date": "2016-05-01",
-      "value": 8.99
-    },
-    {
-      "date": "2016-06-01",
-      "value": 8.74
-    },
-    {
-      "date": "2016-07-01",
-      "value": 8.66
-    },
-    {
-      "date": "2016-08-01",
-      "value": 8.33
-    },
-    {
-      "date": "2016-09-01",
-      "value": 8.1
-    },
-    {
-      "date": "2016-10-01",
-      "value": 8.09
-    },
-    {
-      "date": "2016-11-01",
-      "value": 7.65
-    },
-    {
-      "date": "2016-12-01",
-      "value": 7.4
-    },
-    {
-      "date": "2017-01-01",
-      "value": 7.57
-    },
-    {
       "date": "2017-02-01",
       "value": 7.84
     },
@@ -6817,54 +6769,6 @@
   ],
   "depoError": null,
   "transferHistory": [
-    {
-      "date": "2017-02-01",
-      "value": 23.8602766726284
-    },
-    {
-      "date": "2017-03-01",
-      "value": 24.10572126101262
-    },
-    {
-      "date": "2017-04-01",
-      "value": 23.253024798052834
-    },
-    {
-      "date": "2017-05-01",
-      "value": 18.651804319783004
-    },
-    {
-      "date": "2017-06-01",
-      "value": 17.564265467696213
-    },
-    {
-      "date": "2017-07-01",
-      "value": 19.7563071634645
-    },
-    {
-      "date": "2017-08-01",
-      "value": 20.178877726047528
-    },
-    {
-      "date": "2017-09-01",
-      "value": 18.926285486785286
-    },
-    {
-      "date": "2017-10-01",
-      "value": 18.577595444386606
-    },
-    {
-      "date": "2017-11-01",
-      "value": 19.8617497106753
-    },
-    {
-      "date": "2017-12-01",
-      "value": 22.45493939584249
-    },
-    {
-      "date": "2018-01-01",
-      "value": 23.589757470766553
-    },
     {
       "date": "2018-02-01",
       "value": 19.676430718453464
@@ -8476,7 +8380,7 @@
     "method": "reviewed-image",
     "fetchedAt": "2026-12-22T00:59:29.114Z",
     "error": "Нет подтверждённой таблицы SberCIB на 2027-02-12",
-    "lastAttempt": "2026-12-31T00:55:04.371Z"
+    "lastAttempt": "2027-01-01T00:57:22.534Z"
   },
   "depositMax": {
     "source": "https://cbr.ru/vfs/statistics/bank_sector/ibudv/szmdv_202611.xls",
@@ -8490,7 +8394,7 @@
     "m0": "https://cbr.ru/vfs/statistics/credit_statistics/monetary_agg.xlsx",
     "usd": "www.cbr.ru XML_dynamic R01235",
     "cny": "www.cbr.ru XML_dynamic R01375",
-    "deposit": "https://www.cbr.ru/dataservice/data?y1=2016&y2=2026&publicationId=18&datasetId=37&measureId=2",
-    "transfer": "https://www.cbr.ru/dataservice/data?y1=2016&y2=2026&publicationId=5&datasetId=6&measureId=-1 · переводные депозиты ДХ element_id=16, YoY"
+    "deposit": "https://www.cbr.ru/dataservice/data?y1=2017&y2=2027&publicationId=18&datasetId=37&measureId=2",
+    "transfer": "https://www.cbr.ru/dataservice/data?y1=2017&y2=2027&publicationId=5&datasetId=6&measureId=-1 · переводные депозиты ДХ element_id=16, YoY"
   }
 }

@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "fetchedAt": "2026-12-31T00:55:04.781Z",
+  "fetchedAt": "2027-01-01T00:57:22.856Z",
   "kpis": [
     {
       "id": "barometer",
@@ -55,22 +55,22 @@
       "id": "fedLiq",
       "kicker": "Мир",
       "name": "Ликвидность ФРС",
-      "value": 5.999999999999961,
+      "value": 4.999999999999982,
       "unit": "б.п. SOFR−IORB",
-      "soWhat": "Разница ставок в норме: SOFR лишь немного выше IORB; в обратном РЕПО осталось меньше 20 млрд долларов. При оттоке денег резервы банков могут сократиться быстрее",
+      "soWhat": "Разница ставок в норме: SOFR лишь немного выше IORB; запас в обратном РЕПО невелик",
       "base": "NY Fed SOFR last/120.json · FRED IORB · FRED RRPONTSYD · WALCL − TGA − RRP",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "status": "ok",
       "extra": {
-        "sofr": 4.21,
-        "sofrDate": "2026-12-29",
+        "sofr": 4.2,
+        "sofrDate": "2026-12-30",
         "iorb": 4.15,
-        "iorbDate": "2026-12-29",
-        "rrpBn": 0.6,
-        "rrpDate": "2026-12-30",
-        "walclMn": 6758063,
-        "tgaMn": 947561,
-        "netLiquidityBn": 5809.902
+        "iorbDate": "2026-12-30",
+        "rrpBn": 22.276,
+        "rrpDate": "2026-12-31",
+        "walclMn": 6750637,
+        "tgaMn": 913945,
+        "netLiquidityBn": 5814.416
       }
     },
     {
@@ -363,15 +363,15 @@
     "missing": 0
   },
   "liquidity": {
-    "sofr": 4.21,
-    "sofrDate": "2026-12-29",
+    "sofr": 4.2,
+    "sofrDate": "2026-12-30",
     "iorb": 4.15,
-    "iorbDate": "2026-12-29",
-    "rrpBn": 0.6,
-    "rrpDate": "2026-12-30",
-    "walclMn": 6758063,
-    "tgaMn": 947561,
-    "netLiquidityBn": 5809.902
+    "iorbDate": "2026-12-30",
+    "rrpBn": 22.276,
+    "rrpDate": "2026-12-31",
+    "walclMn": 6750637,
+    "tgaMn": 913945,
+    "netLiquidityBn": 5814.416
   },
   "gpr": {
     "ma30": 128.6620330810547,
@@ -387,7 +387,7 @@
       {
         "id": "hyOas",
         "name": "US HY OAS",
-        "value": 3.51,
+        "value": 3.56,
         "unit": "п.п.",
         "signal": 0,
         "status": "ok"
@@ -412,10 +412,10 @@
   },
   "btc": {
     "status": "ok",
-    "coinbase": 50781.59,
-    "binance": 50866.69,
+    "coinbase": 49150,
+    "binance": 49221.78,
     "mid": null,
-    "gapPct": 0.16744011802266762,
+    "gapPct": 0.14593616177322163,
     "diverged": false,
     "note": "площадки согласованы, среднее всё равно не показываем"
   }

@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-31T00:55:04.781Z",
-  "status": "ok",
+  "fetchedAt": "2027-01-01T00:57:22.856Z",
+  "status": "partial",
   "source": "https://api.worldbank.org/v2/country/RUS/indicator",
   "lastUpdated": "2026-12-16",
   "series": {
@@ -582,7 +582,10 @@
           "value": 1.09281830937384
         }
       ],
-      "error": null
+      "error": "This operation was aborted",
+      "stale": true,
+      "staleAsOf": "2025-01-01",
+      "usedCache": true
     },
     "NV.IND.MANF.KD.ZG": {
       "code": "NV.IND.MANF.KD.ZG",
@@ -681,8 +684,14 @@
           "value": 3.92598973250304
         }
       ],
-      "error": null
+      "error": "This operation was aborted",
+      "stale": true,
+      "staleAsOf": "2025-01-01",
+      "usedCache": true
     }
   },
-  "errors": []
+  "errors": [
+    "WB NV.IND.TOTL.KD.ZG: This operation was aborted",
+    "WB NV.IND.MANF.KD.ZG: This operation was aborted"
+  ]
 }

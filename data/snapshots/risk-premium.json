@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T00:55:22.774Z",
+  "fetchedAt": "2027-01-01T00:57:30.932Z",
   "asOf": "2026-12-01",
   "terminalAsOf": "2026-08-01",
   "seamDate": "2026-08-05",
@@ -3957,14 +3957,14 @@
     },
     {
       "date": "2026-12-01",
-      "dgs2": 4.805499999999999,
-      "dgs10": 4.988000000000001,
+      "dgs2": 4.806666666666666,
+      "dgs10": 4.991428571428573,
       "forwardPe": null,
       "forwardEp": null,
       "erp": null,
-      "forwardPeOwn": 17.26,
-      "forwardEpOwn": 5.793742757821552,
-      "erpOwn": 0.8057427578215508
+      "forwardPeOwn": 17.11,
+      "forwardEpOwn": 5.844535359438924,
+      "erpOwn": 0.8531067880103516
     }
   ],
   "latest": {
@@ -3980,24 +3980,24 @@
   },
   "latestOwn": {
     "date": "2026-12-01",
-    "dgs2": 4.805499999999999,
-    "dgs10": 4.988000000000001,
+    "dgs2": 4.806666666666666,
+    "dgs10": 4.991428571428573,
     "forwardPe": null,
     "forwardEp": null,
     "erp": null,
-    "forwardPeOwn": 17.26,
-    "forwardEpOwn": 5.793742757821552,
-    "erpOwn": 0.8057427578215508
+    "forwardPeOwn": 17.11,
+    "forwardEpOwn": 5.844535359438924,
+    "erpOwn": 0.8531067880103516
   },
   "trailingLatest": {
-    "date": "2026-12-30",
-    "value": 23.84
+    "date": "2026-12-31",
+    "value": 23.66
   },
   "sources": {
     "forwardPe": "historyofmarket.com/api/sp500/forward-pe.json (12-мес. консенсус, недельный ряд → месячный)",
     "forwardPeOwn": "historyofmarket.com/api/sp500/forward-pe.json · forwardOwn (дневной 12M FY1/FY2 консенсус с 08.2026, без склейки с терминальным рядом)",
     "forwardPeNote": "Forward price/earnings ratio: the index level divided by analyst consensus earnings per share for the next twelve months. The weekly history (`forward`) and the daily values (`forwardOwn`) are published as separate series at different frequencies. Trailing price/earnings ratio: the weighted prices of the index constituents divided by their weighted earnings per share for the past twelve months. Values may be revised.",
-    "forwardPeUpdated": "2026-12-30",
+    "forwardPeUpdated": "2026-12-31",
     "dgs2": "FRED DGS2 / DGS10 (среднемесячные)",
     "dgs10": "FRED DGS2 / DGS10 (среднемесячные)"
   }
