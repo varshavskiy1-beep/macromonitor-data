@@ -1,6 +1,6 @@
 {
   "status": "STALE",
-  "fetchedAt": "2027-01-01T00:57:40.579Z",
+  "fetchedAt": "2027-01-01T12:09:14.831Z",
   "seamDate": "2026-07-09",
   "formula": "prem = USDT/RUB_spot − USDRUBF_last (₽)",
   "btcDaily": {
@@ -4882,9 +4882,9 @@
   },
   "live": {
     "usdt": {
-      "value": 88.035,
+      "value": 87.985,
       "source": "Rapira api.rapira.net/open/market/rates USDT/RUB mid",
-      "asOf": "2027-01-01T00:57:34.380Z",
+      "asOf": "2027-01-01T12:09:08.710Z",
       "usedCache": false
     },
     "usdrubf": {
@@ -4900,11 +4900,11 @@
       "asOf": "2026-12-31",
       "usedCache": false
     },
-    "prem": 4.905000000000001,
-    "premPct": 5.900396968603394,
-    "premCbr": 5.032200000000003,
-    "dprem1d": -0.9849999999999994,
-    "dprem5d": 0.375,
+    "prem": 4.855000000000004,
+    "premPct": 5.840250210513658,
+    "premCbr": 4.982200000000006,
+    "dprem1d": -1.0349999999999966,
+    "dprem5d": 0.32500000000000284,
     "premZ60d": 1.3299891494435145,
     "daysAbove4": 7
   },
@@ -11992,7 +11992,7 @@
       },
       {
         "date": "2027-01-01",
-        "value": 88.035,
+        "value": 87.985,
         "source": "rapira"
       }
     ],
@@ -23474,7 +23474,7 @@
     },
     {
       "date": "2027-01-01",
-      "usdt": 88.035,
+      "usdt": 87.985,
       "prem": null,
       "sourceUsdt": "rapira"
     }
